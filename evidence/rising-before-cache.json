@@ -1,0 +1,305 @@
+{
+  "root": "http://127.0.0.1:5173/",
+  "chrome": "159.0.8154.113",
+  "viewport": "390 × 844 DPR 3 emulation",
+  "conditions": "Fixed tick 78, seed 2481, real shutter, recorded on-trail views. The heap checkpoints use CDP Runtime.getHeapUsage after collection. They exclude GPU memory and are not measurements on a phone.",
+  "visits": [
+    {
+      "name": "egret",
+      "id": "shallows",
+      "english": "Little Egret",
+      "alternate": false,
+      "hasVoice": false
+    },
+    {
+      "name": "cormorant",
+      "id": "timber",
+      "english": "Little Cormorant",
+      "alternate": false,
+      "hasVoice": false
+    },
+    {
+      "name": "wagtail",
+      "id": "mudflat",
+      "english": "White Wagtail",
+      "alternate": false,
+      "hasVoice": false
+    },
+    {
+      "name": "stilt",
+      "id": "stilt-4",
+      "english": "Black-winged Stilt",
+      "alternate": true,
+      "hasVoice": true
+    },
+    {
+      "name": "woodSand",
+      "id": "woodSand-5",
+      "english": "Wood Sandpiper",
+      "alternate": false,
+      "hasVoice": false
+    },
+    {
+      "name": "commonSand",
+      "id": "commonSand-0",
+      "english": "Common Sandpiper",
+      "alternate": false,
+      "hasVoice": true
+    },
+    {
+      "name": "marshSand",
+      "id": "marshSand-4",
+      "english": "Marsh Sandpiper",
+      "alternate": false,
+      "hasVoice": false
+    },
+    {
+      "name": "waterhen",
+      "id": "waterhen-0",
+      "english": "White-breasted Waterhen",
+      "alternate": false,
+      "hasVoice": true
+    },
+    {
+      "name": "swamphen",
+      "id": "swamphen-0",
+      "english": "Grey-headed Swamphen",
+      "alternate": false,
+      "hasVoice": false
+    },
+    {
+      "name": "coot",
+      "id": "coot-0",
+      "english": "Eurasian Coot",
+      "alternate": false,
+      "hasVoice": false
+    },
+    {
+      "name": "bronzeWing",
+      "id": "bronzeWing-0",
+      "english": "Bronze-winged Jacana",
+      "alternate": false,
+      "hasVoice": false
+    },
+    {
+      "name": "pheasant",
+      "id": "pheasant-1",
+      "english": "Pheasant-tailed Jacana",
+      "alternate": false,
+      "hasVoice": false
+    },
+    {
+      "name": "greyHeron",
+      "id": "greyHeron-0",
+      "english": "Grey Heron",
+      "alternate": false,
+      "hasVoice": false
+    },
+    {
+      "name": "purpleHeron",
+      "id": "purpleHeron-0",
+      "english": "Purple Heron",
+      "alternate": false,
+      "hasVoice": false
+    },
+    {
+      "name": "pondHeron",
+      "id": "pondHeron-0",
+      "english": "Indian Pond Heron",
+      "alternate": false,
+      "hasVoice": false
+    },
+    {
+      "name": "nightHeron",
+      "id": "nightHeron-0",
+      "english": "Black-crowned Night Heron",
+      "alternate": false,
+      "hasVoice": true
+    },
+    {
+      "name": "greatEgret",
+      "id": "greatEgret-1",
+      "english": "Great Egret",
+      "alternate": false,
+      "hasVoice": false
+    },
+    {
+      "name": "intermediate",
+      "id": "intermediate-0",
+      "english": "Intermediate Egret",
+      "alternate": false,
+      "hasVoice": false
+    },
+    {
+      "name": "cattle",
+      "id": "cattle-0",
+      "english": "Eastern Cattle Egret",
+      "alternate": false,
+      "hasVoice": false
+    },
+    {
+      "name": "blackBittern",
+      "id": "blackBittern-0",
+      "english": "Black Bittern",
+      "alternate": false,
+      "hasVoice": false
+    },
+    {
+      "name": "cinnamon",
+      "id": "cinnamon-0",
+      "english": "Cinnamon Bittern",
+      "alternate": false,
+      "hasVoice": false
+    },
+    {
+      "name": "yellowBittern",
+      "id": "yellowBittern-0",
+      "english": "Yellow Bittern",
+      "alternate": false,
+      "hasVoice": false
+    },
+    {
+      "name": "stork",
+      "id": "stork-2",
+      "english": "Painted Stork",
+      "alternate": false,
+      "hasVoice": false
+    },
+    {
+      "name": "ibis",
+      "id": "ibis-4",
+      "english": "Black-headed Ibis",
+      "alternate": false,
+      "hasVoice": false
+    },
+    {
+      "name": "glossy",
+      "id": "glossy-1",
+      "english": "Glossy Ibis",
+      "alternate": false,
+      "hasVoice": false
+    },
+    {
+      "name": "pelican",
+      "id": "pelican-0",
+      "english": "Spot-billed Pelican",
+      "alternate": false,
+      "hasVoice": false
+    },
+    {
+      "name": "pintail",
+      "id": "pintail-0",
+      "english": "Northern Pintail",
+      "alternate": true,
+      "hasVoice": false
+    },
+    {
+      "name": "shoveler",
+      "id": "shoveler-0",
+      "english": "Northern Shoveler",
+      "alternate": true,
+      "hasVoice": false
+    },
+    {
+      "name": "garganey",
+      "id": "garganey-0",
+      "english": "Garganey",
+      "alternate": true,
+      "hasVoice": false
+    },
+    {
+      "name": "spotDuck",
+      "id": "spotDuck-0",
+      "english": "Indian Spot-billed Duck",
+      "alternate": false,
+      "hasVoice": false
+    },
+    {
+      "name": "whistling",
+      "id": "whistling-0",
+      "english": "Lesser Whistling Duck",
+      "alternate": false,
+      "hasVoice": true
+    },
+    {
+      "name": "harrier",
+      "id": "watcher",
+      "english": "Western Marsh Harrier",
+      "alternate": false,
+      "hasVoice": false
+    },
+    {
+      "name": "reef",
+      "id": "reef-0",
+      "english": "Western Reef Egret",
+      "alternate": false,
+      "hasVoice": false
+    },
+    {
+      "name": "littleHeron",
+      "id": "littleHeron-0",
+      "english": "Little Heron",
+      "alternate": false,
+      "hasVoice": false
+    },
+    {
+      "name": "moorhen",
+      "id": "moorhen-0",
+      "english": "Common Moorhen",
+      "alternate": false,
+      "hasVoice": false
+    },
+    {
+      "name": "watercock",
+      "id": "watercock-0",
+      "english": "Watercock",
+      "alternate": false,
+      "hasVoice": false
+    }
+  ],
+  "memory": [
+    {
+      "sightings": 0,
+      "heapBytes": 20985352,
+      "arrayBuffersAndExternalStrings": 106019533,
+      "encodedResourceBytes": 23195151
+    },
+    {
+      "sightings": 6,
+      "heapBytes": 22797332,
+      "arrayBuffersAndExternalStrings": 127116739,
+      "encodedResourceBytes": 30554805
+    },
+    {
+      "sightings": 12,
+      "heapBytes": 23543708,
+      "arrayBuffersAndExternalStrings": 145714793,
+      "encodedResourceBytes": 41144157
+    },
+    {
+      "sightings": 18,
+      "heapBytes": 24216996,
+      "arrayBuffersAndExternalStrings": 156920356,
+      "encodedResourceBytes": 47742844
+    },
+    {
+      "sightings": 24,
+      "heapBytes": 24850056,
+      "arrayBuffersAndExternalStrings": 170750958,
+      "encodedResourceBytes": 55857797
+    },
+    {
+      "sightings": 30,
+      "heapBytes": 25421736,
+      "arrayBuffersAndExternalStrings": 196102308,
+      "encodedResourceBytes": 70344626
+    },
+    {
+      "sightings": 36,
+      "heapBytes": 26051860,
+      "arrayBuffersAndExternalStrings": 207042111,
+      "encodedResourceBytes": 76673166
+    }
+  ],
+  "errors": []
+}

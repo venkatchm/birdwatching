@@ -1,0 +1,86 @@
+{
+  "width": 1440,
+  "height": 900,
+  "fps": 30,
+  "frames": 9009,
+  "sourceFrames": 13437,
+  "videoSeconds": 300.3,
+  "audioOffset": 1.841,
+  "timeline": [
+    {
+      "seconds": 4.17,
+      "tick": 126,
+      "name": "Photograph · shallows"
+    },
+    {
+      "seconds": 12.34,
+      "tick": 126,
+      "name": "Study · egret"
+    },
+    {
+      "seconds": 49.01,
+      "tick": 451,
+      "name": "Photograph · timber"
+    },
+    {
+      "seconds": 53.15,
+      "tick": 451,
+      "name": "Study · cormorant"
+    },
+    {
+      "seconds": 84.2,
+      "tick": 528,
+      "name": "A swimmer in open water"
+    },
+    {
+      "seconds": 99.62,
+      "tick": 991,
+      "name": "Takeoff"
+    },
+    {
+      "seconds": 105.98,
+      "tick": 1181,
+      "name": "Reading the trail sketch"
+    },
+    {
+      "seconds": 116.2,
+      "tick": 1212,
+      "name": "Walking to Mudflat bend"
+    },
+    {
+      "seconds": 147.87,
+      "tick": 2074,
+      "name": "Photograph · mudflat"
+    },
+    {
+      "seconds": 150.6,
+      "tick": 2074,
+      "name": "Save an uncertain photograph"
+    },
+    {
+      "seconds": 168.25,
+      "tick": 2259,
+      "name": "Study · wagtail"
+    },
+    {
+      "seconds": 193.64,
+      "tick": 2259,
+      "name": "Three species recorded"
+    },
+    {
+      "seconds": 228.22,
+      "tick": 2259,
+      "name": "The marsh beyond the bend"
+    },
+    {
+      "seconds": 255.06,
+      "tick": 2962,
+      "name": "Sunrise over the channel"
+    },
+    {
+      "seconds": 267.9,
+      "tick": 3290,
+      "name": "Back at the shallows"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+node_modules/
+dist/
+.playwright/
+test-results/
+playwright-report/
+.work/
+.DS_Store
+*.tsbuildinfo
+
+# Keep personal field references and local credentials out of source control.
+*.heic
+*.HEIC
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Large local exports. The independent test baseline is a small source fixture.
+evidence/*.mp4
+evidence/*-web.zip

@@ -1,0 +1,244 @@
+[
+  {
+    "kind": "http",
+    "mode": "morning",
+    "width": 1440,
+    "height": 900,
+    "duration": 300.233333,
+    "pixels": [
+      1440,
+      900
+    ],
+    "source": "morning.mp4",
+    "layout": 1440,
+    "seekSeconds": [
+      233.38,
+      46.5,
+      15.7
+    ],
+    "videoFrames": 148,
+    "audioBytes": 114131
+  },
+  {
+    "kind": "file",
+    "mode": "morning",
+    "width": 390,
+    "height": 844,
+    "duration": 300.233333,
+    "pixels": [
+      1440,
+      900
+    ],
+    "source": "morning.mp4",
+    "layout": 390,
+    "seekSeconds": [
+      233.38,
+      46.51,
+      15.7
+    ],
+    "videoFrames": 131,
+    "audioBytes": 114559
+  },
+  {
+    "kind": "http",
+    "mode": "full",
+    "width": 1440,
+    "height": 900,
+    "duration": 300.266667,
+    "pixels": [
+      1440,
+      900
+    ],
+    "source": "rising.mp4",
+    "layout": 1440,
+    "seekSeconds": [
+      258.89,
+      96.26,
+      14.36
+    ],
+    "videoFrames": 256,
+    "audioBytes": 181683
+  },
+  {
+    "kind": "http",
+    "mode": "trailer",
+    "width": 390,
+    "height": 844,
+    "duration": 60,
+    "pixels": [
+      1152,
+      720
+    ],
+    "source": "rising-trailer.mp4",
+    "layout": 390,
+    "seekSeconds": [
+      54.32,
+      23.32,
+      10.3
+    ],
+    "videoFrames": 74,
+    "audioBytes": 60112
+  },
+  {
+    "kind": "file",
+    "mode": "full",
+    "width": 1200,
+    "height": 800,
+    "duration": 300.266667,
+    "pixels": [
+      1440,
+      900
+    ],
+    "source": "rising.mp4",
+    "layout": 1200,
+    "seekSeconds": [
+      258.88,
+      96.26,
+      14.36
+    ],
+    "videoFrames": 256,
+    "audioBytes": 181683
+  },
+  {
+    "kind": "file",
+    "mode": "trailer",
+    "width": 844,
+    "height": 390,
+    "duration": 60,
+    "pixels": [
+      1152,
+      720
+    ],
+    "source": "rising-trailer.mp4",
+    "layout": 844,
+    "seekSeconds": [
+      54.31,
+      23.32,
+      10.3
+    ],
+    "videoFrames": 57,
+    "audioBytes": 59700
+  },
+  {
+    "kind": "http",
+    "mode": "reeds",
+    "width": 1280,
+    "height": 800,
+    "duration": 59.666667,
+    "pixels": [
+      1440,
+      900
+    ],
+    "source": "rising-reeds.mp4",
+    "layout": 1280,
+    "seekSeconds": [
+      52.73,
+      38.51,
+      3.42
+    ],
+    "videoFrames": 360,
+    "audioBytes": 255000
+  },
+  {
+    "kind": "file",
+    "mode": "reeds",
+    "width": 320,
+    "height": 640,
+    "duration": 59.666667,
+    "pixels": [
+      1440,
+      900
+    ],
+    "source": "rising-reeds.mp4",
+    "layout": 320,
+    "seekSeconds": [
+      52.73,
+      38.52,
+      3.42
+    ],
+    "videoFrames": 341,
+    "audioBytes": 255000
+  },
+  {
+    "kind": "http",
+    "mode": "trees",
+    "width": 1440,
+    "height": 900,
+    "duration": 60,
+    "pixels": [
+      1440,
+      900
+    ],
+    "source": "tree-line.mp4",
+    "layout": 1440,
+    "seekSeconds": [
+      49.31,
+      21.32,
+      8.31
+    ],
+    "videoFrames": 96,
+    "audioBytes": 78308,
+    "studies": 44
+  },
+  {
+    "kind": "file",
+    "mode": "trees",
+    "width": 390,
+    "height": 844,
+    "duration": 60,
+    "pixels": [
+      1440,
+      900
+    ],
+    "source": "tree-line.mp4",
+    "layout": 390,
+    "seekSeconds": [
+      49.31,
+      21.31,
+      8.32
+    ],
+    "videoFrames": 95,
+    "audioBytes": 78270,
+    "studies": 44
+  },
+  {
+    "kind": "http",
+    "mode": "dive",
+    "width": 390,
+    "height": 844,
+    "duration": 27,
+    "pixels": [
+      1440,
+      900
+    ],
+    "source": "kingfisher.mp4",
+    "layout": 390,
+    "seekSeconds": [
+      24.21,
+      16.31,
+      4.31
+    ],
+    "videoFrames": 444,
+    "audioBytes": 307546
+  },
+  {
+    "kind": "file",
+    "mode": "dive",
+    "width": 1280,
+    "height": 870,
+    "duration": 27,
+    "pixels": [
+      1440,
+      900
+    ],
+    "source": "kingfisher.mp4",
+    "layout": 1280,
+    "seekSeconds": [
+      24.21,
+      16.31,
+      4.32
+    ],
+    "videoFrames": 443,
+    "audioBytes": 308407
+  }
+]

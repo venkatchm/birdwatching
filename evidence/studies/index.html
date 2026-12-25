@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#eeebdd">
+<title>Winter studies · Pallikaranai Marsh</title>
+<link rel="icon" href="data:,">
+<style>
+:root{color-scheme:light;--ink:#18372d;--paper:#f9f7ef;--sep:#213e2e31;--green:#355945;--rust:#864b23;--plate:#efeddf;color:var(--ink);background:var(--paper);font:15px/1.5 system-ui,sans-serif}
+*{box-sizing:border-box}
+body,h1,h2,p{margin:0}
+body{padding:0 5vw 44px}
+main{max-width:1500px;margin:auto}
+header{display:flex;align-items:end;gap:24px;justify-content:space-between;padding:42px 0 26px;border-bottom:1px solid var(--sep)}
+h1,h2,.name,em{font:normal clamp(2.6rem,5vw,5rem)/1.06 Georgia,serif;letter-spacing:-.038em}
+h1{margin:8px 0 0}
+header p{width:min(100%,44ch);color:var(--green)}
+b,.meta,label,.form,.small{display:block;font:650 11px/1.5 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.12em;color:var(--rust)}
+a{color:var(--green);text-underline-offset:3px}
+button,input,select{border:none;color:inherit;font:inherit;background:none;border-radius:8px;cursor:pointer;min-width:0}
+input,select{font-size:16px;border:1px solid var(--sep);padding:0 12px;height:44px}
+input{width:min(30vw,360px);cursor:text}
+:is(button,select,a,input):focus-visible{outline:3px solid #977726;outline-offset:3px}
+nav,aside,.modes,section,footer,.action,.caption{display:flex;align-items:center;gap:12px}
+nav{padding:18px 0;justify-content:space-between;flex-wrap:wrap}
+.modes{border-radius:30px;padding:4px;gap:0;background:var(--plate)}
+.modes button{border-radius:28px;padding:0 18px;min-height:38px;font-size:14px;line-height:1.2}
+button[aria-pressed=true],.action:hover{background:var(--ink);color:var(--paper)}
+section{border-top:1px solid var(--sep);padding:36px 0 16px}
+section h2{font-size:1.95rem;letter-spacing:-.025em}
+.meta{color:var(--green);margin-left:auto;white-space:nowrap}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,256px),1fr));gap:26px 18px;margin-bottom:42px}
+.card{border:0;display:block;padding:0 0 6px;text-align:left;position:relative;align-self:start}
+.plate{background:var(--plate);position:relative;display:block;overflow:hidden;border-radius:9px}
+img{display:block;width:100%;aspect-ratio:9/8}
+.form{font-size:10px;position:absolute;left:12px;top:10px}
+.picture{display:block;position:relative}
+.card .open{position:absolute;top:8px;right:9px;opacity:0;background:var(--paper);width:32px;border-radius:50%;font-size:22px;line-height:32px;text-align:center}
+.card:hover .open,.card:focus-visible .open{opacity:1}
+.name{display:block;font-size:1.42rem;margin:13px 0 6px;letter-spacing:-.024em}
+em{display:block;font-size:1.05rem;font-style:italic;letter-spacing:0;color:#4c584c}
+[lang=ta]{display:block;font-size:.85rem;line-height:1.6;color:var(--green);margin-top:6px}
+#empty{padding:40px 0}
+footer{border-top:1px solid var(--sep);justify-content:space-between;padding-top:22px;flex-wrap:wrap;color:var(--green);font-size:13px}
+footer p{max-width:69ch}
+dialog{padding:0;border-radius:14px;border:0;max-height:92dvh;max-width:min(94vw,1060px);width:100%;background:var(--paper);color:inherit;overscroll-behavior:contain}
+dialog::backdrop{background:#10251ed4;backdrop-filter:blur(5px)}
+.zoom{display:grid;grid-template-columns:55% 45%}
+.image{display:grid;align-content:center;background:var(--plate);padding-bottom:15px}
+.image .modes{background:var(--paper);width:max-content;justify-self:center}
+article{padding:48px 36px 30px;align-self:center}
+article h2{font-size:clamp(2.2rem,3.4vw,3.2rem);margin:12px 0}
+article p{margin:18px 0}
+article em{font-size:1.22rem}
+article [lang=ta]{font-size:1.03rem;margin:10px 0 16px}
+.action{justify-content:center;min-height:44px;border:1px solid var(--sep);padding:0 13px}
+.close{position:sticky;display:flex;float:right;margin:9px 9px -53px 0;top:9px;right:9px;width:44px;height:44px;border-radius:24px;background:var(--paper);font-size:26px;z-index:5}
+.caption{font-size:13px;gap:6px;flex-wrap:wrap;margin:16px 0}
+audio{display:block;width:100%;max-width:100%;height:42px;margin:9px 0}
+.credit{border-top:1px solid var(--sep);padding-top:14px;font-size:12px;line-height:1.5;color:var(--green)}
+[hidden]{display:none!important}
+@media(max-width:970px){header{display:block}header p{margin-top:18px;width:auto}aside{flex:1}aside input{flex:1}.zoom{display:block}.image img{max-width:min(440px,100%);justify-self:center}dialog{max-width:min(94vw,570px)}article{padding:22px}}
+@media(max-width:620px){header{padding:24px 0 18px}aside{width:100%;flex:auto;flex-wrap:wrap}input,select{width:100%;flex:auto!important}nav{gap:10px}section{padding:25px 0 12px}section h2{font-size:1.65rem}.modes{width:100%;justify-content:space-around}.modes button{flex:1;padding:0 6px;min-height:42px}.image .modes{width:93%}.grid{gap:20px;margin-bottom:24px}nav .meta{margin:0}.form{font-size:10px}}
+@media print{body{padding:0}header{padding:8px 0}nav,dialog,.open,footer{display:none!important}.grid{grid-template-columns:repeat(3,1fr);gap:14px;margin:0}.card{break-inside:avoid}.group{break-before:page}.group:first-child{break-before:auto}.name{font-size:1rem}.card em,.card [lang=ta]{font-size:10pt}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div><b>Pallikaranai Marsh · Chennai</b><h1>Winter studies</h1></div>
+<p>40 species and 44 models from <em style="display:inline">The Rising</em>. Open a study to compare poses and field marks. The models and Tamil names await local expert review.</p>
+</header>
+<nav aria-label="Review controls">
+<aside><input type="search" aria-label="Search by name" placeholder="Search by name" autocomplete="off"><select aria-label="Chapter"><option value="">All chapters</option></select></aside>
+<div class="modes" id="global" role="group" aria-label="Pose for all studies"></div>
+<span class="meta" role="status" id="count"></span>
+</nav>
+<div id="plates"></div>
+<p id="empty" hidden>No studies match. Try a shorter name or choose All chapters.</p>
+<footer>
+<p>Still views from the game’s 3D inspector. Each bird is fitted to its frame, so use the listed lengths to compare sizes. The five field recordings are edited excerpts under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Each player credits its source. Please use headphones near wildlife.</p>
+<span>First Light &nbsp;·&nbsp; Winter collection</span>
+</footer>
+</main>
+<dialog aria-labelledby="detail">
+<button class="action close" aria-label="Close study" autofocus>×</button>
+<div class="zoom">
+<div class="image"><img id="large" alt=""><div class="modes" id="single" role="group" aria-label="Study pose"></div></div>
+<article>
+<b id="category"></b><h2 id="detail"></h2><em id="latin"></em><span id="tamil" lang="ta"></span><div id="size" class="small"></div>
+<p id="marks"></p>
+<div class="credit" id="voice"></div>
+<div class="caption"><button class="action" id="prev">← Previous</button><button class="action" id="next">Next →</button></div>
+</article>
+</div>
+</dialog>
+<script id="data" type="application/json">[{"id":"egret","form":"","chapter":"First light","poses":["Resting","Feeding","In flight"],"name":"Little Egret","tamil":"சின்னக்கொக்கு","latin":"Egretta garzetta","marks":"A slim white heron with a black, dagger-like bill. Look for a yellow iris, grey-blue skin in front of the eye and bright yellow toes at the end of black legs.","size":"55–65 cm","images":["./egret-0.webp","./egret-1.webp","./egret-2.webp"]},{"id":"cormorant","form":"","chapter":"First light","poses":["Resting","Drying","In flight"],"name":"Little Cormorant","tamil":"சின்ன நீர்க்காகம்","latin":"Microcarbo niger","marks":"Compact and dark with a steep forehead and a short bill that hooks at the tip. Light picks out the edges of the wing feathers. Some birds have a pale chin outside breeding plumage.","size":"About 51 cm","images":["./cormorant-0.webp","./cormorant-1.webp","./cormorant-2.webp"]},{"id":"wagtail","form":"","chapter":"First light","poses":["Resting","Feeding","In flight"],"name":"White Wagtail","tamil":"வெள்ளை வாலாட்டி","latin":"Motacilla alba","marks":"This winter visitor has a grey mantle, white face and dark crown. A narrow black bib sits below the pale throat. Two pale bars cross the wings and white edges frame the long tail.","size":"About 18 cm","images":["./wagtail-0.webp","./wagtail-1.webp","./wagtail-2.webp"]},{"id":"stilt","form":"Male","chapter":"The rising","poses":["Resting","Feeding","In flight"],"name":"Black-winged Stilt","tamil":"நெடுங்கால் உள்ளான்","latin":"Himantopus himantopus","marks":"The long pink legs carry a white body well above the mud. The bill is straight, black and fine. The crown varies. A female can show a greyer nape and a brown back above the black flight feathers.","size":"About 38 cm","clip":{"author":"Ashwin","page":"https://www.inaturalist.org/observations/219029217","where":"Pallikaranai Marshland Park, Chennai, Tamil Nadu","sound":"./stilt.mp3"},"images":["./stilt-0.webp","./stilt-1.webp","./stilt-2.webp"]},{"id":"stilt-female","form":"Female","chapter":"The rising","poses":["Resting","Feeding","In flight"],"name":"Black-winged Stilt","tamil":"நெடுங்கால் உள்ளான்","latin":"Himantopus himantopus","marks":"The long pink legs carry a white body well above the mud. The bill is straight, black and fine. The crown varies. A female can show a greyer nape and a brown back above the black flight feathers.","size":"About 38 cm","clip":{"author":"Ashwin","page":"https://www.inaturalist.org/observations/219029217","where":"Pallikaranai Marshland Park, Chennai, Tamil Nadu","sound":"./stilt.mp3"},"images":["./stilt-female-0.webp","./stilt-female-1.webp","./stilt-female-2.webp"]},{"id":"woodSand","form":"","chapter":"The rising","poses":["Resting","Feeding","In flight"],"name":"Wood Sandpiper","tamil":"பொரி மண்கொத்தி","latin":"Tringa glareola","marks":"A dainty brown wader with pale flecks on the wing and an eyebrow that continues behind the eye. The legs look yellow-green in good light.","size":"19–21 cm","images":["./woodSand-0.webp","./woodSand-1.webp","./woodSand-2.webp"]},{"id":"marshSand","form":"","chapter":"The rising","poses":["Resting","Feeding","In flight"],"name":"Marsh Sandpiper","tamil":"சதுப்பு மண்கொத்தி","latin":"Tringa stagnatilis","marks":"A pale, upright wader with a white belly. The straight bill looks almost as thin as a reed tip. Greenish legs are long for the size of the body.","size":"22–26 cm","images":["./marshSand-0.webp","./marshSand-1.webp","./marshSand-2.webp"]},{"id":"commonSand","form":"","chapter":"The rising","poses":["Resting","Feeding","In flight"],"name":"Common Sandpiper","tamil":"மண்கொத்தி","latin":"Actitis hypoleucos","marks":"A low brown back, short dull legs and a white wedge reaching up in front of the folded wing. A white bar crosses each wing in flight.","size":"19–21 cm","clip":{"author":"Ashwin A","page":"https://www.inaturalist.org/observations/242012851","where":"Choolissery, Kerala","sound":"./commonSand.mp3"},"images":["./commonSand-0.webp","./commonSand-1.webp","./commonSand-2.webp"]},{"id":"harrier","form":"Female","chapter":"The rising","poses":["Resting","Searching","In flight"],"name":"Western Marsh Harrier","tamil":"சேற்றுப் பூனைப்பருந்து","latin":"Circus aeruginosus","marks":"This female-type bird has a creamy crown and throat above chocolate-brown plumage. Broad fingered wings rise in a shallow V. Adult males look quite different.","size":"48–55 cm","images":["./harrier-0.webp","./harrier-1.webp","./harrier-2.webp"]},{"id":"waterhen","form":"","chapter":"Among the leaves","poses":["Resting","Feeding","In flight"],"name":"White-breasted Waterhen","tamil":"வெண்மார்புக் கானாங்கோழி","latin":"Amaurornis phoenicurus","marks":"White runs from the forehead down the breast. The back is dark slate. A lifted tail reveals chestnut feathers. Long yellow-green toes take the weight on soft ground.","size":"About 32 cm","clip":{"author":"Ashwin A","page":"https://www.inaturalist.org/observations/305737687","where":"Udupi, Karnataka","sound":"./waterhen.mp3"},"images":["./waterhen-0.webp","./waterhen-1.webp","./waterhen-2.webp"]},{"id":"swamphen","form":"","chapter":"Among the leaves","poses":["Resting","Feeding","In flight"],"name":"Grey-headed Swamphen","tamil":"நீலத் தாழைக்கோழி","latin":"Porphyrio poliocephalus","marks":"A bulky blue and purple rail with a greyer head. The red bill continues up the forehead as a shield. Large reddish feet contrast with white under the tail.","size":"About 43 cm","images":["./swamphen-0.webp","./swamphen-1.webp","./swamphen-2.webp"]},{"id":"moorhen","form":"","chapter":"Among the leaves","poses":["Resting","Feeding","In flight"],"name":"Common Moorhen","tamil":"தாழைக்கோழி","latin":"Gallinula chloropus","marks":"An adult has a dark head and breast, brown back and a broken white side stripe. The red bill ends in a yellow tip. White flashes under the raised tail.","size":"32–35 cm","images":["./moorhen-0.webp","./moorhen-1.webp","./moorhen-2.webp"]},{"id":"coot","form":"","chapter":"Among the leaves","poses":["Resting","Feeding","In flight"],"name":"Eurasian Coot","tamil":"நாமக்கோழி","latin":"Fulica atra","marks":"A rounded charcoal body with a darker head, white bill and white frontal shield. The toes have separate lobes that spread on the paddle stroke.","size":"36–38 cm","images":["./coot-0.webp","./coot-1.webp","./coot-2.webp"]},{"id":"bronzeWing","form":"","chapter":"Among the leaves","poses":["Resting","Feeding","In flight"],"name":"Bronze-winged Jacana","tamil":"கருப்பு தாமரைக் கோழி","latin":"Metopidius indicus","marks":"A dark, glossy head and front with a bold white eyebrow. Bronze-green wings meet a rusty rump. Exceptionally long toes spread across the leaves.","size":"28–31 cm","images":["./bronzeWing-0.webp","./bronzeWing-1.webp","./bronzeWing-2.webp"]},{"id":"pheasant","form":"","chapter":"Among the leaves","poses":["Resting","Feeding","In flight"],"name":"Pheasant-tailed Jacana","tamil":"நீளவால் இலைகோழி","latin":"Hydrophasianus chirurgus","marks":"In winter the long breeding tail is gone. Look for a brown back, a dark eye stripe, yellowish hindneck, white underparts and a dark necklace.","size":"29–32 cm in winter","images":["./pheasant-0.webp","./pheasant-1.webp","./pheasant-2.webp"]},{"id":"greyHeron","form":"","chapter":"Patient fishers","poses":["Resting","Feeding","In flight"],"name":"Grey Heron","tamil":"சாம்பல் நாரை","latin":"Ardea cinerea","marks":"A large grey heron with a pale neck marked by dark dashes. A black eyebrow extends into a crest. The yellowish bill looks thick at the base.","size":"90–98 cm","images":["./greyHeron-0.webp","./greyHeron-1.webp","./greyHeron-2.webp"]},{"id":"purpleHeron","form":"","chapter":"Patient fishers","poses":["Resting","Feeding","In flight"],"name":"Purple Heron","tamil":"செந்நாரை","latin":"Ardea purpurea","marks":"A lean heron with a narrow, angular neck. Black stripes follow the chestnut neck below a dark crown. Slate wings contrast with a rich chestnut underside.","size":"78–90 cm","images":["./purpleHeron-0.webp","./purpleHeron-1.webp","./purpleHeron-2.webp"]},{"id":"pondHeron","form":"","chapter":"Patient fishers","poses":["Resting","Feeding","In flight"],"name":"Indian Pond Heron","tamil":"மடையான்","latin":"Ardeola grayii","marks":"The winter bird has a brown back, buff streaked head and neck, and a pale bill tipped black. The sudden white of the open wings can come as a surprise.","size":"42–46 cm","images":["./pondHeron-0.webp","./pondHeron-1.webp","./pondHeron-2.webp"]},{"id":"littleHeron","form":"","chapter":"Patient fishers","poses":["Resting","Feeding","In flight"],"name":"Little Heron","tamil":"சின்ன பச்சைக் கொக்கு","latin":"Butorides atricapilla","marks":"A crouching grey heron with a dark green cap and a stout pointed bill. Pale edges outline the greenish wing coverts. The streaked throat is light down the centre. Older guides include it under Striated Heron.","size":"40–45 cm","images":["./littleHeron-0.webp","./littleHeron-1.webp","./littleHeron-2.webp"]},{"id":"nightHeron","form":"","chapter":"Patient fishers","poses":["Resting","Feeding","In flight"],"name":"Black-crowned Night Heron","tamil":"வக்கா","latin":"Nycticorax nycticorax","marks":"A compact adult with a black cap and saddle, grey wings, white forehead, red eye and yellowish legs. Young birds are brown with pale spots.","size":"58–65 cm","clip":{"author":"Ashwin A","page":"https://www.inaturalist.org/observations/277280934","where":"Thrissur, Kerala","sound":"./nightHeron.mp3"},"images":["./nightHeron-0.webp","./nightHeron-1.webp","./nightHeron-2.webp"]},{"id":"reef","form":"","chapter":"Among the egrets","poses":["Resting","Feeding","In flight"],"name":"Western Reef Egret","tamil":"கரைக் கொக்கு","latin":"Egretta gularis","marks":"This dark morph has slate-grey feathers and a contrasting white chin and throat. A brownish yellow bill droops at the tip. The toes are yellow. There is also a white morph.","size":"55–65 cm","images":["./reef-0.webp","./reef-1.webp","./reef-2.webp"]},{"id":"greatEgret","form":"","chapter":"Among the egrets","poses":["Resting","Feeding","In flight"],"name":"Great Egret","tamil":"நெடலைக் கொக்கு","latin":"Ardea alba","marks":"The largest white heron here has a long neck with a pronounced kink. In nonbreeding plumage the bill is yellow. The gape extends behind the eye. Feet and legs are dark.","size":"83–103 cm","images":["./greatEgret-0.webp","./greatEgret-1.webp","./greatEgret-2.webp"]},{"id":"intermediate","form":"","chapter":"Among the egrets","poses":["Resting","Feeding","In flight"],"name":"Intermediate Egret","tamil":"நடுவாந்திரக் கொக்கு","latin":"Ardea intermedia","marks":"A medium white heron with a rounder forehead and thicker neck than the Great Egret. The yellowish bill can show a dark tip. The gape ends under the eye.","size":"65–72 cm","images":["./intermediate-0.webp","./intermediate-1.webp","./intermediate-2.webp"]},{"id":"cattle","form":"","chapter":"Among the egrets","poses":["Resting","Feeding","In flight"],"name":"Eastern Cattle Egret","tamil":"உண்ணிக்கொக்கு","latin":"Ardea coromanda","marks":"A stocky white egret with a rounded head, short neck and stout yellow bill. A winter bird lacks the full orange-buff breeding flush.","size":"46–56 cm","images":["./cattle-0.webp","./cattle-1.webp","./cattle-2.webp"]},{"id":"watercock","form":"","chapter":"Between stems","poses":["Resting","Feeding","In flight"],"name":"Watercock","tamil":"தண்ணீர்க் கோழி","latin":"Gallicrex cinerea","marks":"In this winter plumage the male has a buff face, brown back with dark streaking, barred flanks and greenish legs. Its bright breeding shield is absent.","size":"About 43 cm","images":["./watercock-0.webp","./watercock-1.webp","./watercock-2.webp"]},{"id":"yellowBittern","form":"","chapter":"Between stems","poses":["Resting","Feeding","In flight"],"name":"Yellow Bittern","tamil":"மஞ்சள் குருகு","latin":"Botaurus sinensis","marks":"A small, slim bittern with a long pointed bill. This male has a dark crown, straw-buff neck and contrasting dark flight feathers and tail.","size":"About 38 cm","images":["./yellowBittern-0.webp","./yellowBittern-1.webp","./yellowBittern-2.webp"]},{"id":"blackBittern","form":"","chapter":"Between stems","poses":["Resting","Feeding","In flight"],"name":"Black Bittern","tamil":"கருங்குருகு","latin":"Botaurus flavicollis","marks":"A dark, secretive heron. The adult male has slate upperparts and yellow down the side of the neck. Dark streaks break up the paler front.","size":"55–65 cm","images":["./blackBittern-0.webp","./blackBittern-1.webp","./blackBittern-2.webp"]},{"id":"cinnamon","form":"","chapter":"Between stems","poses":["Resting","Feeding","In flight"],"name":"Cinnamon Bittern","tamil":"செங்குருகு","latin":"Botaurus cinnamomeus","marks":"The adult male has warm reddish brown wings, back and crown. A darker vertical line marks the buff front of the neck. Females have heavier streaking.","size":"40–41 cm","images":["./cinnamon-0.webp","./cinnamon-1.webp","./cinnamon-2.webp"]},{"id":"stork","form":"","chapter":"Bills in the water","poses":["Resting","Feeding","In flight"],"name":"Painted Stork","tamil":"மஞ்சள்மூக்கு நாரை","latin":"Mycteria leucocephala","marks":"Adults have an orange bare face, heavy yellow bill, black breast band and patterned wings. The bright pink feathers sit towards the back of the folded wing.","size":"93–102 cm","images":["./stork-0.webp","./stork-1.webp","./stork-2.webp"]},{"id":"ibis","form":"","chapter":"Bills in the water","poses":["Resting","Feeding","In flight"],"name":"Black-headed Ibis","tamil":"வெள்ளை அரிவாள்மூக்கன்","latin":"Threskiornis melanocephalus","marks":"The bare head and upper neck are black against white body feathers. A long black bill curves steadily down. The legs are dark.","size":"65–76 cm","images":["./ibis-0.webp","./ibis-1.webp","./ibis-2.webp"]},{"id":"glossy","form":"","chapter":"Bills in the water","poses":["Resting","Feeding","In flight"],"name":"Glossy Ibis","tamil":"சின்ன அரிவாள்மூக்கன்","latin":"Plegadis falcinellus","marks":"A slim, down-curved bill and dark body. Winter birds look brown with fine pale streaks on the neck. The wing can catch a metallic green or bronze sheen.","size":"48–66 cm","images":["./glossy-0.webp","./glossy-1.webp","./glossy-2.webp"]},{"id":"pelican","form":"","chapter":"Bills in the water","poses":["Resting","Feeding","In flight"],"name":"Spot-billed Pelican","tamil":"புள்ளி அலகு கூழைக்கடா","latin":"Pelecanus philippensis","marks":"A heavy pale body rides high on the water. Look for a grey, tousled crest and a row of dark spots along the adult’s huge pinkish upper bill.","size":"125–152 cm","images":["./pelican-0.webp","./pelican-1.webp","./pelican-2.webp"]},{"id":"pintail","form":"Male","chapter":"Winter rafts","poses":["Resting","Feeding","In flight"],"name":"Northern Pintail","tamil":"ஊசிவால் வாத்து","latin":"Anas acuta","marks":"The winter drake is slim with a brown head, white breast and a stripe up each side of the neck. Long central feathers give the tail its needle point. The female has a plain tan face, mottled flanks and a shorter pointed tail.","size":"51–76 cm","images":["./pintail-0.webp","./pintail-1.webp","./pintail-2.webp"]},{"id":"pintail-female","form":"Female","chapter":"Winter rafts","poses":["Resting","Feeding","In flight"],"name":"Northern Pintail","tamil":"ஊசிவால் வாத்து","latin":"Anas acuta","marks":"The winter drake is slim with a brown head, white breast and a stripe up each side of the neck. Long central feathers give the tail its needle point. The female has a plain tan face, mottled flanks and a shorter pointed tail.","size":"51–76 cm","images":["./pintail-female-0.webp","./pintail-female-1.webp","./pintail-female-2.webp"]},{"id":"shoveler","form":"Male","chapter":"Winter rafts","poses":["Resting","Feeding","In flight"],"name":"Northern Shoveler","tamil":"தட்டைவாயன்","latin":"Spatula clypeata","marks":"The broad, spoon-shaped bill is distinctive in both sexes. A drake has a green head, yellow eye and chestnut sides. A female has a broad orange bill and flecked brown head.","size":"43–52 cm","images":["./shoveler-0.webp","./shoveler-1.webp","./shoveler-2.webp"]},{"id":"shoveler-female","form":"Female","chapter":"Winter rafts","poses":["Resting","Feeding","In flight"],"name":"Northern Shoveler","tamil":"தட்டைவாயன்","latin":"Spatula clypeata","marks":"The broad, spoon-shaped bill is distinctive in both sexes. A drake has a green head, yellow eye and chestnut sides. A female has a broad orange bill and flecked brown head.","size":"43–52 cm","images":["./shoveler-female-0.webp","./shoveler-female-1.webp","./shoveler-female-2.webp"]},{"id":"garganey","form":"Male","chapter":"Winter rafts","poses":["Resting","Feeding","In flight"],"name":"Garganey","tamil":"நீலச்சிறகு வாத்து","latin":"Spatula querquedula","marks":"A small dabbling duck. A drake in full plumage has a white eyebrow curving back across a brown head. The open wing shows blue-grey coverts. The female has a dark eye stripe, a finer buff eyebrow and a pale patch at the bill base.","size":"36–41 cm","images":["./garganey-0.webp","./garganey-1.webp","./garganey-2.webp"]},{"id":"garganey-female","form":"Female","chapter":"Winter rafts","poses":["Resting","Feeding","In flight"],"name":"Garganey","tamil":"நீலச்சிறகு வாத்து","latin":"Spatula querquedula","marks":"A small dabbling duck. A drake in full plumage has a white eyebrow curving back across a brown head. The open wing shows blue-grey coverts. The female has a dark eye stripe, a finer buff eyebrow and a pale patch at the bill base.","size":"36–41 cm","images":["./garganey-female-0.webp","./garganey-female-1.webp","./garganey-female-2.webp"]},{"id":"spotDuck","form":"","chapter":"Winter rafts","poses":["Resting","Feeding","In flight"],"name":"Indian Spot-billed Duck","tamil":"புள்ளிமூக்கு வாத்து","latin":"Anas poecilorhyncha","marks":"A large mottled brown duck. A bold dark stripe crosses the pale face. The black bill has a bright yellow band towards its tip and can have red marks near the base.","size":"55–63 cm","images":["./spotDuck-0.webp","./spotDuck-1.webp","./spotDuck-2.webp"]},{"id":"whistling","form":"","chapter":"Winter rafts","poses":["Resting","Feeding","In flight"],"name":"Lesser Whistling Duck","tamil":"சின்ன சீழ்க்கைச் சிறகி","latin":"Dendrocygna javanica","marks":"A small upright duck with a light tan head and neck, dark cap and chestnut underparts. Reddish upper tail feathers show against the darker back.","size":"38–41 cm","clip":{"author":"Alen A P","page":"https://www.inaturalist.org/observations/277031179","where":"Kerala","sound":"./whistling.mp3"},"images":["./whistling-0.webp","./whistling-1.webp","./whistling-2.webp"]},{"id":"roller","form":"","chapter":"Along the branches","poses":["Resting","Feeding","In flight"],"name":"Indian Roller","tamil":"பனங்காடை","latin":"Coracias benghalensis","marks":"A stocky hunter with a stout dark bill. Fine white shafts run down a russet throat. The brown mantle gives way to turquoise and deep blue bands on the open wings.","size":"26–27 cm","images":["./roller-0.webp","./roller-1.webp","./roller-2.webp"]},{"id":"myna","form":"","chapter":"Along the branches","poses":["Resting","Feeding","In flight"],"name":"Common Myna","tamil":"மைனா","latin":"Acridotheres tristis","marks":"A brown body with a nearly black hood and tail. The bill and legs are yellow. White tips edge the tail and a broad white patch shows across the spread primaries.","size":"23–26 cm","images":["./myna-0.webp","./myna-1.webp","./myna-2.webp"]},{"id":"kingfisher","form":"","chapter":"Along the branches","poses":["Resting","Feeding","In flight"],"name":"White-throated Kingfisher","tamil":"வெண்மார்பு மீன்கொத்தி","latin":"Halcyon smyrnensis","marks":"The bill is long and stout, the head deep chestnut. A white patch extends down the breast. Turquoise wing coverts meet a black patch, with white visible when the wings open.","size":"About 27 cm","images":["./kingfisher-0.webp","./kingfisher-1.webp","./kingfisher-2.webp"]},{"id":"beeEater","form":"","chapter":"Along the branches","poses":["Resting","Feeding","In flight"],"name":"Asian Green Bee-eater","tamil":"சின்னப் பஞ்சுருட்டான்","latin":"Merops orientalis","marks":"Slim and bright green with a warmer golden crown, a blue-green throat and a narrow dark necklace. The fine black bill curves down. A pair of long tail streamers marks the adult.","size":"About 16–18 cm, plus streamers","images":["./beeEater-0.webp","./beeEater-1.webp","./beeEater-2.webp"]}]</script>
+<script>
+const birds=JSON.parse(document.querySelector('#data').textContent)
+const get=id=>document.getElementById(id)
+const chapter=document.querySelector('select'),input=document.querySelector('input')
+const dialog=document.querySelector('dialog'),plates=get('plates')
+const sections=[...new Set(birds.map(s=>s.chapter))]
+const controls=['Resting','Behaviour','In flight']
+const label=b=>b.name+(b.form?' · '+b.form:'')
+const voice=get('voice')
+let current,pose=0,selected=0,visible=birds
+for(const name of sections)chapter.append(new Option(name,name))
+function modes(place,names,which,update){
+  place.replaceChildren()
+  names.forEach((name,i)=>{
+    const b=document.createElement('button')
+    b.textContent=name
+    b.setAttribute('aria-pressed',String(i===which))
+    b.onclick=()=>{
+      for(const el of place.children)el.setAttribute('aria-pressed',String(el===b))
+      update(i)
+    }
+    place.append(b)
+  })
+}
+function showPose(i){
+  selected=i
+  get('large').src=current.images[i]
+  get('large').alt=label(current)+' · '+current.poses[i]
+}
+function removeVoice(){
+  voice.querySelector('audio')?.pause()
+  voice.replaceChildren()
+}
+function study(b){
+  current=b
+  removeVoice()
+  get('category').textContent=b.chapter+(b.form?' · '+b.form:'')
+  for(const [place,value] of Object.entries({detail:b.name,latin:b.latin,tamil:b.tamil,size:b.size,marks:b.marks}))get(place).textContent=value
+  showPose(selected)
+  modes(get('single'),b.poses,selected,showPose)
+  voice.hidden=!b.clip
+  if(b.clip){
+    const track=document.createElement('audio')
+    track.controls=true
+    track.preload='metadata'
+    track.src=b.clip.sound
+    track.setAttribute('aria-label','Recording of '+b.name)
+    const link=document.createElement('a')
+    link.href=b.clip.page
+    link.textContent='© '+b.clip.author+' · '+b.clip.where
+    voice.append(link,track,'CC BY 4.0 · Excerpt, filtered and levelled')
+  }
+  for(const id of ['prev','next'])get(id).hidden=visible.length<2
+  if(!dialog.open)dialog.showModal()
+  dialog.scrollTop=0
+}
+function step(by){
+  study(visible[(visible.indexOf(current)+visible.length+by)%visible.length])
+}
+function draw(){
+  plates.replaceChildren()
+  const term=input.value.toLowerCase().trim().normalize()
+  visible=birds.filter(b=>(!chapter.value||chapter.value===b.chapter)&&[label(b),b.tamil,b.latin].some(s=>s.toLowerCase().normalize().includes(term)))
+  get('count').textContent=visible.length+' '+(visible.length===1?'study':'studies')
+  get('empty').hidden=visible.length!==0
+  for(const name of sections){
+    const items=visible.filter(b=>b.chapter===name)
+    if(!items.length)continue
+    const group=document.createElement('div')
+    group.className='group'
+    group.innerHTML='<section><b></b><h2></h2></section><div class="grid"></div>'
+    group.querySelector('b').textContent=String(sections.indexOf(name)+1).padStart(2,'0')
+    group.querySelector('h2').textContent=name
+    for(const b of items){
+      const el=document.createElement('button')
+      el.className='card'
+      el.id=b.id
+      el.innerHTML='<span class="picture"><span class="plate"><img alt=""><span class="form"></span></span><span aria-hidden="true" class="open">+</span></span><span class="name"></span><em></em><span lang="ta"></span>'
+      el.querySelector('img').src=b.images[pose]
+      el.querySelector('.form').textContent=b.form
+      el.querySelector('.name').textContent=b.name
+      el.querySelector('em').textContent=b.latin
+      el.querySelector('[lang]').textContent=b.tamil
+      el.onclick=()=>{selected=pose;study(b)}
+      group.querySelector('.grid').append(el)
+    }
+    plates.append(group)
+  }
+}
+get('prev').onclick=()=>step(-1)
+get('next').onclick=()=>step(1)
+function dismiss(){
+  removeVoice()
+  dialog.close()
+}
+document.querySelector('.close').onclick=dismiss
+dialog.oncancel=removeVoice
+dialog.onclose=()=>{if(!dialog.open)removeVoice()}
+dialog.onkeydown=e=>{
+  if(e.target.closest('audio'))return
+  if(e.key==='ArrowLeft')step(-1)
+  if(e.key==='ArrowRight')step(1)
+}
+dialog.onclick=e=>{
+  if(e.target!==dialog)return
+  const box=dialog.getBoundingClientRect()
+  if(e.clientX<box.left||e.clientY<box.top||e.clientX>box.right||e.clientY>box.bottom)dismiss()
+}
+input.oninput=draw
+chapter.onchange=draw
+modes(get('global'),controls,pose,i=>{pose=i;draw()})
+draw()
+const requested=birds.find(b=>b.id===new URLSearchParams(location.search).get('bird'))
+if(requested)study(requested)
+</script>
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!doctype html>
+<!-- Run in an isolated, fresh Safari profile on a local test origin.
+     Copy next to the built index.html temporarily. Never put in public/. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+  <title>First Light · Tree line check</title>
+</head>
+<body>
+  <div id="app"></div>
+  <script type="module">
+    const routes=['trees','quiet','dive','west','feeding','check']
+    const url=new URL(location.href)
+    const key='tree-line-qa'
+    const get=q=>document.querySelector(q)
+    const frame=()=>new Promise(r=>requestAnimationFrame(()=>r(performance.now())))
+    const report=document.createElement('pre')
+    report.style.cssText='position:fixed;z-index:11000;left:4%;top:6%;padding:13px;white-space:pre-wrap;max-width:92%;pointer-events:none;font:13px/1.5 monospace;color:#fff9e7;background:#092c23eb;border-radius:10px'
+    function status(msg){
+      ;(get('dialog[open]')||document.body).append(report)
+      report.textContent=msg
+    }
+    function fail(err){status('FAIL · '+err+'\n'+(get('.notice')?.textContent||get('#toast')?.textContent||''))}
+    window.addEventListener('error',e=>fail(e.message))
+    window.addEventListener('unhandledrejection',e=>fail(e.reason))
+    async function until(q){
+      const begin=performance.now()
+      while(!get(q)){
+        if(await frame()-begin>12000)throw Error('Waiting for '+q)
+      }
+      return get(q)
+    }
+    const click=async q=>(await until(q)).click()
+    const act=name=>click('[data-act="'+name+'"]')
+    const wait=ms=>new Promise(r=>setTimeout(r,ms))
+    function require(ok,message){if(!ok)throw Error(message)}
+    async function test(){
+      const route=url.searchParams.get('walk')
+      require(url.searchParams.has('dev')&&url.searchParams.has('hideDev')&&routes.includes(route),'Open ?dev&hideDev&seed=2481&walk=trees in a fresh profile')
+      const html=await fetch('index.html').then(r=>r.text())
+      const source=new DOMParser().parseFromString(html,'text/html')
+      const css=document.createElement('link')
+      css.rel='stylesheet'
+      css.href=source.querySelector('link[rel="stylesheet"]').getAttribute('href')
+      document.head.append(css)
+      await import(source.querySelector('script[type="module"]').getAttribute('src'))
+      await until('#app[data-ready]')
+      const m=window.marsh
+      const start=performance.now()
+      const at=async t=>{
+        while(m.snapshot().tick<t){
+          if(await frame()-start>20000)throw Error('Stalled at tick '+m.snapshot().tick)
+        }
+      }
+      let info=route==='trees'?'WebGL 2 · '+m.resolution().join(' × ')+' · DPR '+devicePixelRatio:sessionStorage.getItem(key)
+      require(info,'No previous trial')
+      const measure=async(name,duration)=>{
+        const zero=await frame(),first=m.snapshot().tick
+        let now=zero,n=0
+        while(now-zero<duration){now=await frame();n++}
+        require(m.snapshot().tick>first,'Field paused')
+        info+='\n'+name+' '+n+' / '+Math.round(now-zero)+' ms · '+(1000*n/(now-zero)).toFixed(1)+' fps'
+      }
+      async function photo(id,title){
+        await click('#shoot')
+        await until('[data-page=review]')
+        const button=get('[data-act="'+id+'"]')
+        if(button)button.click()
+        else{
+          const select=await until('#other-bird')
+          select.value=id
+          select.dispatchEvent(new Event('change',{bubbles:true}))
+        }
+        await act('save')
+        await until('[data-page=entry] #turntable[aria-busy=false]')
+        require(get('#dialog-title').textContent===title,'Unexpected subject')
+        await act('journal')
+        await until('.print')
+        require(get('.print-title').textContent.trim()===title,'Unconfirmed '+title)
+      }
+      if(route==='trees'){
+        await at(32)
+        require(m.snapshot().power>=5.99,'Roller lens')
+        await measure('Perch  ',5000)
+        await photo('roller','Indian Roller')
+      }else if(route==='quiet'){
+        await at(20)
+        require((await m.capture()).pixels['kingfisher-branch-11']===0,'Visitor already visible')
+        await measure('Arrival',5600)
+        await at(199)
+        require((await m.capture()).target?.id==='kingfisher-branch-11','Failed to settle')
+      }else if(route==='dive'){
+        await at(340)
+        require((await m.capture()).target?.id==='kingfisher-branch-11','No bird on the branch')
+        await measure('Dive   ',5300)
+        const k=m.snapshot().birds.find(b=>b.id==='kingfisher-branch-11')
+        require(k?.state==='rest'&&k.food==='fish','No fish after return')
+        await photo('kingfisher','White-throated Kingfisher')
+      }else if(route==='west'){
+        await at(118)
+        await measure('Flight ',5400)
+        const ducks=m.snapshot().birds.filter(b=>b.state==='fly'&&b.id.startsWith('crossing-spotDuck-'))
+        require(ducks.length>=8,'No flight over the west')
+        info+='\n'+ducks.length+' ducks in flight'
+        require((await m.capture()).target?.species==='spotDuck','Flight outside camera')
+      }else if(route==='feeding'){
+        require(m.snapshot().tick===0,'Feeding clock was running')
+        m.step(117)
+        await wait(530)
+        await photo('egret','Little Egret')
+      }else{
+        await click('#open-journal')
+        await until('[data-act=photo-2]')
+        const cards=Array.from(document.querySelectorAll('.print'))
+        require(cards.length===3,'Expected three records')
+        for(const [i,name] of ['The shallows','Quiet bank','Tree line'].entries()){
+          require(cards[i].innerText.includes(name),'Missing lookout '+name)
+        }
+        for(const card of cards){
+          const img=card.querySelector('img')
+          await img.decode()
+          require(img.naturalWidth>255,'Photo failed to reload')
+        }
+        await act('photo-0')
+        const note=await until('.observation')
+        require(/Catching a fish/.test(note.innerText),'No recorded catch')
+        await act('back')
+        await act('photo-1')
+        const returned=await until('.observation')
+        require(/Catching a fish/.test(returned.innerText),'No recorded catch after diving')
+        await act('back')
+        await act('photo-2')
+        await act('guide')
+        await until('#turntable[aria-busy=false]')
+        require(get('#dialog-title').textContent==='Indian Roller','Unexpected first record')
+        await act('glide')
+        await act('right')
+        status('PASS · Simulator Safari\n'+info+'\n3 photos reopened · 2 catches\n3 view names match\nRoller flight study rotated')
+        return
+      }
+      sessionStorage.setItem(key,info)
+      url.searchParams.set('walk',routes[routes.indexOf(route)+1])
+      if(route==='west')url.searchParams.set('pause','1')
+      else url.searchParams.delete('pause')
+      location.replace(url)
+    }
+    test().catch(fail)
+  </script>
+</body>
+</html>

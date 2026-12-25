@@ -1,0 +1,87 @@
+<!doctype html>
+<!-- A Vite dev fixture for an isolated Safari simulator profile. Never part
+     of the build. Run with ?dev=1&hideDev&seed=46 in a clean test profile. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+  <link rel="icon" href="/emblem.svg">
+  <title>Safari field check</title>
+</head>
+<body>
+  <div id="app"></div>
+  <script type="module">
+    const args=new URLSearchParams(location.search)
+    const output=document.createElement('pre')
+    output.style.cssText='position:fixed;top:8%;left:5%;font:14px/1.45 monospace;z-index:10000;background:#142c22eb;color:white;padding:14px;white-space:pre-wrap;max-width:90%;pointer-events:none;border-radius:10px'
+    const frame=()=>new Promise(r=>requestAnimationFrame(()=>r(performance.now())))
+    const get=s=>document.querySelector(s)
+    function status(s){
+      ;(get('dialog[open]')||document.body).append(output)
+      output.textContent=s
+    }
+    function fail(message){status('FAIL · '+message+'\n'+(get('.notice')?.textContent||get('#toast')?.textContent||''))}
+    window.addEventListener('error',e=>fail(e.message))
+    window.addEventListener('unhandledrejection',e=>fail(e.reason))
+    async function until(selector){
+      const t=performance.now()
+      while(!get(selector)){
+        if(await frame()-t>18000)throw Error('Waiting for '+selector)
+      }
+      return get(selector)
+    }
+    async function click(sel){(await until(sel)).click()}
+    const act=s=>click('[data-act="'+s+'"]')
+    async function cadence(){
+      const t=await frame(),start=window.marsh.snapshot().tick
+      let now=t,n=0
+      while(now-t<5000){now=await frame();n++}
+      if(window.marsh.snapshot().tick<=start)throw Error('Clock stopped')
+      return n+' frames / '+Math.round(now-t)+' ms · '+(1000*n/(now-t)).toFixed(1)+' fps'
+    }
+    async function run(){
+      if(!args.has('dev')||!args.has('seed'))throw Error('Set dev=1 and seed in an isolated test profile')
+      await import('../src/main.ts')
+      await until('#app[data-ready]')
+      const key='safari-probe-'+args.get('seed')
+      if(args.has('verify')){
+        await click('#open-journal')
+        const card=await until('.print')
+        if(!card.textContent.includes('Little Egret'))throw Error('Wrong saved subject')
+        const img=card.querySelector('img')
+        await img.decode()
+        if(img.naturalWidth<256)throw Error('Photograph unavailable')
+        await act('guide')
+        await act('species-egret')
+        await until('#specimen')
+        await act('right')
+        const measurements=sessionStorage.getItem(key)
+        if(!measurements)throw Error('No measurements in session')
+        if(!args.has('clean'))status('PASS · iOS Simulator Safari\n'+measurements+'\nPhotograph and ID saved\nJournal reopened after reload\n3D study reopened')
+        return
+      }
+      const env='Canvas '+window.marsh.resolution().join(' × ')+', DPR '+devicePixelRatio
+      status(env+'\nMeasuring field cadence')
+      for(let i=0;i<20;i++)await frame()
+      const field=await cadence()
+      status(env+'\nField '+field+'\nMeasuring binocular cadence')
+      await click('#optics')
+      await until('#optics[aria-pressed=true]')
+      while(window.marsh.snapshot().power<5.98)await frame()
+      const binocular=await cadence()
+      sessionStorage.setItem(key,env+'\nField '+field+'\nLens  '+binocular)
+      await click('#shoot')
+      await until('[data-page=review]')
+      await act('egret')
+      await act('save')
+      await until('[data-page=entry]')
+      if(get('#dialog-title').textContent!=='Little Egret')throw Error('Wrong title after ID')
+      await act('journal')
+      await until('.print')
+      args.set('verify','1')
+      location.replace('?'+args)
+    }
+    run().catch(e=>fail(e.message))
+  </script>
+</body>
+</html>

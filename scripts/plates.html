@@ -1,0 +1,21 @@
+<!doctype html>
+<meta charset="utf-8"/>
+<link rel="icon" href="data:,"><title>Local bird model check</title>
+<style>*{margin:0}body{background:#e9e8dd}canvas{width:100vw;height:100vh;display:block}p{position:absolute;left:16px;top:12px;font:15px system-ui;color:#64665a}</style>
+<canvas></canvas><p></p>
+<script type="module">
+import {Inspector} from '../src/render/inspector.ts'
+import {species} from '../src/sim/optics.ts'
+const view=new Inspector(document.querySelector('canvas'))
+window.ids=species
+window.plate=async(id,pose,az,el,zoom,time=0)=>{
+  await view.show(id.replace('-female',''),id.endsWith('-female'))
+  view.pose=pose
+  view.reset()
+  view.clock=time
+  view.rotate(az,el)
+  view.zoomBy(zoom)
+  document.querySelector('p').textContent=id
+  for(let j=0;j<5;j++)await new Promise(requestAnimationFrame)
+}
+</script>

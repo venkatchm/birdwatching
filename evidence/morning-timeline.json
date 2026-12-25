@@ -1,0 +1,186 @@
+{
+  "width": 1440,
+  "height": 900,
+  "fps": 30,
+  "frames": 9007,
+  "sourceFrames": 14537,
+  "videoSeconds": 300.233,
+  "audioOffset": 0.064,
+  "timeline": [
+    {
+      "seconds": 3.83,
+      "tick": 116,
+      "name": "Photograph · shallows"
+    },
+    {
+      "seconds": 6.86,
+      "tick": 116,
+      "name": "Study · egret"
+    },
+    {
+      "seconds": 15.63,
+      "tick": 164,
+      "name": "West pool"
+    },
+    {
+      "seconds": 25.31,
+      "tick": 455,
+      "name": "Across the sunrise"
+    },
+    {
+      "seconds": 28.04,
+      "tick": 537,
+      "name": "Tree line"
+    },
+    {
+      "seconds": 34.88,
+      "tick": 740,
+      "name": "Photograph · roller-branch-0"
+    },
+    {
+      "seconds": 37.91,
+      "tick": 740,
+      "name": "Study · roller"
+    },
+    {
+      "seconds": 51.69,
+      "tick": 948,
+      "name": "Photograph · myna-branch-2"
+    },
+    {
+      "seconds": 54.71,
+      "tick": 948,
+      "name": "Study · myna"
+    },
+    {
+      "seconds": 62.74,
+      "tick": 1070,
+      "name": "Two bee-eaters"
+    },
+    {
+      "seconds": 66.91,
+      "tick": 1195,
+      "name": "Reading the trail"
+    },
+    {
+      "seconds": 69.71,
+      "tick": 1233,
+      "name": "Walking to Mudflat bend"
+    },
+    {
+      "seconds": 90.3,
+      "tick": 1849,
+      "name": "Photograph · mudflat"
+    },
+    {
+      "seconds": 93.33,
+      "tick": 1849,
+      "name": "Study · wagtail"
+    },
+    {
+      "seconds": 112.59,
+      "tick": 1931,
+      "name": "The rising"
+    },
+    {
+      "seconds": 116.09,
+      "tick": 1931,
+      "name": "Long Pool"
+    },
+    {
+      "seconds": 121.25,
+      "tick": 2085,
+      "name": "Photograph · watcher"
+    },
+    {
+      "seconds": 124.28,
+      "tick": 2085,
+      "name": "Study · harrier"
+    },
+    {
+      "seconds": 144.54,
+      "tick": 2322,
+      "name": "First lift"
+    },
+    {
+      "seconds": 150.1,
+      "tick": 2488,
+      "name": "Stilts in flight"
+    },
+    {
+      "seconds": 165.83,
+      "tick": 2959,
+      "name": "Photograph · stilt-4"
+    },
+    {
+      "seconds": 168.85,
+      "tick": 2959,
+      "name": "Study · stilt"
+    },
+    {
+      "seconds": 171.22,
+      "tick": 2959,
+      "name": "A call from Pallikaranai"
+    },
+    {
+      "seconds": 194.88,
+      "tick": 3225,
+      "name": "Photograph · woodSand-5"
+    },
+    {
+      "seconds": 196.87,
+      "tick": 3225,
+      "name": "An uncertain photograph"
+    },
+    {
+      "seconds": 203.48,
+      "tick": 3369,
+      "name": "Quiet bank"
+    },
+    {
+      "seconds": 212.45,
+      "tick": 3639,
+      "name": "The dive"
+    },
+    {
+      "seconds": 220.89,
+      "tick": 3891,
+      "name": "Photograph · kingfisher-branch-11"
+    },
+    {
+      "seconds": 223.9,
+      "tick": 3891,
+      "name": "Study · kingfisher"
+    },
+    {
+      "seconds": 233.07,
+      "tick": 3991,
+      "name": "Reviewing the photographs"
+    },
+    {
+      "seconds": 240.96,
+      "tick": 3991,
+      "name": "Study · woodSand"
+    },
+    {
+      "seconds": 248.43,
+      "tick": 3991,
+      "name": "Eight sightings"
+    },
+    {
+      "seconds": 251.77,
+      "tick": 3991,
+      "name": "The photo story"
+    },
+    {
+      "seconds": 267.52,
+      "tick": 4011,
+      "name": "Among the reeds"
+    },
+    {
+      "seconds": 281.21,
+      "tick": 4379,
+      "name": "Lily beds"
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0d1b18">
+<title>The Rising · Pallikaranai Marsh</title>
+<link rel="icon" href="../public/emblem.svg">
+<style>
+:root{color-scheme:dark;--ivory:#fcf6e6;--gold:#f1cd86;--muted:#b0bdb3;--line:#ffffff20;background:#0e1b18;color:var(--ivory);font:15px/1.5 system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 46% -24%,#283f34,transparent 62%);min-height:100vh}
+main{width:min(1360px,94vw);margin:auto;padding:clamp(16px,3.2vh,54px) 0 26px}
+header,.identity,.switch,footer,.links,.description,.chapters button,.small{display:flex;align-items:center;gap:14px}
+header,footer,.description,.chapters button{justify-content:space-between}
+.identity img{width:54px}
+h1,h2,p{margin:0}
+h1{font:normal clamp(30px,3.3vw,54px)/1.1 Georgia,serif;letter-spacing:-.04em}
+h2,.kicker,.small{font-weight:600;color:var(--gold);letter-spacing:.17em;text-transform:uppercase;font-size:11px}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:4px}
+.switch{border-radius:999px;border:1px solid var(--line);gap:4px;padding:4px;background:#101d18}
+.switch a{white-space:nowrap;padding:10px 15px;border-radius:999px;font-size:14px;font-weight:540;line-height:1.2}
+.switch a[aria-current]{color:#192a21;background:var(--ivory)}
+.switch a:not([aria-current]){color:var(--muted)}
+.show{margin:clamp(20px,3vh,36px) 0;display:grid;grid-template-columns:minmax(0,1fr) min(25%,300px);gap:clamp(23px,2.8vw,48px);align-items:start}
+figure{margin:0}
+.screen{background:#09100e;aspect-ratio:8/5;border-radius:12px;position:relative;overflow:hidden;box-shadow:0 25px 75px #070d0b44}
+video{display:block;width:100%;height:100%;object-fit:contain}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+button:hover{color:var(--gold)}
+button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.launch{position:absolute;inset:0 0 55px;width:100%;display:grid;place-content:center;justify-items:center}
+.launch[hidden]{display:none}
+.launch span{display:flex;align-items:center;gap:12px;font-weight:600;background:#fff7e9;color:#14281e;border-radius:100px;padding:14px 24px;box-shadow:0 7px 24px #02150960;transform:translateY(24px)}
+.launch:hover span{background:#ffe0a3}
+.screen.close-up .launch{bottom:max(54px,23%);align-content:end}
+.screen.close-up .launch span{transform:none}
+.launch svg{width:15px;height:15px}
+.description{font-size:13px;color:var(--muted);margin:14px 0 0;gap:10px;flex-wrap:wrap}
+.description a{color:var(--ivory)}
+aside{padding-top:5px}
+.summary{font:normal clamp(19px,1.7vw,26px)/1.33 Georgia,serif;margin:10px 0 24px;letter-spacing:-.017em;text-wrap:pretty}
+.chapters{margin-top:12px;border-bottom:1px solid var(--line)}
+.chapters button{width:100%;text-align:left;border-top:1px solid var(--line);padding:clamp(10px,1.5vh,19px) 4px;gap:6px;line-height:1.3}
+.chapters button span{font-variant-numeric:tabular-nums;font-size:12.5px;color:var(--muted)}
+.chapters button[aria-current],.chapters button[aria-current] span{color:var(--gold)}
+aside>a{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:24px;color:var(--gold)}
+footer{font-size:12px;flex-wrap:wrap;padding-top:20px;border-top:1px solid var(--line)}
+footer p{max-width:67ch;color:var(--muted)}
+footer a{color:#e9dec4}
+.links{gap:18px;flex-wrap:wrap}
+details{color:var(--muted);font-size:12px;margin-top:14px;max-width:750px}
+details a{color:#f3e4c7}
+summary{cursor:pointer}
+details p{margin-top:9px;line-height:1.7}
+@media(min-width:1100px){main{max-width:calc(118vh + 326px)}}
+@media(max-width:950px){
+ .show{grid-template-columns:1fr;gap:20px}.summary{margin:6px 0 16px}.chapters{display:grid;grid-template-columns:1fr 1fr;column-gap:22px}
+ main{width:min(94vw,840px)}.identity img{width:45px}.switch a{padding:10px 14px;font-size:13px}
+}
+@media(max-width:873px){
+ .identity img{width:46px}header{flex-direction:column;align-items:start;gap:18px}.switch{width:100%}
+ .switch a{flex:1;text-align:center;padding:12px 1px;font-size:12px;white-space:nowrap}
+ .switch #dive{flex:.74}.switch #full,.switch #morning,.switch #reeds{flex:1.1}main{width:92vw}.show{margin:16px 0}
+ .screen{border-radius:7px}.chapters{grid-template-columns:1fr}.chapters button{min-height:45px;padding:10px 0;font-size:14px}
+ .description{margin-top:11px;font-size:12px}.description a{white-space:nowrap}.launch span{padding:11px 17px;font-size:14px}
+ .links{gap:14px}.kicker{font-size:10px}.summary{font-size:20px}aside{padding:0 2px 10px}
+}
+@media(max-width:500px){.switch{display:grid;grid-template-columns:repeat(3,1fr);border-radius:23px;gap:2px}.switch a{font-size:13px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="identity"><img src="../public/emblem.svg" alt=""><div><div class="kicker">Pallikaranai Marsh · Chennai</div><h1>The Rising</h1></div></div>
+  <nav aria-label="Recording" class="switch">
+    <a href="?film=morning" id="morning">Full walk</a>
+    <a href="?film=trees" id="trees">Tree line</a>
+    <a href="?film=dive" id="dive">Dive</a>
+    <a href="?film=trailer" id="trailer">Trailer</a>
+    <a href="?film=full" id="full">Long Pool</a>
+    <a href="?film=reeds" id="reeds">Reed Walk</a>
+  </nav>
+</header>
+<section class="show">
+  <figure>
+    <div class="screen">
+      <video controls playsinline preload="metadata" poster="rising-wheel.png" aria-label="Screen recording of the Pallikaranai Marsh game"></video>
+      <button class="launch" type="button"><span><svg viewBox="0 0 12 14" aria-hidden="true"><path fill="currentColor" d="M0 0l12 7-12 7Z"/></svg><b id="start">Play recording</b></span></button>
+    </div>
+    <figcaption class="description"><span id="info" aria-live="polite">Recorded gameplay · Field sound</span><a id="save" href="rising.mp4" download>Save MP4 ↓</a></figcaption>
+  </figure>
+  <aside>
+    <div class="small">Winter morning · 06:42</div>
+    <p class="summary">A harrier leaves its perch. Watch the first few stilts lift, then follow the turn above Long Pool.</p>
+    <h2 id="cues">In this recording</h2>
+    <div class="chapters" aria-labelledby="cues"></div>
+    <a href="http://127.0.0.1:4173/?walk=rising">Play at Long Pool <span aria-hidden="true">↗</span></a>
+  </aside>
+</section>
+<footer>
+  <p>Recorded in Chrome with guided mouse and keyboard input. The sound comes from the game. No narration or music.</p>
+  <div class="links"><a href="rising-inspector.png">Bird study</a><a href="rising-journal.png">Journal</a><a href="rising-wagtail.png">Wagtail</a><a href="rising-story.jpg">Photo story</a></div>
+</footer>
+<details>
+  <summary>Field recordings and credits</summary>
+  <p>Only the <a href="https://www.inaturalist.org/observations/219029217">Black-winged Stilt by Ashwin</a> was recorded at Pallikaranai. The five bird recordings in the game also include <a href="https://www.inaturalist.org/observations/305737687">White-breasted Waterhen</a>, <a href="https://www.inaturalist.org/observations/242012851">Common Sandpiper</a> and <a href="https://www.inaturalist.org/observations/277280934">Black-crowned Night Heron</a> by Ashwin A, and <a href="https://www.inaturalist.org/observations/277031179">Lesser Whistling Duck</a> by Alen A P.</p>
+  <p>The dawn chorus comes from <a href="https://commons.wikimedia.org/wiki/File:Birds_Perungalathur_Reserved_Forest.wav">Perungalathur Reserved Forest by Mk170101</a>. These recordings use <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The water is <a href="https://freesound.org/people/Bheemasena/sounds/427366/">Singanallur Lake by Bheemasena</a> under CC0. Recordings were excerpted, filtered, levelled, placed in stereo and encoded. The environment loops. The trailer uses real-time excerpts from the earlier Long Pool walk.</p>
+  <p><a href="../public/credits.html">Game sources and recording credits</a> · <a href="first-light.mp4">Original walk</a> · <a href="highlights.mp4">Original trailer</a></p>
+</details>
+<noscript><a href="morning.mp4">Open the morning walk</a> · <a href="tree-line.mp4">Open Tree line</a> · <a href="kingfisher.mp4">Open the dive</a> · <a href="rising-trailer.mp4">Open trailer</a> · <a href="rising.mp4">Open Long Pool</a> · <a href="rising-reeds.mp4">Open Reed Walk</a></noscript>
+</main>
+<script src="watch-chapters.js"></script>
+<script>
+const get = id=>document.getElementById(id)
+const requested=new URLSearchParams(location.search).get('film')
+const film=['full','trailer','reeds','trees','dive'].includes(requested)?requested:'morning'
+const video = document.querySelector('video')
+const launch = document.querySelector('.launch')
+const markers = document.querySelector('.chapters')
+if(['trees','dive'].includes(film))document.querySelector('.screen').classList.add('close-up')
+const stamp=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0')
+const play=()=>video.play().catch(()=>get('info').textContent='Use the video controls or save the MP4 to play it locally.')
+launch.onclick=play
+get(film).setAttribute('aria-current','page')
+get('start').textContent=film==='reeds'?'Play Reed Walk':film==='full'?'Play full walk':'Play trailer'
+get('save').href=film==='reeds'?'rising-reeds.mp4':film==='full'?'rising.mp4':'rising-trailer.mp4'
+if(film==='morning'){
+  get('start').textContent='Play morning walk'
+  get('save').href='morning.mp4'
+  video.poster='morning-sunrise.png'
+  document.title='First Light · Pallikaranai Marsh'
+  document.querySelector('h1').textContent='First Light'
+  document.querySelector('.summary').textContent='Five minutes on the marsh. Follow the ducks from West pool, search the low branches and wait by the water for a kingfisher.'
+  const link=document.querySelector('aside>a')
+  link.href='http://127.0.0.1:4173/'
+  link.firstChild.nodeValue='Play from the trailhead '
+  document.querySelector('footer p').textContent='One continuous walk in Chrome with scripted keyboard and mouse input. The clock pauses while you read or review a photograph.'
+  document.querySelector('.links').innerHTML='<a href="morning-inspector.png">Bird study</a><a href="morning-journal.png">Journal</a><a href="morning-catch.png">The catch</a><a href="morning-story.jpg">Photo story</a>'
+}else if(film==='dive'){
+  get('start').textContent='Play the dive'
+  get('save').href='kingfisher.mp4'
+  video.poster='kingfisher-close.png'
+  document.title='Quiet bank · Pallikaranai Marsh'
+  document.querySelector('h1').textContent='Quiet bank'
+  document.querySelector('.summary').textContent='Watch the bare branch above the water. A tilt of the head gives away the moment before the dive.'
+  const link=document.querySelector('aside>a')
+  link.href='http://127.0.0.1:4173/?walk=dive'
+  link.firstChild.nodeValue='Watch from the bank '
+  document.querySelector('footer p').textContent='One continuous observation with the game’s normal controls. The audio is the field ambience. There is no added bird call or splash effect.'
+  document.querySelector('.links').innerHTML='<a href="kingfisher-close.png">The catch</a><a href="kingfisher-photo.png">Journal</a><a href="?film=trees">Watch Tree line</a>'
+}else if(film==='trees'){
+  get('start').textContent='Play Tree line'
+  get('save').href='tree-line.mp4'
+  video.poster='tree-line-roller.png'
+  document.title='Tree line · Pallikaranai Marsh'
+  document.querySelector('h1').textContent='Tree line'
+  document.querySelector('.summary').textContent='Turn left at the rail. Follow the flashes of blue, then watch a quiet branch over the water.'
+  const link=document.querySelector('aside>a')
+  link.href='http://127.0.0.1:4173/?walk=trees'
+  link.firstChild.nodeValue='Play at Tree line '
+  document.querySelector('footer p').textContent='Nine real-time excerpts from the game in Chrome, with scripted camera moves and the original field recordings.'
+  document.querySelector('.links').innerHTML='<a href="tree-line-inspector.png">Bird study</a><a href="tree-line-journal.png">Journal</a><a href="tree-line-record.png">The catch</a><a id="models" href="studies/index.html">All models</a>'
+  if(location.protocol==='file:')get('models').href='winter-studies.html'
+}else if(film==='reeds'){
+  video.poster='rising-gap.png'
+  document.querySelector('h1').textContent='Reed Walk'
+  document.title='Reed Walk · Pallikaranai Marsh'
+  document.querySelector('.summary').textContent='Stop at an opening in the fence. The water looks empty. Keep an eye on the stems to the left.'
+  const link=document.querySelector('aside>a')
+  link.href='http://127.0.0.1:4173/?walk=reeds'
+  link.firstChild.nodeValue='Play at Reed Walk '
+}
+video.src=get('save').href
+video.onplay=()=>launch.hidden=true
+video.onended=()=>{launch.hidden=false;get('start').textContent='Watch again'}
+video.onerror=()=>{launch.hidden=true;get('info').textContent='Keep the MP4 files in the same folder as this page.'}
+video.onloadedmetadata=()=>get('info').textContent=stamp(Math.round(video.duration))+' · '+video.videoWidth+' × '+video.videoHeight+' · Recorded gameplay'
+const cues=window.walkChapters?.[film]||[]
+const controls=cues.map(([seconds,name])=>{
+  const button=document.createElement('button')
+  button.textContent=name
+  const span=document.createElement('span')
+  span.textContent=stamp(seconds)
+  button.append(span)
+  button.onclick=()=>{video.currentTime=seconds;play()}
+  markers.append(button)
+  return button
+})
+video.ontimeupdate=()=>controls.forEach((button,i)=>{
+  if(video.currentTime>=cues[i][0] && video.currentTime<(cues[i+1]?.[0]??Infinity))button.setAttribute('aria-current','true')
+  else button.removeAttribute('aria-current')
+})
+</script>
+</body>
+</html>

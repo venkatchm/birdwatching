@@ -1,0 +1,107 @@
+{
+  "source": "evidence/morning-trace.json",
+  "seed": 2481,
+  "ticks": 4943,
+  "scope": "Simulated habitat during the recorded walk. Includes off-camera birds. Surface lifts exclude interrupted strikes, unfinished movements and aerial dives. Photos refer to the exact shutter tick.",
+  "surface": {
+    "complete": 3511,
+    "empty": 0,
+    "interrupted": 4,
+    "unfinished": 5,
+    "feedingSpecies": 35,
+    "foods": {
+      "larva": 801,
+      "beetle": 805,
+      "shrimp": 574,
+      "worm": 304,
+      "fish": 391,
+      "shoot": 522,
+      "frog": 111,
+      "snake": 3
+    },
+    "first": {
+      "larva": {
+        "id": "commonSand-0",
+        "contact": 57,
+        "lift": 64
+      },
+      "beetle": {
+        "id": "stilt-19",
+        "contact": 58,
+        "lift": 66
+      },
+      "shrimp": {
+        "id": "stilt-18",
+        "contact": 67,
+        "lift": 74
+      },
+      "worm": {
+        "id": "commonSand-1",
+        "contact": 68,
+        "lift": 77
+      },
+      "fish": {
+        "id": "ibis-2",
+        "contact": 77,
+        "lift": 93
+      },
+      "shoot": {
+        "id": "pheasant-1",
+        "contact": 88,
+        "lift": 96
+      },
+      "frog": {
+        "id": "cinnamon-0",
+        "contact": 125,
+        "lift": 137
+      },
+      "snake": {
+        "id": "greyHeron-0",
+        "contact": 558,
+        "lift": 577
+      }
+    }
+  },
+  "photos": [
+    {
+      "tick": 116,
+      "id": "shallows",
+      "food": "fish"
+    },
+    {
+      "tick": 740,
+      "id": "roller-branch-0",
+      "food": null
+    },
+    {
+      "tick": 948,
+      "id": "myna-branch-2",
+      "food": null
+    },
+    {
+      "tick": 1849,
+      "id": "mudflat",
+      "food": null
+    },
+    {
+      "tick": 2085,
+      "id": "watcher",
+      "food": null
+    },
+    {
+      "tick": 2959,
+      "id": "stilt-4",
+      "food": null
+    },
+    {
+      "tick": 3225,
+      "id": "woodSand-5",
+      "food": null
+    },
+    {
+      "tick": 3891,
+      "id": "kingfisher-branch-11",
+      "food": "fish"
+    }
+  ]
+}

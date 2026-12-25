@@ -1,0 +1,117 @@
+<!doctype html>
+<!-- A static release fixture for an isolated Safari simulator profile. Never part
+     of the build. Run with ?dev=1&hideDev&seed=2481&walk=rising in a clean test profile. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+  <link rel="icon" href="/emblem.svg">
+  <title>Safari · Long Pool</title>
+</head>
+<body>
+  <div id="app"></div>
+  <script type="module">
+    const args=new URLSearchParams(location.search)
+    const output=document.createElement('pre')
+    output.style.cssText='position:fixed;top:8%;left:5%;font:14px/1.45 monospace;z-index:10000;background:#142c22eb;color:white;padding:14px;white-space:pre-wrap;max-width:90%;pointer-events:none;border-radius:10px'
+    const frame=()=>new Promise(r=>requestAnimationFrame(()=>r(performance.now())))
+    const get=s=>document.querySelector(s)
+    function status(s){
+      ;(get('dialog[open]')||document.body).append(output)
+      output.textContent=s
+    }
+    function fail(message){status('FAIL · '+message+'\n'+(get('.notice')?.textContent||get('#toast')?.textContent||''))}
+    window.addEventListener('error',e=>fail(e.message))
+    window.addEventListener('unhandledrejection',e=>fail(e.reason))
+    async function until(selector){
+      const t=performance.now()
+      while(!get(selector)){
+        if(await frame()-t>18000)throw Error('Waiting for '+selector)
+      }
+      return get(selector)
+    }
+    async function click(sel){(await until(sel)).click()}
+    const act=s=>click('[data-act="'+s+'"]')
+    async function cadence(){
+      const t=await frame(),start=window.marsh.snapshot().tick
+      let now=t,n=0
+      while(now-t<5000){now=await frame();n++}
+      if(window.marsh.snapshot().tick<=start)throw Error('Clock stopped')
+      return n+' frames / '+Math.round(now-t)+' ms · '+(1000*n/(now-t)).toFixed(1)+' fps'
+    }
+async function run(){
+      if(!args.has('dev')||args.get('walk')!=='rising')throw Error('Use the isolated Long Pool test profile')
+      const t=await fetch('./index.html').then(r=>r.text())
+      const source=new DOMParser().parseFromString(t,'text/html')
+      const css=document.createElement('link')
+      css.rel='stylesheet'
+      css.href=source.querySelector('link[rel="stylesheet"]').getAttribute('href')
+      document.head.append(css)
+      await import(source.querySelector('script[type="module"]').getAttribute('src'))
+      await until('#app[data-ready]')
+      const key='rising-check-'+args.get('seed')
+      if(args.has('verify')){
+        await click('#open-journal')
+        const card=await until('.print')
+        if(!card.textContent.includes('Black-winged Stilt'))throw Error('Wrong saved subject')
+        const img=card.querySelector('img')
+        await img.decode()
+        if(img.naturalWidth<256)throw Error('Photograph unavailable')
+        await act('guide')
+        await act('part-1')
+        await act('species-stilt')
+        await until('#specimen')
+        await until('#turntable[aria-busy=false]')
+        await act('female')
+        await until('#turntable[aria-busy=false]')
+        await act('glide')
+        await act('right')
+        const records=sessionStorage.getItem(key)
+        if(!records)throw Error('No measurements in session')
+        if(!args.has('clean'))status('PASS · Simulator Safari\n'+records+'\nStilt ID and photo reopened\nFlight study rotated')
+        return
+      }
+      const m=window.marsh
+      let info='WebGL 2 · '+m.resolution().join(' × ')+' · DPR '+devicePixelRatio
+      status(info+'\nMeasuring field cadence')
+      for(let i=0;i<20;i++)await frame()
+      info+='\nField   '+await cadence()
+      status(info+'\nMeasuring lens cadence')
+      await click('#optics')
+      await until('#optics[aria-pressed=true]')
+      while(m.snapshot().power<5.98)await frame()
+      info+='\nLens    '+await cadence()
+      await click('#optics')
+      status(info+'\nMeasuring the rising')
+      while(m.passage().age<17)await frame()
+      if(m.snapshot().birds.filter(b=>b.state==='fly').length<40)throw Error('Flock did not rise')
+      info+='\nFlight  '+await cadence()
+      status(info+'\nWaiting for landing')
+      while(m.passage().age<31)await frame()
+      sessionStorage.setItem(key,info)
+      await click('#trail')
+      await act('visit-rising')
+      // Aim from the actual trail stop at the front string of stilts.
+      // The central sightline through a portrait screen hits the egrets.
+      const target=m.frame().find(b=>b.id==='stilt-7').center
+      const p=m.snapshot().player
+      m.act({type:'look',yaw:Math.atan2(target.x-p.x,target.z-p.z)-p.yaw,
+        pitch:Math.atan2(target.y-p.y,Math.hypot(target.x-p.x,target.z-p.z))-p.pitch})
+      await click('#optics')
+      await until('#optics[aria-pressed=true]')
+      while(m.snapshot().power<5.98)await frame()
+      await click('#shoot')
+      await until('[data-page=review]')
+      await act('stilt')
+      await act('save')
+      await until('[data-page=entry]')
+      if(get('#dialog-title').textContent!=='Black-winged Stilt')throw Error('Wrong title after ID')
+      await act('journal')
+      await until('.print')
+      args.set('verify','1')
+      location.replace('?'+args)
+    }
+    run().catch(e=>fail(e.message))
+  </script>
+</body>
+</html>

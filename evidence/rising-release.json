@@ -1,0 +1,1316 @@
+{
+  "game": "First Light · The Rising",
+  "archive": {
+    "path": "evidence/rising-web.zip",
+    "bytes": 79884327,
+    "sha256": "c359a89faf13c240c8630969ba7df6b46b76297ddf59cbe0c83d8dddcd45ea8b"
+  },
+  "videos": [
+    {
+      "path": "evidence/morning.mp4",
+      "bytes": 130290967,
+      "sha256": "ad4f9cafec037ab1b89fd4ba10ab53e134f22fbf0c4349c05c061d2bd30a0a56",
+      "seconds": 300.233333,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    {
+      "path": "evidence/rising.mp4",
+      "bytes": 128402763,
+      "sha256": "7c7cfdbf5d255179f8039a4c25f1fb66feb6c8204fbc46d87bf1ead974bb58f4",
+      "seconds": 300.266667,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    {
+      "path": "evidence/rising-trailer.mp4",
+      "bytes": 22870128,
+      "sha256": "03fc6155e3c7a38dac808ade0727ad1765889531ab20f1c9a3f0a405fc3d61d4",
+      "seconds": 60,
+      "dimensions": [
+        1152,
+        720
+      ]
+    },
+    {
+      "path": "evidence/rising-reeds.mp4",
+      "bytes": 49024263,
+      "sha256": "3e33eb324b9c5e97d0ce3daf6c46f046ff9a778516980d0c070f487da7b35ee3",
+      "seconds": 59.666667,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    {
+      "path": "evidence/tree-line.mp4",
+      "bytes": 44228258,
+      "sha256": "2130b6d1ea3f13f66d2b199a57c3fc57dfdd697928e5238e5e080090e9dd46a9",
+      "seconds": 60,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    {
+      "path": "evidence/kingfisher.mp4",
+      "bytes": 7181421,
+      "sha256": "32b5b082304fa13f8409f5fc07c260edb8209917aa09722e5c882a9fe20d5eec",
+      "seconds": 27,
+      "dimensions": [
+        1440,
+        900
+      ]
+    }
+  ],
+  "replays": [
+    {
+      "path": "evidence/field-walk.json",
+      "bytes": 7147,
+      "sha256": "9154e12fc0c88fbcccfeae94f35956a754c277984aedc53d1c020b373cfbd56c",
+      "version": 1,
+      "ticks": 427,
+      "events": 45,
+      "photos": [
+        "shallows",
+        "timber",
+        "mudflat"
+      ]
+    },
+    {
+      "path": "evidence/recording-trace.json",
+      "bytes": 318326,
+      "sha256": "d878bba00c4b751abd7161ef6ec0480c82dbd12bba8c6a34f9764c8c92894466",
+      "version": 1,
+      "ticks": 3941,
+      "events": 442,
+      "photos": [
+        "shallows",
+        "timber",
+        "mudflat"
+      ]
+    },
+    {
+      "path": "evidence/production-trace.json",
+      "bytes": 7253,
+      "sha256": "e7993f5e0b03deb7176a8feb64cfa7a76ba18a4610a8a2976ef8d03497da7449",
+      "version": 1,
+      "ticks": 427,
+      "events": 45,
+      "photos": [
+        "shallows",
+        "timber",
+        "mudflat"
+      ]
+    },
+    {
+      "path": "evidence/rising-trace.json",
+      "bytes": 1330273,
+      "sha256": "10d05b6010e57d360070f9d07c84683b7c60f71291cad5dc45434a235dbb407e",
+      "version": 2,
+      "ticks": 4575,
+      "events": 11566,
+      "photos": [
+        "mudflat",
+        "watcher",
+        "stilt-4",
+        "woodSand-5",
+        "pelican-0",
+        "shoveler-4"
+      ]
+    },
+    {
+      "path": "evidence/rising-production-trace.json",
+      "bytes": 126004,
+      "sha256": "5f519c83e84ed0473205687619f720766b5c399d4d32c157d0791d418eb5dc42",
+      "version": 5,
+      "ticks": 438,
+      "events": 1316,
+      "photos": [
+        "shallows",
+        "timber",
+        "mudflat"
+      ]
+    },
+    {
+      "path": "evidence/morning-trace.json",
+      "bytes": 1864682,
+      "sha256": "81a809958631029f1d04ad7a7f4c6ebebe08ede2afe683ac9712027f3ac5a194",
+      "version": 5,
+      "ticks": 4943,
+      "events": 15762,
+      "photos": [
+        "shallows",
+        "roller-branch-0",
+        "myna-branch-2",
+        "mudflat",
+        "watcher",
+        "stilt-4",
+        "woodSand-5",
+        "kingfisher-branch-11"
+      ]
+    },
+    {
+      "path": "evidence/tree-line-traces/turn.json",
+      "bytes": 52382,
+      "sha256": "7f8ff87cbed3ba6024a3cfd7094d0aa2754ab60c7acec5d05048722898f0bdc7",
+      "version": 5,
+      "ticks": 251,
+      "events": 647,
+      "photos": [
+        "roller-branch-0"
+      ]
+    },
+    {
+      "path": "evidence/tree-line-traces/myna.json",
+      "bytes": 20840,
+      "sha256": "a3e582adc205a4344fe001896799beff26b8951a73a2b6f1c5faa6d6058a847b",
+      "version": 5,
+      "ticks": 173,
+      "events": 356,
+      "photos": [
+        "myna-branch-2"
+      ]
+    },
+    {
+      "path": "evidence/tree-line-traces/pair.json",
+      "bytes": 20963,
+      "sha256": "9d7988c3b486c7886397f800bb830c54a00da5b7d4f1f5c309fb6bb292adf177",
+      "version": 5,
+      "ticks": 174,
+      "events": 358,
+      "photos": [
+        "beeEater-branch-6"
+      ]
+    },
+    {
+      "path": "evidence/tree-line-traces/footsteps.json",
+      "bytes": 25842,
+      "sha256": "196d661bb6cb595b7dbf57d567136cfeda25314195c67d1a1294fdd5eeab9571",
+      "version": 5,
+      "ticks": 191,
+      "events": 445,
+      "photos": []
+    },
+    {
+      "path": "evidence/tree-line-traces/visitor.json",
+      "bytes": 38600,
+      "sha256": "fbf5aba4fddbd55b792d397445bc5d6dfa06a4f6382c8e64ed3dd949dc3eef6c",
+      "version": 5,
+      "ticks": 256,
+      "events": 661,
+      "photos": [
+        "kingfisher-branch-11"
+      ]
+    },
+    {
+      "path": "evidence/tree-line-traces/flock.json",
+      "bytes": 73275,
+      "sha256": "898480acc552f1ba23ffb40c43e7078d6b3428dcfa90655da0122c8960333c58",
+      "version": 5,
+      "ticks": 352,
+      "events": 1023,
+      "photos": []
+    },
+    {
+      "path": "evidence/tree-line-traces/sky.json",
+      "bytes": 115642,
+      "sha256": "973193b41181140a0be25fdd30b1c503daba8d59d00249aa57d8d2ddee916d18",
+      "version": 5,
+      "ticks": 564,
+      "events": 1709,
+      "photos": []
+    },
+    {
+      "path": "evidence/tree-line-traces/mud.json",
+      "bytes": 37697,
+      "sha256": "bb6514baa4bd51f082a80f3f22215c2df5ae70fe2ba562ce8263282d26c965a9",
+      "version": 5,
+      "ticks": 252,
+      "events": 651,
+      "photos": []
+    },
+    {
+      "path": "evidence/tree-line-traces/catch.json",
+      "bytes": 7957,
+      "sha256": "68d3051aa040fbf1ba43727bc7e8a7d0af91ec49d73284f4be261bbe958f88f5",
+      "version": 5,
+      "ticks": 115,
+      "events": 132,
+      "photos": [
+        "shallows"
+      ]
+    }
+  ],
+  "earlierTests": {
+    "path": "evidence/pre-tree-line-tests.zip",
+    "bytes": 5536,
+    "sha256": "8e5e1e6139427c84ed90361d7c17f35821470d4af92131f841e57c961188f1f3"
+  },
+  "browserTests": 52,
+  "originalTestFiles": 17,
+  "simulationAndAssetTests": 113,
+  "observations": [
+    {
+      "path": "evidence/tree-line-traces/turn.json",
+      "bytes": 52382,
+      "sha256": "7f8ff87cbed3ba6024a3cfd7094d0aa2754ab60c7acec5d05048722898f0bdc7"
+    },
+    {
+      "path": "evidence/tree-line-traces/myna.json",
+      "bytes": 20840,
+      "sha256": "a3e582adc205a4344fe001896799beff26b8951a73a2b6f1c5faa6d6058a847b"
+    },
+    {
+      "path": "evidence/tree-line-traces/pair.json",
+      "bytes": 20963,
+      "sha256": "9d7988c3b486c7886397f800bb830c54a00da5b7d4f1f5c309fb6bb292adf177"
+    },
+    {
+      "path": "evidence/tree-line-traces/footsteps.json",
+      "bytes": 25842,
+      "sha256": "196d661bb6cb595b7dbf57d567136cfeda25314195c67d1a1294fdd5eeab9571"
+    },
+    {
+      "path": "evidence/tree-line-traces/visitor.json",
+      "bytes": 38600,
+      "sha256": "fbf5aba4fddbd55b792d397445bc5d6dfa06a4f6382c8e64ed3dd949dc3eef6c"
+    },
+    {
+      "path": "evidence/tree-line-traces/flock.json",
+      "bytes": 73275,
+      "sha256": "898480acc552f1ba23ffb40c43e7078d6b3428dcfa90655da0122c8960333c58"
+    },
+    {
+      "path": "evidence/tree-line-traces/sky.json",
+      "bytes": 115642,
+      "sha256": "973193b41181140a0be25fdd30b1c503daba8d59d00249aa57d8d2ddee916d18"
+    },
+    {
+      "path": "evidence/tree-line-traces/mud.json",
+      "bytes": 37697,
+      "sha256": "bb6514baa4bd51f082a80f3f22215c2df5ae70fe2ba562ce8263282d26c965a9"
+    },
+    {
+      "path": "evidence/tree-line-traces/catch.json",
+      "bytes": 7957,
+      "sha256": "68d3051aa040fbf1ba43727bc7e8a7d0af91ec49d73284f4be261bbe958f88f5"
+    },
+    {
+      "path": "evidence/morning-trace.json",
+      "bytes": 1864682,
+      "sha256": "81a809958631029f1d04ad7a7f4c6ebebe08ede2afe683ac9712027f3ac5a194"
+    }
+  ],
+  "studies": 44,
+  "validatedShutterAngles": 80,
+  "walkingApproaches": 12,
+  "walks": {
+    "path": "evidence/western-approach.json",
+    "bytes": 6629,
+    "sha256": "8332d1d6483eb54357dd15756494f1a88ec0646f8acfe89ac47dbdbbf816dd80"
+  },
+  "foraging": {
+    "path": "evidence/morning-foraging.json",
+    "bytes": 2029,
+    "sha256": "9808887600516407f343eff5c57a123b48f973906f8946849c456d89a180776e"
+  },
+  "index": {
+    "path": "evidence/watch.html",
+    "bytes": 13770,
+    "sha256": "de8fa00a86632b76f7a6b92d60acbf705516e02f1457ded16d659befb00f219d"
+  },
+  "review": {
+    "path": "evidence/winter-studies.html",
+    "bytes": 6520783,
+    "sha256": "354f163c9dbc3b13adacfc9b534168c12c154678777f05f14d24dd86ba3eac10"
+  },
+  "provenance": {
+    "path": "public/assets/sound/recordings.json",
+    "bytes": 5207,
+    "sha256": "4c76bb8a1dabc720aef98ced7845e2b45f189a8e00f000aede57626a096407fc"
+  },
+  "glbs": [
+    {
+      "path": "art/models/beeEater-low.glb",
+      "bytes": 208376,
+      "sha256": "0708e0977a52e1f88555659e5576d2f1491593c41617949cb83b97f718111528"
+    },
+    {
+      "path": "art/models/beeEater.glb",
+      "bytes": 2764272,
+      "sha256": "47dabc717e2af83a5ba676762c049846b0d5df261672bbc441e29325c6c5fb65"
+    },
+    {
+      "path": "art/models/blackBittern-low.glb",
+      "bytes": 194132,
+      "sha256": "299e0ed36b45d72e19db9cf23a4402f45c89b444f70695462bee6fd60fe58def"
+    },
+    {
+      "path": "art/models/blackBittern.glb",
+      "bytes": 2480464,
+      "sha256": "45247d80aac4a462e13ca2175425438c770c4fbc54ae1a9f455c0557082a3ab8"
+    },
+    {
+      "path": "art/models/bronzeWing-low.glb",
+      "bytes": 189212,
+      "sha256": "100eef0a4e5377944c045fba11370e74d9aa3373afb2a202dac9db1c703894ac"
+    },
+    {
+      "path": "art/models/bronzeWing.glb",
+      "bytes": 2383456,
+      "sha256": "a282eb48d497b227367ecc785724813906bde613bb3165edb0cf808e6abeacc8"
+    },
+    {
+      "path": "art/models/cattle-low.glb",
+      "bytes": 198700,
+      "sha256": "40d066916044b5a4596024ebf1f411010ae83d416d18b6a4c5a5887fc074c92a"
+    },
+    {
+      "path": "art/models/cattle.glb",
+      "bytes": 2491316,
+      "sha256": "2b49952707ef2a2b8ff20107b63840a26ee49409aed987aafeaaf154171f5688"
+    },
+    {
+      "path": "art/models/cinnamon-low.glb",
+      "bytes": 194120,
+      "sha256": "5b41fc702a8d0b34f8b3575fd836ed95f5a562e7ed5a6d1dc3fedfd1da26b139"
+    },
+    {
+      "path": "art/models/cinnamon.glb",
+      "bytes": 2480456,
+      "sha256": "68125789a0bad1d35e34a0b85adeff0413f4f26b6a07296c7ad57d75a4535fa9"
+    },
+    {
+      "path": "art/models/commonSand-low.glb",
+      "bytes": 189504,
+      "sha256": "0770d96ee1ddc6b4d7536e2c973ace3e479b8c451223fd1698b350ba8f974e23"
+    },
+    {
+      "path": "art/models/commonSand.glb",
+      "bytes": 2311112,
+      "sha256": "fac821932b744910c0846005cf8acea4ba2d53905ac1c6026f12e916fa7a89a1"
+    },
+    {
+      "path": "art/models/coot-low.glb",
+      "bytes": 230112,
+      "sha256": "330c150e59cb62606345115506af995ef504dffa12d543ac205f345921542f53"
+    },
+    {
+      "path": "art/models/coot.glb",
+      "bytes": 2513836,
+      "sha256": "cfb0105d2dc116921e69ade8df8d693e21e7c5a5e0196cd7b766e23ae46ec6c6"
+    },
+    {
+      "path": "art/models/cormorant-low.glb",
+      "bytes": 300568,
+      "sha256": "9f5095bfe80874c821e2c9375408f9d9ac2aa8296dc0d3d249a22fc5ab13fcca"
+    },
+    {
+      "path": "art/models/cormorant.glb",
+      "bytes": 2739432,
+      "sha256": "6fb904fee05d89ddd735dd14e2a4e44ddba92b4ba6c8abfa1b0fc959e6def5ee"
+    },
+    {
+      "path": "art/models/egret-low.glb",
+      "bytes": 301684,
+      "sha256": "b3004861a759ccf85169139ef8b9f555a461448e18b8f0f1db57ec3c79647671"
+    },
+    {
+      "path": "art/models/egret.glb",
+      "bytes": 2609984,
+      "sha256": "e8cbee472c781df594dffa5ad1e29fbb38a885c9c2ed2b7ecfe0775b6e59172a"
+    },
+    {
+      "path": "art/models/garganey-female-low.glb",
+      "bytes": 188320,
+      "sha256": "e2968ffc07225fd221a2e426928635bf95c0bd971b2a63637094ad75c4222449"
+    },
+    {
+      "path": "art/models/garganey-female.glb",
+      "bytes": 2442248,
+      "sha256": "24ce04dcadd8a5311c13365b227b539db9495dcfcb9462215109a12323f4e8c6"
+    },
+    {
+      "path": "art/models/garganey-low.glb",
+      "bytes": 210956,
+      "sha256": "42a5c73fd503a7a9556de6e49452254aa3d5c2c0e64270a7092ac5bc7e5c8b2c"
+    },
+    {
+      "path": "art/models/garganey.glb",
+      "bytes": 2573168,
+      "sha256": "137527aa2b45faaf1c11de333eaf56c0a5c7ae6a77a148bb124d33cf3bf725ef"
+    },
+    {
+      "path": "art/models/glossy-low.glb",
+      "bytes": 183780,
+      "sha256": "ad56f73b0617be86080f56292610b65ec53b783c38f6fcb7e89dbca6b988bb73"
+    },
+    {
+      "path": "art/models/glossy.glb",
+      "bytes": 2435444,
+      "sha256": "74982c673356eeb6e6a17d85e220918efba33ad4cef2480cf9a35561ac2aa9c3"
+    },
+    {
+      "path": "art/models/greatEgret-low.glb",
+      "bytes": 198708,
+      "sha256": "77ec3d94db34d4e6e4547b2f2205f56413cfd2477f96df5a37b6e8c7f26b7130"
+    },
+    {
+      "path": "art/models/greatEgret.glb",
+      "bytes": 2491324,
+      "sha256": "f64b3707abd1ce04f6422c689db9807130f8776ed053e4334e8101b9aad6be36"
+    },
+    {
+      "path": "art/models/greyHeron-low.glb",
+      "bytes": 208620,
+      "sha256": "7704b1542d7e94972468b5f1f8fd06fe77483323c891f22beebba213fb0ce44d"
+    },
+    {
+      "path": "art/models/greyHeron.glb",
+      "bytes": 2520948,
+      "sha256": "2b1159c7fff67afa2a65d6e50fe9e6de6196b30396e61d085f9370479131ff69"
+    },
+    {
+      "path": "art/models/harrier-low.glb",
+      "bytes": 194120,
+      "sha256": "5db21894997fb38d4f6679719bdde7a1454d6b813e672193273b3340a0f269cb"
+    },
+    {
+      "path": "art/models/harrier.glb",
+      "bytes": 2492696,
+      "sha256": "be72e2d9cb8191f39bbeec88463ab3ba01f316ac698cd58647f720280503fcbb"
+    },
+    {
+      "path": "art/models/ibis-low.glb",
+      "bytes": 183764,
+      "sha256": "de199a41b2ad9e2ca54b6533bceb9704f9ace138a3562494c758b4d75e17ba9c"
+    },
+    {
+      "path": "art/models/ibis.glb",
+      "bytes": 2355348,
+      "sha256": "5e12837f0368deb5c9eebb90682df098361f4226c4d32263c5cbdd27ed49679c"
+    },
+    {
+      "path": "art/models/intermediate-low.glb",
+      "bytes": 198708,
+      "sha256": "77900bad949aba47e3b06be4944faeb81c0208b2b5ac258213cb99b551ec1141"
+    },
+    {
+      "path": "art/models/intermediate.glb",
+      "bytes": 2491328,
+      "sha256": "cc16bf63c8bde9b33e396592110b04a96eb9625c2e0ecb6f28b648351b822961"
+    },
+    {
+      "path": "art/models/kingfisher-low.glb",
+      "bytes": 202648,
+      "sha256": "b0d6639251f7dd0299f5cabd31c497b8a9e36e8805a5db2035b1699aa072f4f3"
+    },
+    {
+      "path": "art/models/kingfisher.glb",
+      "bytes": 2700608,
+      "sha256": "6b5e2e5424c9df512b7404e47e266e6abea728b595ce7cb2306ffa40443689b7"
+    },
+    {
+      "path": "art/models/littleHeron-low.glb",
+      "bytes": 208628,
+      "sha256": "0deb818c13ce3de0929013e83088e24344881f2d81470b180b44a0d18a313aeb"
+    },
+    {
+      "path": "art/models/littleHeron.glb",
+      "bytes": 2520956,
+      "sha256": "42fdf0f124eedc8a644b09daa787783ad1d9b79e03a6834361035a5c6c64dbcd"
+    },
+    {
+      "path": "art/models/marshSand-low.glb",
+      "bytes": 189532,
+      "sha256": "117037babf9ce891d4b9c41ba0d5cf7cf0e9f05c81cd3a860db23f08b2b78a71"
+    },
+    {
+      "path": "art/models/marshSand.glb",
+      "bytes": 2311144,
+      "sha256": "71aacf651ef5431a5019a4c7799af7316c1d8361920c2b6301e705ff642d7615"
+    },
+    {
+      "path": "art/models/moorhen-low.glb",
+      "bytes": 189212,
+      "sha256": "b66922aa7195a61fe4caf1d5edbef9e173393a06058a0e2d6b9bb264fa34a265"
+    },
+    {
+      "path": "art/models/moorhen.glb",
+      "bytes": 2383456,
+      "sha256": "0599b1e8eb60c0dcb53c8630689493cc1ec2353a5294e3f136139874cd561f8a"
+    },
+    {
+      "path": "art/models/myna-low.glb",
+      "bytes": 210748,
+      "sha256": "7f55b0f00c8b9538431e2ee39b2803796e67ddcea66f62d09914a7f060ec1c4f"
+    },
+    {
+      "path": "art/models/myna.glb",
+      "bytes": 2746672,
+      "sha256": "e764282419c62ae1c2f6ca573742993b7159fea1d694efea7342a36f2b99b6e9"
+    },
+    {
+      "path": "art/models/nightHeron-low.glb",
+      "bytes": 201528,
+      "sha256": "fb35cbf17181a30cba051831f97127e187c4e827fb7fcbd800d1b6c671c96041"
+    },
+    {
+      "path": "art/models/nightHeron.glb",
+      "bytes": 2499784,
+      "sha256": "b7e34a70ec021dc0bad590ff97375992acbcf3ccdfd44842ddd5461bc13268f3"
+    },
+    {
+      "path": "art/models/pelican-low.glb",
+      "bytes": 259056,
+      "sha256": "fb627298b6e85587393dbf5ca79cde515d228a1587ff5bdcd901a52fb61d3fd3"
+    },
+    {
+      "path": "art/models/pelican.glb",
+      "bytes": 2957076,
+      "sha256": "c1ad2eec9fa501a5fbd9fdb35e2540f340723a9ec4c6b47295329ef633d69383"
+    },
+    {
+      "path": "art/models/pheasant-low.glb",
+      "bytes": 183776,
+      "sha256": "701a06040e11c446a809fcd2f0298537448dec2830f7003b94508e19945c9af3"
+    },
+    {
+      "path": "art/models/pheasant.glb",
+      "bytes": 2355344,
+      "sha256": "5945aad6989c05a0eee72319396a2207fda7809b4a86a8069be703f4e0f36f50"
+    },
+    {
+      "path": "art/models/pintail-female-low.glb",
+      "bytes": 188316,
+      "sha256": "89ab14fb66e1566954c439cef13e2ab085b63fc40464ba61d96b7e8df8648254"
+    },
+    {
+      "path": "art/models/pintail-female.glb",
+      "bytes": 2442240,
+      "sha256": "c0aa4d6c5f8f6c58c4d3643e151dcc2358e3c1d12cbeff641b6d5f377698c5ff"
+    },
+    {
+      "path": "art/models/pintail-low.glb",
+      "bytes": 205300,
+      "sha256": "970ebd39286300f32acfdbcd815def779422d409a27ee9375187807f8195f890"
+    },
+    {
+      "path": "art/models/pintail.glb",
+      "bytes": 2540444,
+      "sha256": "fe86d629bbdd12113da4e197062c90ebd05b9f2358763188e097c7eb5125803d"
+    },
+    {
+      "path": "art/models/pondHeron-low.glb",
+      "bytes": 198704,
+      "sha256": "2ba769e865261636103faa372ae3f746c10330744222d0ff9eefd9a6251c181b"
+    },
+    {
+      "path": "art/models/pondHeron.glb",
+      "bytes": 2537872,
+      "sha256": "f19b81407993b8999fe31ffa4ce67f04f3f38b34c89cc98ad13ad6646bfd9c6c"
+    },
+    {
+      "path": "art/models/purpleHeron-low.glb",
+      "bytes": 208628,
+      "sha256": "b39242461d32c38004083fb8771b018c3b5a99a6465390078234fb43f0dd9171"
+    },
+    {
+      "path": "art/models/purpleHeron.glb",
+      "bytes": 2520952,
+      "sha256": "3366b9839ba2543e1887bd5be3889a07130a31b6796c84304d0bc9c015dc5890"
+    },
+    {
+      "path": "art/models/reef-low.glb",
+      "bytes": 198696,
+      "sha256": "f088f5c01caeada7679d7cc38368a4bed80054b3d275f9f6e08d5d7e4f0f0685"
+    },
+    {
+      "path": "art/models/reef.glb",
+      "bytes": 2491308,
+      "sha256": "83b3c7657fdcb582d182af8366ff4e015c440edd185284b85858fb98c4d4e9a6"
+    },
+    {
+      "path": "art/models/roller-low.glb",
+      "bytes": 211812,
+      "sha256": "6c626f673210ffc06708d0825b32aaddc281fd20dc641e9eef051d691f71f89d"
+    },
+    {
+      "path": "art/models/roller.glb",
+      "bytes": 2853236,
+      "sha256": "66f4b9baf097a714c0d65c753d6a91b4c656913972524967fb8e585087b53164"
+    },
+    {
+      "path": "art/models/shoveler-female-low.glb",
+      "bytes": 188320,
+      "sha256": "5d212fe0ea08dbab39314a84c8ef286ca6a2ffc06416b9a67e7d4973a951b23c"
+    },
+    {
+      "path": "art/models/shoveler-female.glb",
+      "bytes": 2442256,
+      "sha256": "a3102786b746ec72866a3a4247dfce32dbfcf4b60fac85f757cf7b5ae24c2944"
+    },
+    {
+      "path": "art/models/shoveler-low.glb",
+      "bytes": 205296,
+      "sha256": "a0e29eb6e09377bfded64d1009fe4b7df8d7c2a180591530f4bf52ddf2c1d467"
+    },
+    {
+      "path": "art/models/shoveler.glb",
+      "bytes": 2540448,
+      "sha256": "45e60ac984cc06dde2bb1cddd0201095f31c536d333236468b1fc42ae6068a48"
+    },
+    {
+      "path": "art/models/spotDuck-low.glb",
+      "bytes": 188304,
+      "sha256": "a561c78017cf25a042e56648a27d467c900f16d082f844f8c9dcd74e8e7f283f"
+    },
+    {
+      "path": "art/models/spotDuck.glb",
+      "bytes": 2442232,
+      "sha256": "38e0d0de127bb798c014ff8db8cd8e61fb3ebdef23a3f11c75850ed87719dd01"
+    },
+    {
+      "path": "art/models/stilt-female-low.glb",
+      "bytes": 184964,
+      "sha256": "4f35d92f875fd556b7368ceb88f1fe7e67f4cd8130f31182596fd5d4e26c4cda"
+    },
+    {
+      "path": "art/models/stilt-female.glb",
+      "bytes": 2290604,
+      "sha256": "5e2468edd6dc55e2ed723fcf6d115292de1e14e4aa64860545eeda5d121d8b6f"
+    },
+    {
+      "path": "art/models/stilt-low.glb",
+      "bytes": 184956,
+      "sha256": "4092cb3dc0b929e8a866a7430049b1a8ab00691ee3646a60b83e6a5694f57c2c"
+    },
+    {
+      "path": "art/models/stilt.glb",
+      "bytes": 2290592,
+      "sha256": "7736b67370049e5c9138936e8593c5164650c7cd35f1ea4cc37ed536175cba61"
+    },
+    {
+      "path": "art/models/stork-low.glb",
+      "bytes": 194116,
+      "sha256": "6199ab0914750c47113fffd823527db9f9970372f9036ca2d31ce870b94b6302"
+    },
+    {
+      "path": "art/models/stork.glb",
+      "bytes": 2400356,
+      "sha256": "2a01395314c2bc622183640aaca654c7c81bca689adf920b7c0beb2f7555dbc7"
+    },
+    {
+      "path": "art/models/swamphen-low.glb",
+      "bytes": 189212,
+      "sha256": "0e32ffbac014470cfe64ea54059c46b3d039cefc19679d8187181251144e3d52"
+    },
+    {
+      "path": "art/models/swamphen.glb",
+      "bytes": 2383460,
+      "sha256": "98909b847027764b18d607fe0b344a7f6a1314cd0c5606b71f2cf65ef20d95f8"
+    },
+    {
+      "path": "art/models/wagtail-low.glb",
+      "bytes": 371228,
+      "sha256": "82e6443a31182415885ac6d4eed23ab28a646603a4489c77c0a7cd93936a1cc2"
+    },
+    {
+      "path": "art/models/wagtail.glb",
+      "bytes": 2746596,
+      "sha256": "13fc683293e9524ff79aace4d45bd4b08c684c694a56c1e96c1d7d6de500ef08"
+    },
+    {
+      "path": "art/models/watercock-low.glb",
+      "bytes": 183776,
+      "sha256": "610e5188db2b8e66ee4b36425a7f2c489f0832b3a8e13210e45fb07956282de7"
+    },
+    {
+      "path": "art/models/watercock.glb",
+      "bytes": 2355348,
+      "sha256": "4e28bee116cc2d28f6cc568e612d5f556ae7868b89a5624b2de7faa1880233f2"
+    },
+    {
+      "path": "art/models/waterhen-low.glb",
+      "bytes": 189532,
+      "sha256": "a455d39ff6f9c4820104a7f69cc761a511ae17b367c84e3e42062107c8d55549"
+    },
+    {
+      "path": "art/models/waterhen.glb",
+      "bytes": 2384768,
+      "sha256": "da8f9e9fa42814b8049baf0b88579351890c0ca6f3920953a9aecc5d31f1e966"
+    },
+    {
+      "path": "art/models/whistling-low.glb",
+      "bytes": 194072,
+      "sha256": "199c090703b42903f9f9ff3850c6ec9be9f9bcba048d05dbe5019f0aa03d321a"
+    },
+    {
+      "path": "art/models/whistling.glb",
+      "bytes": 2471660,
+      "sha256": "1d85407a9188bd200cb1fc932145bf7c76c981f6e76f621954e8c68d02e7d739"
+    },
+    {
+      "path": "art/models/woodSand-low.glb",
+      "bytes": 189516,
+      "sha256": "c42943854dc361cf33d694eeda80455a5f6abc269eddaa375e530b4a8fb99b08"
+    },
+    {
+      "path": "art/models/woodSand.glb",
+      "bytes": 2311120,
+      "sha256": "5c18c49ecda3248ff0f462343ac7cfa245003e2950db07bf6df045fb5d4c153f"
+    },
+    {
+      "path": "art/models/yellowBittern-low.glb",
+      "bytes": 194116,
+      "sha256": "a0752fbe7ffa09c5b115ef207f4e24bc916ca3b9dd8fa953c4dc5205ad8a65c0"
+    },
+    {
+      "path": "art/models/yellowBittern.glb",
+      "bytes": 2480456,
+      "sha256": "a1f3d19e37d62e896a48ad5be03a7aeda658e48e6bfe32e7da91cdf38086bb64"
+    }
+  ],
+  "contents": [
+    {
+      "path": "START-HERE.txt",
+      "bytes": 2497,
+      "sha256": "5ffb40ffcce335f7166c5e27b00514af3992a59b21f4426b5e3a75374070c2ff"
+    },
+    {
+      "path": "assets/basisTextureLoader-VrJkF3xF.js",
+      "bytes": 8179,
+      "sha256": "ce9886543811934e6510c09e788f4cd25f18b9255335921a3921b9cf7fa61e2d"
+    },
+    {
+      "path": "assets/birds/beeEater.model.gz",
+      "bytes": 1859641,
+      "sha256": "0441b1e8310e55294db4d8e6a52edd8aeb49d5569b32395fbd5313d1773124e2"
+    },
+    {
+      "path": "assets/birds/blackBittern.model.gz",
+      "bytes": 1611026,
+      "sha256": "94580f753a309a5fc6dc94326d55e656f8714e8efb727e0ba7143447d41975f9"
+    },
+    {
+      "path": "assets/birds/bronzeWing.model.gz",
+      "bytes": 1526049,
+      "sha256": "e3efdde6f711e35218307804b51cdd4cb235e8a4f21a07f4d391664e549330b9"
+    },
+    {
+      "path": "assets/birds/cattle.model.gz",
+      "bytes": 1649381,
+      "sha256": "7461b577c1ad2758f5f8b4feaf637d934041a1b38bcc4f0af9efdb62b2c9f738"
+    },
+    {
+      "path": "assets/birds/cinnamon.model.gz",
+      "bytes": 1631859,
+      "sha256": "1eaad64fdf5029416f857976ba93646f21438440c72b4c6f01d099f864b4a61d"
+    },
+    {
+      "path": "assets/birds/commonSand.model.gz",
+      "bytes": 1496181,
+      "sha256": "4cea43f271b09b373e79d08bad0785c661de976e8ef50699fd52daa059e5a61e"
+    },
+    {
+      "path": "assets/birds/coot.model.gz",
+      "bytes": 1530162,
+      "sha256": "deae065099c45ca04dcbdc501ae6dfefb6cc8fa753a7c0162957b022fdf7a58c"
+    },
+    {
+      "path": "assets/birds/cormorant-low.glb.gz",
+      "bytes": 176067,
+      "sha256": "393a093133f967a3190a626b5b67f5696623217cda29da02c88f9ce7a73c4f9e"
+    },
+    {
+      "path": "assets/birds/cormorant.glb.gz",
+      "bytes": 1824102,
+      "sha256": "3e76966d9c5604155ae527eb84eed8fb72448931839d53ec44e50b93352cf2fa"
+    },
+    {
+      "path": "assets/birds/egret-low.glb.gz",
+      "bytes": 180051,
+      "sha256": "4282e1223c71df9feb0a509d5e6699b1fd66ea44bd28ae3ca29596f26e17e46b"
+    },
+    {
+      "path": "assets/birds/egret.glb.gz",
+      "bytes": 1744163,
+      "sha256": "4eaf2b99d32e7886da22de22102ea9feacc595f872fd091d26fe1d82becb4e64"
+    },
+    {
+      "path": "assets/birds/flock.pack",
+      "bytes": 4175118,
+      "sha256": "24d69a3f881a12c5bd6753a27ded45379cc2cc78eb0dcc4c6a1ac9a7a6c44655"
+    },
+    {
+      "path": "assets/birds/garganey-female.model.gz",
+      "bytes": 1554664,
+      "sha256": "bd5ed0e56d85bcda8b4678449e0c827118dff41dd0760462cd42de154c299d34"
+    },
+    {
+      "path": "assets/birds/garganey.model.gz",
+      "bytes": 1644551,
+      "sha256": "0fda1f7442d7d26fbfcc4fccabfa14b88b6d090f19bd638d6dd326227d4e7ef7"
+    },
+    {
+      "path": "assets/birds/glossy.model.gz",
+      "bytes": 1585735,
+      "sha256": "e0baeaf7a1eba3cc041fb46994f4f8d952606dc345756d8888d3b088d7da03bf"
+    },
+    {
+      "path": "assets/birds/greatEgret.model.gz",
+      "bytes": 1640604,
+      "sha256": "6f7174e789b0f4b2a6e98911d96bbbcd82ad2ce5679c9f5996f56031b270f1c7"
+    },
+    {
+      "path": "assets/birds/greyHeron.model.gz",
+      "bytes": 1658544,
+      "sha256": "1e6bb5e5a4db4d1f02f95a493dd0a550ba319324ac677e8d41a48a312f31845e"
+    },
+    {
+      "path": "assets/birds/harrier.model.gz",
+      "bytes": 1626394,
+      "sha256": "a994b1854a81924e5bda8998ce55bd7a82caf96900a99a85daa6d771da7d2e8e"
+    },
+    {
+      "path": "assets/birds/ibis.model.gz",
+      "bytes": 1521522,
+      "sha256": "0125b25497a339f5d88bc67cd4805f59a8d73e76a07150565bb86008f9ce5608"
+    },
+    {
+      "path": "assets/birds/intermediate.model.gz",
+      "bytes": 1643705,
+      "sha256": "db928eeef287d0970f60072b7ecb0b759709b917a8aca89c30c09231a360d67d"
+    },
+    {
+      "path": "assets/birds/kingfisher.model.gz",
+      "bytes": 1818904,
+      "sha256": "3f8aa0803079c298983bb682a1e50860a15711a767e76335d1b3e6ce501c65a8"
+    },
+    {
+      "path": "assets/birds/littleHeron.model.gz",
+      "bytes": 1656273,
+      "sha256": "d69f3ef4545afe72e5962be8b7349b87bf1c522b756cb416e4b8cb4c9efa6d05"
+    },
+    {
+      "path": "assets/birds/marshSand.model.gz",
+      "bytes": 1493152,
+      "sha256": "d043b74a78a877d60627b3dbc7da130cda505382e1685bd76212305d96ab26ab"
+    },
+    {
+      "path": "assets/birds/moorhen.model.gz",
+      "bytes": 1513301,
+      "sha256": "2948f442c54f8ee782708129083e2b12a7724aa19c0b1f697dab33f161e4c1be"
+    },
+    {
+      "path": "assets/birds/myna.model.gz",
+      "bytes": 1833920,
+      "sha256": "f566a0740116003a7f8a327da79dacf961159de6738ca0882acf386c8e08c833"
+    },
+    {
+      "path": "assets/birds/nightHeron.model.gz",
+      "bytes": 1646874,
+      "sha256": "c74f8ecc0f110d7b2dd13dca79b24d9d2a364e7c7c0f92abfa281f0be43c9f66"
+    },
+    {
+      "path": "assets/birds/pelican.model.gz",
+      "bytes": 1880766,
+      "sha256": "c2ba8eacb86968b7b178b068b783772cb3e38d2c3dcc9dfae15242e252ce6b3a"
+    },
+    {
+      "path": "assets/birds/pheasant.model.gz",
+      "bytes": 1527846,
+      "sha256": "6a720bda8564e0bd46cb5ef8516574f735902df7ec0bef14fbbf0d40f1ccfc71"
+    },
+    {
+      "path": "assets/birds/pintail-female.model.gz",
+      "bytes": 1556510,
+      "sha256": "ca361a49a2a7a09b9d3e9293e57e53b3f76320150bab78057fd2399fe2313404"
+    },
+    {
+      "path": "assets/birds/pintail.model.gz",
+      "bytes": 1620550,
+      "sha256": "8b82dff75a323f8cb27dd0f57d225957ce3cd7002a0ab4c9fbbb1ad5607e6216"
+    },
+    {
+      "path": "assets/birds/plumages.pack",
+      "bytes": 427977,
+      "sha256": "c0cbe6f176505eac1669b24a21079ff20c8e4f480544fa07df84debb6776e4a9"
+    },
+    {
+      "path": "assets/birds/pondHeron.model.gz",
+      "bytes": 1682319,
+      "sha256": "bdf4806572c869984c065329adf261b6c28e0cf2204b4f0d2dccbe51d745ab0d"
+    },
+    {
+      "path": "assets/birds/purpleHeron.model.gz",
+      "bytes": 1643958,
+      "sha256": "ac050da310de0aa3446620791602e525660b8081f954ade90877aaec4d99304f"
+    },
+    {
+      "path": "assets/birds/reef.model.gz",
+      "bytes": 1629156,
+      "sha256": "37d8a68cf320599df70b03ce155a3457c81092198c012f26f8d7594f4f17bccb"
+    },
+    {
+      "path": "assets/birds/roller.model.gz",
+      "bytes": 1929993,
+      "sha256": "c49a55bc0a1c9560fe517881f9b8837825086fcacd43b707026ec4f1e069a2f4"
+    },
+    {
+      "path": "assets/birds/shoveler-female.model.gz",
+      "bytes": 1554637,
+      "sha256": "f3b83ac9dff15aeada1acbbea03ed98c0341d835db30c4d3c7a92c867938ea6c"
+    },
+    {
+      "path": "assets/birds/shoveler.model.gz",
+      "bytes": 1614921,
+      "sha256": "a4e51c5aae8d6abf5c4a15dab69953c0a69d3e9ed96749283e0aa877411dad2f"
+    },
+    {
+      "path": "assets/birds/spotDuck.model.gz",
+      "bytes": 1549334,
+      "sha256": "c952bc2985195a2bc1e944b5e74bc10d897f169af007d939fdc91202add10523"
+    },
+    {
+      "path": "assets/birds/stilt-female.model.gz",
+      "bytes": 1469846,
+      "sha256": "c04934810713b7a0bf73b6010180747299c93a510fdad10c837ae5ed137332ea"
+    },
+    {
+      "path": "assets/birds/stilt.model.gz",
+      "bytes": 1457036,
+      "sha256": "cf55f7bc435c8f9ea564956dd6d9f80f10b61b03a5a9fdd405d4f3d578c57666"
+    },
+    {
+      "path": "assets/birds/stork.model.gz",
+      "bytes": 1549805,
+      "sha256": "b60f00bc9dbf3e76cf871d62b21e39412862a5e1c8cd74361b3a0eeaf5322dab"
+    },
+    {
+      "path": "assets/birds/swamphen.model.gz",
+      "bytes": 1532404,
+      "sha256": "ebfd0a1db5087cb0e92725dad1f6cfe0215e8bc8a5d7e512e88f98f8b1098a5c"
+    },
+    {
+      "path": "assets/birds/wagtail-low.glb.gz",
+      "bytes": 230881,
+      "sha256": "393a978158b12c77d02cc84c5d4d7a75b8f4806d58901f18a3cc0a26101da21c"
+    },
+    {
+      "path": "assets/birds/wagtail.glb.gz",
+      "bytes": 1814677,
+      "sha256": "081c10f3eeaaeb62523832d84dd65b744d4ef4a7e883fb098f1499bcac29f21b"
+    },
+    {
+      "path": "assets/birds/watercock.model.gz",
+      "bytes": 1525713,
+      "sha256": "84ab1f9dbd17f84383a6bc23aba037cd371571694d769038aaf1ba00fa308700"
+    },
+    {
+      "path": "assets/birds/waterhen.model.gz",
+      "bytes": 1523454,
+      "sha256": "5e99c191a096c1e88922c28b77ea11fe1210f622af0167fa11044e9322248415"
+    },
+    {
+      "path": "assets/birds/whistling.model.gz",
+      "bytes": 1552608,
+      "sha256": "0ef1368eb71e0cbdd2c22da647f8666afcd433472dc98c1207ee9eaaa999e944"
+    },
+    {
+      "path": "assets/birds/woodSand.model.gz",
+      "bytes": 1495238,
+      "sha256": "7b171c59cb1176cc9d5760bbe1f6bc1f329ba465a15315f8810aef4e5df081bb"
+    },
+    {
+      "path": "assets/birds/yellowBittern.model.gz",
+      "bytes": 1635689,
+      "sha256": "90e23a59c131fe33bf7b0185defa43b4add3e8c814e96129b82447af54c85e29"
+    },
+    {
+      "path": "assets/dds-BMJ56tFf.js",
+      "bytes": 9704,
+      "sha256": "bd0836f81eb057a7a24771265b232091c04d5a077cf6606ff8ec45ffe6164dd7"
+    },
+    {
+      "path": "assets/ddsTextureLoader-CpDCPD_e.js",
+      "bytes": 1299,
+      "sha256": "46b728047d9415fbc63c0dddb039c4515ddf2f40e211335f75d6f790efe3a062"
+    },
+    {
+      "path": "assets/developer-C_RazXkz.js",
+      "bytes": 4650,
+      "sha256": "6624be9605f6e3ebf60e3c3a06eb86fceafd05f9cd707f265dab05c00b638507"
+    },
+    {
+      "path": "assets/dm-sans-latin-wght-normal-Xz1IZZA0.woff2",
+      "bytes": 36932,
+      "sha256": "9fea608a947e67020c33cad9a6fe3d60c54119dfb8cff87768a8117a15ed7543"
+    },
+    {
+      "path": "assets/dumpTools-CFTf-2l1.js",
+      "bytes": 3082,
+      "sha256": "b795861b05dbe7a78837218da5d7e215578c34b8cdb63ee4f26cb516497fca03"
+    },
+    {
+      "path": "assets/envTextureLoader-B5U5VJ_4.js",
+      "bytes": 7687,
+      "sha256": "786332aa89eea30f6f41aacc7376131b717f097540a20715cc47dbf064baa1ac"
+    },
+    {
+      "path": "assets/exrTextureLoader-BDDtuFtS.js",
+      "bytes": 15528,
+      "sha256": "511550e4c7893396760c8b62045b9352ef72f4a4f4e5a080a1d59327b9aa1ae5"
+    },
+    {
+      "path": "assets/hdrTextureLoader-xrguyfj6.js",
+      "bytes": 2419,
+      "sha256": "726a7d6bc49fc43cba4304c1897092cdde29d49162b65facf637e66b92695169"
+    },
+    {
+      "path": "assets/iesTextureLoader-OraFCCer.js",
+      "bytes": 2701,
+      "sha256": "7f3fa0595f8a9088901246eb41d3140f3f45d6fc45a51d2e7f0f9d528b18816f"
+    },
+    {
+      "path": "assets/index-RDytkLci.css",
+      "bytes": 36954,
+      "sha256": "77062694b49976b0144f5f89db912a205c1b6a91ca8c7933e4750794f0d64fe5"
+    },
+    {
+      "path": "assets/index-hylWYMAj.js",
+      "bytes": 1234437,
+      "sha256": "9c61e515eab189992c9727c53f86d1bf064cb0fc926bbfef9d0e1d96fb5a6c39"
+    },
+    {
+      "path": "assets/kernelBlur.fragment-BvxbaTd8.js",
+      "bytes": 2545,
+      "sha256": "2b119dd3f7062f53107f1e861cc323d911fdb19f6687b2b7333b6690ae23f267"
+    },
+    {
+      "path": "assets/kernelBlur.fragment-C9FcOt2z.js",
+      "bytes": 3111,
+      "sha256": "6b63312cfb632ec613a29641193e40b2fed0a005d2793812bdcc622e064a4f2f"
+    },
+    {
+      "path": "assets/kernelBlur.vertex-D_dxXyk-.js",
+      "bytes": 762,
+      "sha256": "1d7e7d0fa8bdd1d3b897809814f2da4499fb88fb8d69bbd73b6ac949f5744bdf"
+    },
+    {
+      "path": "assets/kernelBlur.vertex-ZIdgscMV.js",
+      "bytes": 919,
+      "sha256": "f8b319d5cd4ab46a527d06358e0cd3c51bcc360b2d88ba9995989cc23f925a2f"
+    },
+    {
+      "path": "assets/kernelBlurVaryingDeclaration-B2HWYiy6.js",
+      "bytes": 170,
+      "sha256": "8a264ed3c12a34c7c9f1891dceaec0c51b4d581c7d068a34857dc7b44e048409"
+    },
+    {
+      "path": "assets/kernelBlurVaryingDeclaration-DA-CN3Ug.js",
+      "bytes": 180,
+      "sha256": "2405b48c54686d1e1bf217fd5fd36582dd51255742d14e08d570abce97685521"
+    },
+    {
+      "path": "assets/ktxTextureLoader-Dn5g0GD1.js",
+      "bytes": 15781,
+      "sha256": "141242d3e2249068ab8a9fa39a1ceff898908ab41735ff0f3d39aa6c5635b935"
+    },
+    {
+      "path": "assets/maps/bark.webp",
+      "bytes": 372026,
+      "sha256": "c8d5b3c7a0cb3b6c25f65590bd47d84170d25941f0fb6e643d44f0ed6098820a"
+    },
+    {
+      "path": "assets/maps/canopy.webp",
+      "bytes": 57996,
+      "sha256": "0c5a5a2ff267030b5832cbf8bdfcdcb11f94fd0aca42b74bda4ba695f6ebde5c"
+    },
+    {
+      "path": "assets/maps/clouds.webp",
+      "bytes": 229856,
+      "sha256": "54265a4bc06642f58c2f214702723fa4735c474d57c2130c5946b756e21a4ba0"
+    },
+    {
+      "path": "assets/maps/mud-normal.webp",
+      "bytes": 290808,
+      "sha256": "778ad97f8d0c1248602a099554658f0db2f5bb06a69b4d61560641088f627b33"
+    },
+    {
+      "path": "assets/maps/mud.webp",
+      "bytes": 242976,
+      "sha256": "7d10b01dfa5b754befbd1365de22601a2b4a0ed7b803d4574668054594d00d3c"
+    },
+    {
+      "path": "assets/maps/ripple.webp",
+      "bytes": 403548,
+      "sha256": "3fc1347d4bd4099d8b0e60146ee3e6765bb7a4840c0166ff0eb2eb4be76678fe"
+    },
+    {
+      "path": "assets/maps/sprays.webp",
+      "bytes": 173290,
+      "sha256": "41be157c733abf4a4e0ad889ca70dd35cf92a2974845e2aee33ea8c99c8c3dd6"
+    },
+    {
+      "path": "assets/maps/timber.webp",
+      "bytes": 267304,
+      "sha256": "d14b21b7631391959b8dd13c0ea4f8032827376a3d3a0809bc0c6ba68f89edaa"
+    },
+    {
+      "path": "assets/maps/trail-normal.webp",
+      "bytes": 379006,
+      "sha256": "79100e8e3e4648523b18e0ff94cb28492227f9b3d73f34edc8fd531e8b9ed03c"
+    },
+    {
+      "path": "assets/maps/trail.webp",
+      "bytes": 394066,
+      "sha256": "b7dd485fd11d617ca34a01ee09dc6a08747f8b8a2aa96b4624cc2a9042159cd3"
+    },
+    {
+      "path": "assets/mesh.vertexData.functions-ayNlGC5K.js",
+      "bytes": 960,
+      "sha256": "109b0c291f78ec6b98053b23c7a9ce01eb8bcee909a0964ce337a68a9b4bc61e"
+    },
+    {
+      "path": "assets/newsreader-latin-wght-italic-Bxi8ein9.woff2",
+      "bytes": 64520,
+      "sha256": "48bc8861b9b2ca9300747cad4fd6a3b4ac3028d364df00bd1b72097baa75e509"
+    },
+    {
+      "path": "assets/newsreader-latin-wght-normal-CCVVNp6i.woff2",
+      "bytes": 58084,
+      "sha256": "62981321d9a3cc7a61a73792729043703fd6112da86e8ec848bb57f088578757"
+    },
+    {
+      "path": "assets/noto-sans-tamil-tamil-400-normal-cIr4vgaa.woff2",
+      "bytes": 14552,
+      "sha256": "6b240e875a16a2e0c1c918f9927531c3bf27874768bdaef9f204da88270275c8"
+    },
+    {
+      "path": "assets/pass.fragment-Bx-8X4qC.js",
+      "bytes": 451,
+      "sha256": "fbcedbcdb8f7e5d0d666d7bdd83a2608f5fcdf48fd38e3f4822feaa90bfd4c2a"
+    },
+    {
+      "path": "assets/pass.fragment-Dx0lkYIh.js",
+      "bytes": 317,
+      "sha256": "18fb39792ebbce31f00a89608d1294e22b9260b4134fe18ca25408a01902457c"
+    },
+    {
+      "path": "assets/passCube.fragment-DqUBBtKz.js",
+      "bytes": 822,
+      "sha256": "b9ff3b5c2bdf1f08ef708986c45fb190d91eabd0f89ba93a0a8cfbcc60c38f55"
+    },
+    {
+      "path": "assets/passCube.fragment-bY83JFg8.js",
+      "bytes": 1131,
+      "sha256": "309e148aebd73360ead0ba6f94561393408a6129cf45086f1bf5c4e1591ea1cf"
+    },
+    {
+      "path": "assets/passPostProcess-inmoJDuA.js",
+      "bytes": 5310,
+      "sha256": "b7653af6b19f540ea05e8b2376602ae6f881a447a0005a015bdc1db8eb73e842"
+    },
+    {
+      "path": "assets/rgbdDecode.fragment-Bu2FVlW6.js",
+      "bytes": 6553,
+      "sha256": "8ba1a64f757ccce5102f7ead53a3c2f7a51b23124c74326d3122e047e1195cc7"
+    },
+    {
+      "path": "assets/rgbdDecode.fragment-a0EvVpkE.js",
+      "bytes": 6333,
+      "sha256": "6d7b6c4ade5fd9d96eb449512e3ce7b3e8a21f8b1ee3c0efda9d81e3063496dc"
+    },
+    {
+      "path": "assets/sound/commonSand.mp3",
+      "bytes": 11434,
+      "sha256": "04c5db1ac1cd69ea8d1750fe2273a78e25c7ad9b0a9c62b697c2c4e445f61bd6"
+    },
+    {
+      "path": "assets/sound/grove.mp3",
+      "bytes": 836583,
+      "sha256": "3d6dcbf61d4b4b73ce3200307633fb2c2410cfb0a44ff69da6232e276cf29e31"
+    },
+    {
+      "path": "assets/sound/nightHeron.mp3",
+      "bytes": 23098,
+      "sha256": "e9df519d0e325a63c6c3de538e580a82727ecb22a8e3c4c80abb9bd1d1dc2678"
+    },
+    {
+      "path": "assets/sound/recordings.json",
+      "bytes": 5207,
+      "sha256": "4c76bb8a1dabc720aef98ced7845e2b45f189a8e00f000aede57626a096407fc"
+    },
+    {
+      "path": "assets/sound/stilt.mp3",
+      "bytes": 71480,
+      "sha256": "0a50034a4e9298abfcdfb5940dd629552fb400bd5073c0a96b61d2ceb411a208"
+    },
+    {
+      "path": "assets/sound/water.mp3",
+      "bytes": 352726,
+      "sha256": "0ed2ecb13c6d094cf58729649e3912f5df9db98ee4a33dfab907e2c9197e1c25"
+    },
+    {
+      "path": "assets/sound/waterhen.mp3",
+      "bytes": 90058,
+      "sha256": "10696167d98a002f4fc07d9237de8d8f4db5035559dea39dfd7e9965c39b846f"
+    },
+    {
+      "path": "assets/sound/whistling.mp3",
+      "bytes": 11866,
+      "sha256": "8ad8370df42bed2c633f669663deadcb0f662fd9390f2b7e4558bcc1a50504d6"
+    },
+    {
+      "path": "assets/tgaTextureLoader-B2wMKMYv.js",
+      "bytes": 3527,
+      "sha256": "3ca3b057226d8c96e4900d9931c3a88e4c070794e7051fb4282039b3967c36ae"
+    },
+    {
+      "path": "credits.html",
+      "bytes": 10021,
+      "sha256": "a8a7b22136b4d21a60964c5f1832faada564a531fdc7158c0dd9581ebf38baff"
+    },
+    {
+      "path": "emblem.svg",
+      "bytes": 732,
+      "sha256": "a2c8ddea97d741f1e2951a629d9d6074b06e08ba50241bd6e759b5286b335750"
+    },
+    {
+      "path": "index.html",
+      "bytes": 536,
+      "sha256": "d2d2ae118222b049f5fa60472811758b76d0c22f30f2dd3d3133fcf7e607bbc4"
+    },
+    {
+      "path": "licenses/babylon-notice.txt",
+      "bytes": 793,
+      "sha256": "7f85d099ce3c6e1900a45ee8d5b8fa405e760c746af687b3ee2081416e48f183"
+    },
+    {
+      "path": "licenses/babylon.txt",
+      "bytes": 9226,
+      "sha256": "9362ea9ea17cb221a20cbbd63f404710834cc273d2a9a7b60314fd68ab702cd6"
+    },
+    {
+      "path": "licenses/dm-sans.txt",
+      "bytes": 4502,
+      "sha256": "6fbd040a29c2037a765dfb9f2561e9965b5c95c6dcb5dce516089d63d5f17af7"
+    },
+    {
+      "path": "licenses/newsreader.txt",
+      "bytes": 4520,
+      "sha256": "26028ec4e13b650065fa525a09532176f8a668b76ff849ea01c564a7480f91e7"
+    },
+    {
+      "path": "licenses/noto-tamil.txt",
+      "bytes": 4379,
+      "sha256": "8127ad10afbdf273676361de0b3a486e1c30ac5711458309b2cbb51a4a7ea8cb"
+    }
+  ]
+}

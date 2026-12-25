@@ -1,0 +1,50 @@
+FIRST LIGHT  /  THE RISING
+Pallikaranai Marsh  ·  Chennai, India
+
+This is a static WebGL 2 game. Extract the whole folder and serve it at the
+root of a local HTTP server. Directly opening index.html will block assets.
+
+If Python 3 is installed, open a terminal in the extracted folder and run
+
+    python3 -m http.server 4173 --bind 127.0.0.1
+
+Open http://127.0.0.1:4173/ in Chrome or Safari. If a preview is already
+running on this port, choose a different free port. Keep the browser profile
+and address unchanged to revisit your sightings. Press Control+C in the
+terminal to stop this local server.
+
+Begin by watching the water. Drag to look. B raises binoculars and Space
+opens a photograph. W A S D walk, Shift slows your steps. M opens trail
+notes and J opens your field journal. H opens settings and the credits.
+Use the on-screen controls and pinch to zoom on a touchscreen.
+
+For the nearby branches, turn left from the opening view. Or press M and
+choose Tree line. Lower the glasses with B before looking for the flock.
+West pool has a group of ducks that lifts after about nine seconds on a
+fresh visit. Try Quiet bank and wait still for a bird to fly in. At the
+shallows, take a photograph as a bill comes up with food.
+For the full dive, open the dive view and wait 17 seconds. Click the
+returning bird, zoom with the wheel, then press P as it handles the fish.
+
+You can also start directly at a view with one of these local addresses.
+
+    http://127.0.0.1:4173/?walk=trees
+    http://127.0.0.1:4173/?walk=west
+    http://127.0.0.1:4173/?walk=quiet
+    http://127.0.0.1:4173/?walk=dive
+    http://127.0.0.1:4173/?walk=feeding
+
+For the new story press M and choose Visit Long Pool. Look left to the
+bare branch. Lower the binoculars before the first flock lifts. The pass
+repeats in just over a minute. For a direct start open /?walk=rising.
+Press J and choose The rising to make a three-picture story from the
+morning. Confirm the three subjects and save the page as a local JPEG.
+To search the reeds, open /?walk=reeds and wait at the next low railing.
+Sound starts on your first interaction. Only five species have individual
+recordings. Settings and the credits name the sources and locations.
+
+The game uses a 2021 land-cover sample. The path and wildlife are designed
+for this experience. Do not navigate the actual wetland from this sketch.
+The original bird studies and Tamil copy await local expert review.
+
+Credits and licences are in credits.html and the licenses folder.

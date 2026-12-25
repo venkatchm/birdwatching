@@ -1,0 +1,165 @@
+{
+  "command": "node scripts/qa.mjs release test",
+  "browser": "Google Chrome, headless",
+  "baseURL": "http://127.0.0.1:4173/",
+  "playwright": "1.58.2",
+  "platform": "darwin 25.6.0 arm64",
+  "workers": 1,
+  "stats": {
+    "startTime": "2026-12-25T04:22:23.273Z",
+    "duration": 60400.339,
+    "expected": 21,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "tests": [
+    {
+      "group": "controls.spec.ts",
+      "name": "desktop walking, optical power, misfocus, autofocus and mouse look",
+      "status": "passed",
+      "durationMs": 3329,
+      "attempts": 1
+    },
+    {
+      "group": "controls.spec.ts",
+      "name": "the developer panel steps time, changes weather, stages a subject and exports a replay",
+      "status": "passed",
+      "durationMs": 2372,
+      "attempts": 1
+    },
+    {
+      "group": "controls.spec.ts / touch",
+      "name": "touch the optics, pinch, photograph and review in portrait and landscape",
+      "status": "passed",
+      "durationMs": 2033,
+      "attempts": 1
+    },
+    {
+      "group": "controls.spec.ts / touch",
+      "name": "left stick walks, release stops and a drag pans the field view",
+      "status": "passed",
+      "durationMs": 1676,
+      "attempts": 1
+    },
+    {
+      "group": "fieldwork.spec.ts",
+      "name": "a fresh visit honours reduced motion, keeps developer tools out and opens all local credits",
+      "status": "passed",
+      "durationMs": 1759,
+      "attempts": 1
+    },
+    {
+      "group": "fieldwork.spec.ts",
+      "name": "a new morning keeps the first sighting and permits the new encounter",
+      "status": "passed",
+      "durationMs": 4938,
+      "attempts": 1
+    },
+    {
+      "group": "fieldwork.spec.ts",
+      "name": "two tabs racing to confirm the same sighting write it only once",
+      "status": "passed",
+      "durationMs": 1976,
+      "attempts": 1
+    },
+    {
+      "group": "fieldwork.spec.ts",
+      "name": "the open-water cormorant is clear on the surface and hidden during its real dive",
+      "status": "passed",
+      "durationMs": 817,
+      "attempts": 1
+    },
+    {
+      "group": "journal.spec.ts",
+      "name": "a missed ID gives a clue, then the original photograph can be identified later",
+      "status": "passed",
+      "durationMs": 2695,
+      "attempts": 1
+    },
+    {
+      "group": "journal.spec.ts",
+      "name": "photograph, guide unlock, note and settings survive a real Chrome restart",
+      "status": "passed",
+      "durationMs": 4685,
+      "attempts": 1
+    },
+    {
+      "group": "journal.spec.ts",
+      "name": "all three staged birds have the expected field guide identities and facts",
+      "status": "passed",
+      "durationMs": 3091,
+      "attempts": 1
+    },
+    {
+      "group": "journal.spec.ts",
+      "name": "Escape from an enlarged photo returns to the open identification",
+      "status": "passed",
+      "durationMs": 1320,
+      "attempts": 1
+    },
+    {
+      "group": "journal.spec.ts",
+      "name": "a photographed bird near the edge stays in the review crop",
+      "status": "passed",
+      "durationMs": 875,
+      "attempts": 1
+    },
+    {
+      "group": "journal.spec.ts",
+      "name": "a photograph taken during a successful strike preserves the behaviour",
+      "status": "passed",
+      "durationMs": 1310,
+      "attempts": 1
+    },
+    {
+      "group": "storage.spec.ts",
+      "name": "unidentified evidence and the original downloaded JPEG survive reload and confirmation",
+      "status": "passed",
+      "durationMs": 2802,
+      "attempts": 1
+    },
+    {
+      "group": "storage.spec.ts",
+      "name": "denying IndexedDB leaves photography available and shows an honest storage error",
+      "status": "passed",
+      "durationMs": 1159,
+      "attempts": 1
+    },
+    {
+      "group": "storage.spec.ts",
+      "name": "an interrupted write can be retried without losing the photograph or doubling the record",
+      "status": "passed",
+      "durationMs": 1490,
+      "attempts": 1
+    },
+    {
+      "group": "visibility.spec.ts",
+      "name": "switching encounters preserves 3D birds and the depth pass rejects obstructed subjects",
+      "status": "passed",
+      "durationMs": 966,
+      "attempts": 1
+    },
+    {
+      "group": "visibility.spec.ts",
+      "name": "rotating a 3D study and reopening it keeps visible geometry",
+      "status": "passed",
+      "durationMs": 1909,
+      "attempts": 1
+    },
+    {
+      "group": "visibility.spec.ts",
+      "name": "zooming from a distant bird to a detailed mesh draws every triangle",
+      "status": "passed",
+      "durationMs": 939,
+      "attempts": 1
+    },
+    {
+      "group": "walk.spec.ts",
+      "name": "an uninterrupted walk finds three birds naturally, and the trace replays without WebGL",
+      "status": "passed",
+      "durationMs": 16899,
+      "attempts": 1
+    }
+  ]
+}

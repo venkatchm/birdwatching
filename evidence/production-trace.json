@@ -1,0 +1,441 @@
+{
+  "version": 1,
+  "seed": 2481,
+  "ticks": 427,
+  "actions": [
+    {
+      "tick": 0,
+      "action": {
+        "type": "stride",
+        "enabled": true
+      }
+    },
+    {
+      "tick": 0,
+      "action": {
+        "type": "walk",
+        "forward": 0,
+        "right": 0,
+        "quiet": false
+      }
+    },
+    {
+      "tick": 1,
+      "action": {
+        "type": "optics",
+        "on": true,
+        "aspect": 1.6
+      }
+    },
+    {
+      "tick": 27,
+      "action": {
+        "type": "walk",
+        "forward": 0,
+        "right": 0
+      }
+    },
+    {
+      "tick": 27,
+      "action": {
+        "type": "photo",
+        "aspect": 1.6,
+        "visible": [
+          "shallows"
+        ]
+      }
+    },
+    {
+      "tick": 27,
+      "action": {
+        "type": "walk",
+        "forward": 0,
+        "right": 0
+      }
+    },
+    {
+      "tick": 27,
+      "action": {
+        "type": "optics",
+        "on": false,
+        "aspect": 1.6
+      }
+    },
+    {
+      "tick": 27,
+      "action": {
+        "type": "walk",
+        "forward": 0,
+        "right": 0,
+        "quiet": false
+      }
+    },
+    {
+      "tick": 54,
+      "action": {
+        "type": "look",
+        "yaw": -0.33879280484805,
+        "pitch": 0.19165564938132704
+      }
+    },
+    {
+      "tick": 54,
+      "action": {
+        "type": "optics",
+        "on": true,
+        "aspect": 1.6
+      }
+    },
+    {
+      "tick": 54,
+      "action": {
+        "type": "zoom",
+        "value": 7
+      }
+    },
+    {
+      "tick": 55,
+      "action": {
+        "type": "zoom",
+        "value": 8
+      }
+    },
+    {
+      "tick": 81,
+      "action": {
+        "type": "walk",
+        "forward": 0,
+        "right": 0
+      }
+    },
+    {
+      "tick": 81,
+      "action": {
+        "type": "photo",
+        "aspect": 1.6,
+        "visible": [
+          "timber"
+        ]
+      }
+    },
+    {
+      "tick": 81,
+      "action": {
+        "type": "walk",
+        "forward": 0,
+        "right": 0
+      }
+    },
+    {
+      "tick": 81,
+      "action": {
+        "type": "walk",
+        "forward": 0,
+        "right": 0
+      }
+    },
+    {
+      "tick": 81,
+      "action": {
+        "type": "optics",
+        "on": false,
+        "aspect": 1
+      }
+    },
+    {
+      "tick": 81,
+      "action": {
+        "type": "look",
+        "yaw": -0.4968025632183586,
+        "pitch": -0.06582690601152708
+      }
+    },
+    {
+      "tick": 81,
+      "action": {
+        "type": "walk",
+        "forward": 1,
+        "right": 0,
+        "quiet": false
+      }
+    },
+    {
+      "tick": 397,
+      "action": {
+        "type": "walk",
+        "forward": 0,
+        "right": 0,
+        "quiet": false
+      }
+    },
+    {
+      "tick": 401,
+      "action": {
+        "type": "look",
+        "yaw": 0.022613171244789416,
+        "pitch": -0.1453771281481385
+      }
+    },
+    {
+      "tick": 401,
+      "action": {
+        "type": "optics",
+        "on": true,
+        "aspect": 1.6
+      }
+    },
+    {
+      "tick": 427,
+      "action": {
+        "type": "walk",
+        "forward": 0,
+        "right": 0
+      }
+    },
+    {
+      "tick": 427,
+      "action": {
+        "type": "photo",
+        "aspect": 1.6,
+        "visible": [
+          "mudflat"
+        ]
+      }
+    },
+    {
+      "tick": 427,
+      "action": {
+        "type": "walk",
+        "forward": 0,
+        "right": 0
+      }
+    }
+  ],
+  "events": [
+    {
+      "tick": 27,
+      "type": "photo",
+      "detail": "shallows"
+    },
+    {
+      "tick": 81,
+      "type": "photo",
+      "detail": "timber"
+    },
+    {
+      "tick": 85,
+      "type": "state",
+      "detail": "shallows feed"
+    },
+    {
+      "tick": 89,
+      "type": "state",
+      "detail": "reeds feed"
+    },
+    {
+      "tick": 101,
+      "type": "state",
+      "detail": "north-bank feed"
+    },
+    {
+      "tick": 108,
+      "type": "catch",
+      "detail": "shallows"
+    },
+    {
+      "tick": 110,
+      "type": "state",
+      "detail": "mudflat feed"
+    },
+    {
+      "tick": 119,
+      "type": "state",
+      "detail": "far-pool feed"
+    },
+    {
+      "tick": 121,
+      "type": "state",
+      "detail": "shallows alert"
+    },
+    {
+      "tick": 122,
+      "type": "state",
+      "detail": "mudflat rest"
+    },
+    {
+      "tick": 123,
+      "type": "state",
+      "detail": "reed-diver dive"
+    },
+    {
+      "tick": 131,
+      "type": "state",
+      "detail": "shallows fly"
+    },
+    {
+      "tick": 140,
+      "type": "state",
+      "detail": "reeds rest"
+    },
+    {
+      "tick": 141,
+      "type": "state",
+      "detail": "diver dive"
+    },
+    {
+      "tick": 142,
+      "type": "catch",
+      "detail": "far-pool"
+    },
+    {
+      "tick": 152,
+      "type": "state",
+      "detail": "north-bank rest"
+    },
+    {
+      "tick": 166,
+      "type": "state",
+      "detail": "mudflat feed"
+    },
+    {
+      "tick": 170,
+      "type": "state",
+      "detail": "far-pool rest"
+    },
+    {
+      "tick": 178,
+      "type": "state",
+      "detail": "mudflat rest"
+    },
+    {
+      "tick": 182,
+      "type": "state",
+      "detail": "shallows rest"
+    },
+    {
+      "tick": 196,
+      "type": "state",
+      "detail": "mudflat walk"
+    },
+    {
+      "tick": 219,
+      "type": "state",
+      "detail": "mudflat feed"
+    },
+    {
+      "tick": 231,
+      "type": "state",
+      "detail": "mudflat rest"
+    },
+    {
+      "tick": 271,
+      "type": "state",
+      "detail": "north-bank walk"
+    },
+    {
+      "tick": 276,
+      "type": "state",
+      "detail": "shallows feed"
+    },
+    {
+      "tick": 284,
+      "type": "state",
+      "detail": "north-log rest"
+    },
+    {
+      "tick": 294,
+      "type": "state",
+      "detail": "diver swim"
+    },
+    {
+      "tick": 295,
+      "type": "state",
+      "detail": "mudflat feed"
+    },
+    {
+      "tick": 307,
+      "type": "state",
+      "detail": "mudflat rest"
+    },
+    {
+      "tick": 311,
+      "type": "state",
+      "detail": "north-bank feed"
+    },
+    {
+      "tick": 324,
+      "type": "state",
+      "detail": "north-timber rest"
+    },
+    {
+      "tick": 327,
+      "type": "state",
+      "detail": "shallows rest"
+    },
+    {
+      "tick": 331,
+      "type": "state",
+      "detail": "mudflat walk"
+    },
+    {
+      "tick": 352,
+      "type": "state",
+      "detail": "reeds feed"
+    },
+    {
+      "tick": 355,
+      "type": "state",
+      "detail": "far-pool feed"
+    },
+    {
+      "tick": 362,
+      "type": "state",
+      "detail": "north-bank rest"
+    },
+    {
+      "tick": 365,
+      "type": "state",
+      "detail": "mudflat feed"
+    },
+    {
+      "tick": 375,
+      "type": "catch",
+      "detail": "reeds"
+    },
+    {
+      "tick": 377,
+      "type": "state",
+      "detail": "mudflat rest"
+    },
+    {
+      "tick": 403,
+      "type": "state",
+      "detail": "mudflat walk"
+    },
+    {
+      "tick": 403,
+      "type": "state",
+      "detail": "reeds rest"
+    },
+    {
+      "tick": 406,
+      "type": "state",
+      "detail": "far-pool rest"
+    },
+    {
+      "tick": 420,
+      "type": "state",
+      "detail": "reed-diver swim"
+    },
+    {
+      "tick": 425,
+      "type": "state",
+      "detail": "mudflat feed"
+    },
+    {
+      "tick": 427,
+      "type": "photo",
+      "detail": "mudflat"
+    }
+  ]
+}

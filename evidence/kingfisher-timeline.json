@@ -1,0 +1,43 @@
+{
+  "width": 1440,
+  "height": 900,
+  "fps": 30,
+  "frames": 810,
+  "sourceFrames": 1382,
+  "videoSeconds": 27,
+  "audioOffset": 0.052,
+  "cues": [
+    {
+      "name": "empty",
+      "time": 1.301110029220581
+    },
+    {
+      "name": "visitor",
+      "time": 6.600110054016113
+    },
+    {
+      "name": "entry",
+      "time": 14.609110116958618
+    },
+    {
+      "name": "splash",
+      "time": 14.90811014175415
+    },
+    {
+      "name": "return",
+      "time": 15.41911005973816
+    },
+    {
+      "name": "close",
+      "time": 17.490110158920288
+    },
+    {
+      "name": "photo",
+      "time": 22.184110164642334
+    },
+    {
+      "name": "after",
+      "time": 26.100110054016113
+    }
+  ]
+}

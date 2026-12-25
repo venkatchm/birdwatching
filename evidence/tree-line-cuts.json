@@ -1,0 +1,238 @@
+[
+  {
+    "id": "turn",
+    "title": "Turn left from the rail",
+    "seconds": 8,
+    "tick": 0,
+    "width": 1440,
+    "height": 900,
+    "fps": 30,
+    "frames": 273,
+    "sourceFrames": 536,
+    "videoSeconds": 9.1,
+    "audioOffset": 0.073,
+    "cues": [
+      {
+        "name": "roller",
+        "sec": 7.027734994888306,
+        "tick": 200
+      }
+    ],
+    "version": 5,
+    "cutTime": 0,
+    "firstFrame": 9,
+    "framesInCut": 240
+  },
+  {
+    "id": "myna",
+    "title": "A Common Myna",
+    "seconds": 4,
+    "tick": 39,
+    "width": 1440,
+    "height": 900,
+    "fps": 30,
+    "frames": 156,
+    "sourceFrames": 306,
+    "videoSeconds": 5.2,
+    "audioOffset": -0.016,
+    "cues": [
+      {
+        "name": "myna",
+        "sec": 2.0001800060272217,
+        "tick": 91
+      }
+    ],
+    "version": 5,
+    "cutTime": 8,
+    "firstFrame": 9,
+    "framesInCut": 120
+  },
+  {
+    "id": "pair",
+    "title": "Two bee-eaters",
+    "seconds": 4,
+    "tick": 40,
+    "width": 1440,
+    "height": 900,
+    "fps": 30,
+    "frames": 157,
+    "sourceFrames": 304,
+    "videoSeconds": 5.233,
+    "audioOffset": -0.026,
+    "cues": [
+      {
+        "name": "pair",
+        "sec": 2.0008790493011475,
+        "tick": 92
+      }
+    ],
+    "version": 5,
+    "cutTime": 12,
+    "firstFrame": 9,
+    "framesInCut": 120
+  },
+  {
+    "id": "footsteps",
+    "title": "Along the path",
+    "seconds": 5,
+    "tick": 27,
+    "width": 1440,
+    "height": 900,
+    "fps": 30,
+    "frames": 172,
+    "sourceFrames": 337,
+    "videoSeconds": 5.733,
+    "audioOffset": -0.026,
+    "cues": [
+      {
+        "name": "depart",
+        "sec": 2.3566880226135254,
+        "tick": 90
+      }
+    ],
+    "version": 5,
+    "cutTime": 16,
+    "firstFrame": 9,
+    "framesInCut": 150
+  },
+  {
+    "id": "visitor",
+    "title": "Quiet bank",
+    "seconds": 7,
+    "tick": 32,
+    "width": 1440,
+    "height": 900,
+    "fps": 30,
+    "frames": 247,
+    "sourceFrames": 479,
+    "videoSeconds": 8.233,
+    "audioOffset": -0.029,
+    "cues": [
+      {
+        "name": "branch",
+        "sec": 2.9020450115203857,
+        "tick": 112
+      },
+      {
+        "name": "arrival",
+        "sec": 5.53504490852356,
+        "tick": 191
+      }
+    ],
+    "version": 5,
+    "cutTime": 21,
+    "firstFrame": 9,
+    "framesInCut": 210
+  },
+  {
+    "id": "flock",
+    "title": "West pool",
+    "seconds": 6,
+    "tick": 158,
+    "width": 1440,
+    "height": 900,
+    "fps": 30,
+    "frames": 202,
+    "sourceFrames": 396,
+    "videoSeconds": 6.733,
+    "audioOffset": -0.022,
+    "cues": [
+      {
+        "name": "overhead",
+        "sec": 5.885651111602783,
+        "tick": 327
+      }
+    ],
+    "version": 5,
+    "cutTime": 28,
+    "firstFrame": 9,
+    "framesInCut": 180
+  },
+  {
+    "id": "sky",
+    "title": "Across the sun",
+    "seconds": 4,
+    "tick": 430,
+    "width": 1440,
+    "height": 900,
+    "fps": 30,
+    "frames": 142,
+    "sourceFrames": 277,
+    "videoSeconds": 4.733,
+    "audioOffset": -0.017,
+    "cues": [
+      {
+        "name": "sunrise",
+        "sec": 4.185481071472168,
+        "tick": 548
+      }
+    ],
+    "version": 5,
+    "cutTime": 34,
+    "firstFrame": 9,
+    "framesInCut": 120
+  },
+  {
+    "id": "mud",
+    "title": "The frog",
+    "seconds": 5,
+    "tick": 88,
+    "width": 1440,
+    "height": 900,
+    "fps": 30,
+    "frames": 172,
+    "sourceFrames": 338,
+    "videoSeconds": 5.733,
+    "audioOffset": -0.025,
+    "cues": [
+      {
+        "name": "frog",
+        "sec": 3.0853729248046875,
+        "tick": 173
+      }
+    ],
+    "version": 5,
+    "cutTime": 38,
+    "firstFrame": 9,
+    "framesInCut": 150
+  },
+  {
+    "id": "catch",
+    "title": "A fish in the shallows",
+    "seconds": 17,
+    "tick": 36,
+    "width": 1440,
+    "height": 900,
+    "fps": 30,
+    "frames": 532,
+    "sourceFrames": 722,
+    "videoSeconds": 17.733,
+    "audioOffset": -0.023,
+    "cues": [
+      {
+        "name": "review",
+        "sec": 3.5849268436431885,
+        "tick": 115
+      },
+      {
+        "name": "journal",
+        "sec": 6.720927000045776,
+        "tick": 115
+      },
+      {
+        "name": "record",
+        "sec": 7.49092698097229,
+        "tick": 115
+      },
+      {
+        "name": "inspector",
+        "sec": 11.572926998138428,
+        "tick": 115
+      }
+    ],
+    "version": 5,
+    "cutTime": 43,
+    "firstFrame": 9,
+    "framesInCut": 510
+  }
+]

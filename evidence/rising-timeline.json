@@ -1,0 +1,146 @@
+{
+  "width": 1440,
+  "height": 900,
+  "fps": 30,
+  "frames": 9008,
+  "sourceFrames": 13516,
+  "videoSeconds": 300.267,
+  "audioOffset": 0.251,
+  "timeline": [
+    {
+      "seconds": 9.86,
+      "tick": 290,
+      "name": "Reading the trail"
+    },
+    {
+      "seconds": 14.05,
+      "tick": 325,
+      "name": "Walking to Mudflat bend"
+    },
+    {
+      "seconds": 37.45,
+      "tick": 1010,
+      "name": "Photograph · mudflat"
+    },
+    {
+      "seconds": 40.97,
+      "tick": 1010,
+      "name": "Study · wagtail"
+    },
+    {
+      "seconds": 61.97,
+      "tick": 1093,
+      "name": "The rising"
+    },
+    {
+      "seconds": 66.11,
+      "tick": 1093,
+      "name": "Long Pool"
+    },
+    {
+      "seconds": 71.47,
+      "tick": 1248,
+      "name": "Photograph · watcher"
+    },
+    {
+      "seconds": 74.96,
+      "tick": 1248,
+      "name": "Study · harrier"
+    },
+    {
+      "seconds": 96.31,
+      "tick": 1485,
+      "name": "First lift"
+    },
+    {
+      "seconds": 101.93,
+      "tick": 1653,
+      "name": "Stilts in flight"
+    },
+    {
+      "seconds": 118.61,
+      "tick": 2148,
+      "name": "Photograph · stilt-4"
+    },
+    {
+      "seconds": 122.06,
+      "tick": 2148,
+      "name": "Study · stilt"
+    },
+    {
+      "seconds": 124.78,
+      "tick": 2148,
+      "name": "A call from Pallikaranai"
+    },
+    {
+      "seconds": 150.96,
+      "tick": 2452,
+      "name": "Photograph · woodSand-5"
+    },
+    {
+      "seconds": 153.23,
+      "tick": 2452,
+      "name": "An uncertain photograph"
+    },
+    {
+      "seconds": 158.31,
+      "tick": 2585,
+      "name": "After the turn"
+    },
+    {
+      "seconds": 174.41,
+      "tick": 2952,
+      "name": "Photograph · pelican-0"
+    },
+    {
+      "seconds": 177.84,
+      "tick": 2952,
+      "name": "Study · pelican"
+    },
+    {
+      "seconds": 194.34,
+      "tick": 3027,
+      "name": "The winter ducks"
+    },
+    {
+      "seconds": 204.4,
+      "tick": 3326,
+      "name": "Photograph · shoveler-4"
+    },
+    {
+      "seconds": 207.9,
+      "tick": 3326,
+      "name": "Study · shoveler"
+    },
+    {
+      "seconds": 220.38,
+      "tick": 3363,
+      "name": "Reviewing the photographs"
+    },
+    {
+      "seconds": 229.42,
+      "tick": 3363,
+      "name": "Study · woodSand"
+    },
+    {
+      "seconds": 237.51,
+      "tick": 3363,
+      "name": "Six sightings"
+    },
+    {
+      "seconds": 240.91,
+      "tick": 3363,
+      "name": "The photo story"
+    },
+    {
+      "seconds": 258.57,
+      "tick": 3380,
+      "name": "Among the reeds"
+    },
+    {
+      "seconds": 273.95,
+      "tick": 3793,
+      "name": "Lily beds"
+    }
+  ]
+}

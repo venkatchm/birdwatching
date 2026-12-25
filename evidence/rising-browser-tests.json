@@ -1,0 +1,382 @@
+{
+  "command": "node scripts/qa.mjs release test",
+  "browser": "Google Chrome, headless",
+  "baseURL": "http://127.0.0.1:4173/",
+  "playwright": "1.58.2",
+  "platform": "darwin 25.6.0 arm64",
+  "workers": 1,
+  "stats": {
+    "startTime": "2026-12-25T18:28:48.282Z",
+    "duration": 210267.745,
+    "expected": 52,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "tests": [
+    {
+      "group": "cache.spec.ts / a long morning",
+      "name": "revisiting the stilt pool after eleven other studies restores the full model and photo",
+      "status": "passed",
+      "durationMs": 3026,
+      "attempts": 1
+    },
+    {
+      "group": "controls.spec.ts",
+      "name": "desktop walking, optical power, misfocus, autofocus and mouse look",
+      "status": "passed",
+      "durationMs": 4125,
+      "attempts": 1
+    },
+    {
+      "group": "controls.spec.ts",
+      "name": "the developer panel steps time, changes weather, stages a subject and exports a replay",
+      "status": "passed",
+      "durationMs": 2713,
+      "attempts": 1
+    },
+    {
+      "group": "controls.spec.ts / touch",
+      "name": "touch the optics, pinch, photograph and review in portrait and landscape",
+      "status": "passed",
+      "durationMs": 2483,
+      "attempts": 1
+    },
+    {
+      "group": "controls.spec.ts / touch",
+      "name": "left stick walks, release stops and a drag pans the field view",
+      "status": "passed",
+      "durationMs": 2078,
+      "attempts": 1
+    },
+    {
+      "group": "cover.spec.ts",
+      "name": "a sliver of the real wagtail behind the rail is insufficient. A side step yields a clear sighting",
+      "status": "passed",
+      "durationMs": 1308,
+      "attempts": 1
+    },
+    {
+      "group": "cover.spec.ts",
+      "name": "a real bittern has a narrow sightline and a partly obscured duck cannot win a photograph",
+      "status": "passed",
+      "durationMs": 1770,
+      "attempts": 1
+    },
+    {
+      "group": "feeding-line.spec.ts",
+      "name": "the egret really lifts a silvery fish, swallows it, and its saved catch survives restart",
+      "status": "passed",
+      "durationMs": 3690,
+      "attempts": 1
+    },
+    {
+      "group": "feeding-line.spec.ts",
+      "name": "the Great Egret in the mixed feeding line carries a frog and the correct individual gets the photo",
+      "status": "passed",
+      "durationMs": 3441,
+      "attempts": 1
+    },
+    {
+      "group": "feeding-line.spec.ts",
+      "name": "saving a later view as uncertain cannot overwrite the identified catch",
+      "status": "passed",
+      "durationMs": 3706,
+      "attempts": 1
+    },
+    {
+      "group": "fieldwork.spec.ts",
+      "name": "a fresh visit honours reduced motion, keeps developer tools out and opens all local credits",
+      "status": "passed",
+      "durationMs": 2707,
+      "attempts": 1
+    },
+    {
+      "group": "fieldwork.spec.ts",
+      "name": "a new morning keeps the first sighting and permits the new encounter",
+      "status": "passed",
+      "durationMs": 5900,
+      "attempts": 1
+    },
+    {
+      "group": "fieldwork.spec.ts",
+      "name": "two tabs racing to confirm the same sighting write it only once",
+      "status": "passed",
+      "durationMs": 3087,
+      "attempts": 1
+    },
+    {
+      "group": "fieldwork.spec.ts",
+      "name": "the open-water cormorant is clear on the surface and hidden during its real dive",
+      "status": "passed",
+      "durationMs": 1561,
+      "attempts": 1
+    },
+    {
+      "group": "framing.spec.ts / Photographs of groups",
+      "name": "a portrait flock photo keeps its subject corners at the same scale as the bird across crops and reloads",
+      "status": "passed",
+      "durationMs": 3741,
+      "attempts": 1
+    },
+    {
+      "group": "journal.spec.ts",
+      "name": "a missed ID gives a clue, then the original photograph can be identified later",
+      "status": "passed",
+      "durationMs": 3322,
+      "attempts": 1
+    },
+    {
+      "group": "journal.spec.ts",
+      "name": "photograph, guide unlock, note and settings survive a real Chrome restart",
+      "status": "passed",
+      "durationMs": 6728,
+      "attempts": 1
+    },
+    {
+      "group": "journal.spec.ts",
+      "name": "all three staged birds have the expected field guide identities and facts",
+      "status": "passed",
+      "durationMs": 3793,
+      "attempts": 1
+    },
+    {
+      "group": "journal.spec.ts",
+      "name": "Escape from an enlarged photo returns to the open identification",
+      "status": "passed",
+      "durationMs": 2048,
+      "attempts": 1
+    },
+    {
+      "group": "journal.spec.ts",
+      "name": "a photographed bird near the edge stays in the review crop",
+      "status": "passed",
+      "durationMs": 1586,
+      "attempts": 1
+    },
+    {
+      "group": "journal.spec.ts",
+      "name": "a photograph taken during a successful strike preserves the behaviour",
+      "status": "passed",
+      "durationMs": 1865,
+      "attempts": 1
+    },
+    {
+      "group": "kingfisher.spec.ts / desktop framing",
+      "name": "the whole plunge fits the glass and the returning fish is recorded for the same individual",
+      "status": "passed",
+      "durationMs": 2540,
+      "attempts": 1
+    },
+    {
+      "group": "kingfisher.spec.ts / phone framing",
+      "name": "the whole plunge fits the glass and the returning fish is recorded for the same individual",
+      "status": "passed",
+      "durationMs": 2422,
+      "attempts": 1
+    },
+    {
+      "group": "laptop.spec.ts / Short laptop display",
+      "name": "all three trail notes keep the destinations and return controls together",
+      "status": "passed",
+      "durationMs": 1885,
+      "attempts": 1
+    },
+    {
+      "group": "laptop.spec.ts / Short laptop display",
+      "name": "a sound-enabled stilt study fits the pose controls and the return buttons",
+      "status": "passed",
+      "durationMs": 2047,
+      "attempts": 1
+    },
+    {
+      "group": "lookouts.spec.ts",
+      "name": "the trail sketch selects one view on a shared path and names the same view in the field",
+      "status": "passed",
+      "durationMs": 3595,
+      "attempts": 1
+    },
+    {
+      "group": "lookouts.spec.ts",
+      "name": "the saved branch and dive photos retain their lookout through a restart",
+      "status": "passed",
+      "durationMs": 4735,
+      "attempts": 1
+    },
+    {
+      "group": "lookouts.spec.ts",
+      "name": "the trailhead hint never directs a visitor away from the tree they just found",
+      "status": "passed",
+      "durationMs": 10393,
+      "attempts": 1
+    },
+    {
+      "group": "lookouts.spec.ts",
+      "name": "turning on the spot changes which side is marked without moving the player",
+      "status": "passed",
+      "durationMs": 2941,
+      "attempts": 1
+    },
+    {
+      "group": "lookouts.spec.ts",
+      "name": "the hint remains available at the opening rail and clears on a turn",
+      "status": "passed",
+      "durationMs": 9295,
+      "attempts": 1
+    },
+    {
+      "group": "patience.spec.ts",
+      "name": "Reed walk offers no hidden lift correction or early photo, then the bird crosses the same view",
+      "status": "passed",
+      "durationMs": 2581,
+      "attempts": 1
+    },
+    {
+      "group": "plumage.spec.ts",
+      "name": "a photographed female opens the matching study and stays attached to the original record",
+      "status": "passed",
+      "durationMs": 4519,
+      "attempts": 1
+    },
+    {
+      "group": "rising.spec.ts",
+      "name": "the Long Pool story leads from a mixed flock to a saved, audible stilt entry",
+      "status": "passed",
+      "durationMs": 6131,
+      "attempts": 1
+    },
+    {
+      "group": "rising.spec.ts",
+      "name": "a click on the left snag finds the watcher. The flight and return use the same individual",
+      "status": "passed",
+      "durationMs": 2644,
+      "attempts": 1
+    },
+    {
+      "group": "rising.spec.ts / touch observation",
+      "name": "the watcher can be found from the portrait trail map and photographed by touch",
+      "status": "passed",
+      "durationMs": 2609,
+      "attempts": 1
+    },
+    {
+      "group": "storage.spec.ts",
+      "name": "unidentified evidence and the original downloaded JPEG survive reload and confirmation",
+      "status": "passed",
+      "durationMs": 4399,
+      "attempts": 1
+    },
+    {
+      "group": "storage.spec.ts",
+      "name": "denying IndexedDB leaves photography available and shows an honest storage error",
+      "status": "passed",
+      "durationMs": 2178,
+      "attempts": 1
+    },
+    {
+      "group": "storage.spec.ts",
+      "name": "an interrupted write can be retried without losing the photograph or doubling the record",
+      "status": "passed",
+      "durationMs": 2233,
+      "attempts": 1
+    },
+    {
+      "group": "story.spec.ts",
+      "name": "the Long Pool story contains only confirmed exposures and saves a real three-picture print after a restart",
+      "status": "passed",
+      "durationMs": 9629,
+      "attempts": 1
+    },
+    {
+      "group": "story.spec.ts / pocket field record",
+      "name": "the clue page is reachable by tap and fits a narrow screen",
+      "status": "passed",
+      "durationMs": 2035,
+      "attempts": 1
+    },
+    {
+      "group": "study-motion.spec.ts",
+      "name": "study motion can be paused in mid-flight, rotated and resumed independently of the field clock",
+      "status": "passed",
+      "durationMs": 3574,
+      "attempts": 1
+    },
+    {
+      "group": "study-motion.spec.ts",
+      "name": "a reduced-motion phone starts still with all three poses and play in reach",
+      "status": "passed",
+      "durationMs": 3043,
+      "attempts": 1
+    },
+    {
+      "group": "thumbnail.spec.ts",
+      "name": "the close portrait Watercock keeps its crown, feet and bill in the journal before and after rotation and reload",
+      "status": "passed",
+      "durationMs": 7042,
+      "attempts": 1
+    },
+    {
+      "group": "tree-line.spec.ts",
+      "name": "at the trailhead a real bird on the left is visible in the shutter before zooming",
+      "status": "passed",
+      "durationMs": 5040,
+      "attempts": 1
+    },
+    {
+      "group": "tree-line.spec.ts",
+      "name": "all four birds on the branches have enough visible plumage to photograph from the path",
+      "status": "passed",
+      "durationMs": 3083,
+      "attempts": 1
+    },
+    {
+      "group": "tree-line.spec.ts",
+      "name": "at the western gap the same ducks can be photographed afloat and on the wing",
+      "status": "passed",
+      "durationMs": 4748,
+      "attempts": 1
+    },
+    {
+      "group": "tree-line.spec.ts",
+      "name": "a nearby quiet wait brings a kingfisher from cover onto an initially empty branch",
+      "status": "passed",
+      "durationMs": 3652,
+      "attempts": 1
+    },
+    {
+      "group": "tree-line.spec.ts / portrait observation",
+      "name": "the portrait trail map reaches both new views and saves an actual tree-line photo",
+      "status": "passed",
+      "durationMs": 4651,
+      "attempts": 1
+    },
+    {
+      "group": "visibility.spec.ts",
+      "name": "switching encounters preserves 3D birds and the depth pass rejects obstructed subjects",
+      "status": "passed",
+      "durationMs": 3683,
+      "attempts": 1
+    },
+    {
+      "group": "visibility.spec.ts",
+      "name": "rotating a 3D study and reopening it keeps visible geometry",
+      "status": "passed",
+      "durationMs": 3916,
+      "attempts": 1
+    },
+    {
+      "group": "visibility.spec.ts",
+      "name": "zooming from a distant bird to a detailed mesh draws every triangle",
+      "status": "passed",
+      "durationMs": 3019,
+      "attempts": 1
+    },
+    {
+      "group": "walk.spec.ts",
+      "name": "an uninterrupted walk finds three birds naturally, and the trace replays without WebGL",
+      "status": "passed",
+      "durationMs": 18772,
+      "attempts": 1
+    }
+  ]
+}

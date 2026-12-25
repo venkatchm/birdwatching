@@ -1,0 +1,50 @@
+
+> pallikaranai-first-light@0.1.0 test
+> node --import tsx --test tests/*.test.ts
+
+✔ egret · wing span, flight leg position and foraging bill (23.61925ms)
+✔ cormorant · wing span, flight leg position and foraging bill (12.974542ms)
+✔ wagtail · wing span, flight leg position and foraging bill (9.920709ms)
+✔ egret · glTF 2.0, physical size, shape keys, runtime and reduced mesh (64.652834ms)
+✔ cormorant · glTF 2.0, physical size, shape keys, runtime and reduced mesh (40.486625ms)
+✔ wagtail · glTF 2.0, physical size, shape keys, runtime and reduced mesh (33.058417ms)
+✔ a diagonal approach slides along the bank and never exceeds level walking speed (11.3525ms)
+✔ a bird under the opaque binocular surround cannot be photographed (0.253625ms)
+✔ raising the glass on arrival keeps the prominent wader across seeds and screen shapes (36.69625ms)
+✔ a deliberate look at the distant swimmer still takes precedence over the wader (0.585208ms)
+✔ 7,200 quiet arrivals retain the main subject when lifting binoculars (593.897583ms)
+BJS - [09:52:48]: Babylon.js v8.56.2 - Null engine
+BJS - [09:52:49]: Babylon.js v8.56.2 - Null engine
+BJS - [09:52:49]: Babylon.js v8.56.2 - Null engine
+✔ the wagtail’s real feeding run meets the rendered mud within 1.5 mm (376.762959ms)
+ℹ Maximum elevation mismatch was 0.104 mm
+✔ the mudflat has consistent winding and no open internal edges (210.323375ms)
+✔ palm trunks clear the entire walk at foot and eye height (73.017667ms)
+✔ swimmers have water below them for every dive and after landing (178.512667ms)
+✔ a bird that moves away from the path can still stand at its landing spot (8.928166ms)
+✔ a slow passerby at the first pool keeps a greater margin for the egret than a hurried walker (11.243958ms)
+✔ moving away after an alert gives the bird room to settle (0.361417ms)
+✔ an uncomfortably close approach can still disturb a bird at low speed (0.119375ms)
+✔ the view interpolates between the two most recent ticks without altering physics (3.006875ms)
+✔ a walking stride has a bounded rise and settles at rest, with a steady option (3.703792ms)
+✔ visible, blocked and out-of-frame subjects, with the camera looking north (0.644459ms)
+✔ the nearer bird wins on the same line of sight independent of array order (0.113625ms)
+✔ power helps distant marks but poor manual focus cannot earn a sighting (0.081ms)
+✔ unconfirmed observations have no ID and can be confirmed only against the original bird (0.086583ms)
+✔ the first verified Chrome field walk still produces all 45 original events (7.769375ms)
+✔ the original WorldCover crop and its attribution stay intact (0.256208ms)
+✔ a normal arrival has a photographable bird and zoom preserves the subject (2.867667ms)
+✔ independent seeds vary the walk, recording and replay reproduce the evidence (13.14875ms)
+✔ staged subjects can be hidden by a screen without changing the viewport (0.919625ms)
+✔ an advancing player stays on dry ground, and can flush a bird, then see it land (9.267333ms)
+✔ a five-minute visit includes feeding, flight, swimming, diving and rest (25.5275ms)
+✔ passing birds fly independently, leave the basin and return from the other side (5.1025ms)
+✔ successful strikes are transient and reproduce in the trace (32.760292ms)
+ℹ tests 34
+ℹ suites 0
+ℹ pass 34
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1016.10025

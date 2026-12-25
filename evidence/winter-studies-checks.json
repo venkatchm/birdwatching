@@ -1,0 +1,1888 @@
+{
+  "checks": [
+    {
+      "site": "http",
+      "width": 390,
+      "height": 844,
+      "decoded": 132,
+      "search": true,
+      "clip": true
+    },
+    {
+      "site": "file",
+      "width": 1440,
+      "height": 947,
+      "decoded": 132,
+      "search": true,
+      "clip": true
+    },
+    {
+      "site": "file",
+      "width": 320,
+      "height": 600,
+      "decoded": 132,
+      "search": true,
+      "clip": true
+    },
+    {
+      "site": "http",
+      "width": 1280,
+      "height": 800,
+      "decoded": 132,
+      "search": true,
+      "clip": true
+    }
+  ],
+  "width": 792,
+  "height": 704,
+  "frames": [
+    {
+      "id": "egret",
+      "pose": "rest",
+      "zoom": 1,
+      "count": 57637,
+      "margin": 42,
+      "bounds": [
+        154,
+        48,
+        652,
+        661
+      ],
+      "sha256": "2d1322b91e80f74b2479b2343ac297f0f66eb0f6a9767d457ada5ec6235caf32"
+    },
+    {
+      "id": "egret",
+      "pose": "feed",
+      "zoom": 1,
+      "count": 54331,
+      "margin": 57,
+      "bounds": [
+        57,
+        237,
+        649,
+        645
+      ],
+      "sha256": "2155d2165f53119959d1a0a1587685a5805c8d7c04d7bb0b174b196900bd30d8"
+    },
+    {
+      "id": "egret",
+      "pose": "glide",
+      "zoom": 1,
+      "count": 76178,
+      "margin": 115,
+      "bounds": [
+        137,
+        214,
+        665,
+        588
+      ],
+      "sha256": "be269ddc56ec731efd74093bc3794e52d0febbf7e1aa67880ff8dcb1416ee6f7"
+    },
+    {
+      "id": "cormorant",
+      "pose": "rest",
+      "zoom": 1,
+      "count": 93886,
+      "margin": 71,
+      "bounds": [
+        129,
+        71,
+        689,
+        616
+      ],
+      "sha256": "d71e5fac75768baba58da3db255f2c8ee9d351ad7cdb9364c47b81acb4b6a8d1"
+    },
+    {
+      "id": "cormorant",
+      "pose": "dry",
+      "zoom": 1,
+      "count": 86877,
+      "margin": 54,
+      "bounds": [
+        54,
+        193,
+        711,
+        469
+      ],
+      "sha256": "82bf15b789a6ab502130e4b28a7fb8d1c640216197bfdc0f2f3cc026f35943f5"
+    },
+    {
+      "id": "cormorant",
+      "pose": "glide",
+      "zoom": 1,
+      "count": 65903,
+      "margin": 107,
+      "bounds": [
+        159,
+        229,
+        659,
+        596
+      ],
+      "sha256": "345959417ef31884f1f174f5edf7fdf380d8d81a1bf3146852f1d8c4e88a8683"
+    },
+    {
+      "id": "wagtail",
+      "pose": "rest",
+      "zoom": 1,
+      "count": 44301,
+      "margin": 76,
+      "bounds": [
+        92,
+        198,
+        715,
+        510
+      ],
+      "sha256": "182755972f4934a446602a8780be9853d3f8f67c17599d4c5a27f9c10adcaf19"
+    },
+    {
+      "id": "wagtail",
+      "pose": "feed",
+      "zoom": 1,
+      "count": 46166,
+      "margin": 97,
+      "bounds": [
+        97,
+        211,
+        693,
+        540
+      ],
+      "sha256": "24d1cf7319603ffdbfc36d6b4aef54a71fca6f86690b08b324f1ca60e0b9c859"
+    },
+    {
+      "id": "wagtail",
+      "pose": "glide",
+      "zoom": 1,
+      "count": 82002,
+      "margin": 141,
+      "bounds": [
+        141,
+        184,
+        629,
+        551
+      ],
+      "sha256": "360559574a5feb5c446da5f349efcf6e56ac0ef08f37908be3ee008424baaad0"
+    },
+    {
+      "id": "stilt",
+      "pose": "rest",
+      "zoom": 1,
+      "count": 50099,
+      "margin": 43,
+      "bounds": [
+        110,
+        49,
+        682,
+        660
+      ],
+      "sha256": "ef47ddbda7ebe9df91d6e370a3c36abe69d877189b9e93b82df05fbc1bcd8417"
+    },
+    {
+      "id": "stilt",
+      "pose": "feed",
+      "zoom": 1,
+      "count": 55212,
+      "margin": 37,
+      "bounds": [
+        111,
+        148,
+        642,
+        666
+      ],
+      "sha256": "d6979ea9f3ec61ad0133b4400bec2ce7915fb64e23e870050e2ca49c0dbfb16a"
+    },
+    {
+      "id": "stilt",
+      "pose": "glide",
+      "zoom": 1,
+      "count": 71031,
+      "margin": 100,
+      "bounds": [
+        158,
+        208,
+        689,
+        603
+      ],
+      "sha256": "5466b7dea1fd24e8d7346cba80f2712407e3b584c08ee2373503b5ab1c3e48d9"
+    },
+    {
+      "id": "stilt-female",
+      "pose": "rest",
+      "zoom": 1,
+      "count": 49310,
+      "margin": 43,
+      "bounds": [
+        113,
+        49,
+        678,
+        660
+      ],
+      "sha256": "01e026af845de6b6a458958438df996838758435e373e185aab3f2a00cd591c5"
+    },
+    {
+      "id": "stilt-female",
+      "pose": "feed",
+      "zoom": 1,
+      "count": 54799,
+      "margin": 37,
+      "bounds": [
+        113,
+        151,
+        639,
+        666
+      ],
+      "sha256": "a1dd936c35754a55f731cbf7f153bbe4874d895054cd04fccc7c907407438284"
+    },
+    {
+      "id": "stilt-female",
+      "pose": "glide",
+      "zoom": 1,
+      "count": 71262,
+      "margin": 101,
+      "bounds": [
+        158,
+        208,
+        689,
+        602
+      ],
+      "sha256": "816a50dbc9fe6ccd67b1e0a10b3f467503a52af58226987eb42f44bc0f20c999"
+    },
+    {
+      "id": "woodSand",
+      "pose": "rest",
+      "zoom": 1,
+      "count": 94853,
+      "margin": 54,
+      "bounds": [
+        58,
+        77,
+        737,
+        635
+      ],
+      "sha256": "dd4ac98cf0ee9ebb5e29d5330350d02076369d7a9af655aad8e3fa628b7a9896"
+    },
+    {
+      "id": "woodSand",
+      "pose": "feed",
+      "zoom": 0.93,
+      "count": 82996,
+      "margin": 38,
+      "bounds": [
+        38,
+        190,
+        690,
+        611
+      ],
+      "sha256": "6434aca82e94b20f4aebd4c875d43b1e236e69b4aee664ca6d6e1559cebfb6d8"
+    },
+    {
+      "id": "woodSand",
+      "pose": "glide",
+      "zoom": 1,
+      "count": 76286,
+      "margin": 92,
+      "bounds": [
+        168,
+        221,
+        699,
+        609
+      ],
+      "sha256": "de74596cd6f350e8681e7235c69ce2a3d40d72b1a0ba8e10c906b593e30778ca"
+    },
+    {
+      "id": "marshSand",
+      "pose": "rest",
+      "zoom": 1,
+      "count": 78013,
+      "margin": 54,
+      "bounds": [
+        58,
+        63,
+        737,
+        648
+      ],
+      "sha256": "57b59f8f7c02424c8e87c3800edf9357d5f4f427441ec2caeb2af7f64d581be6"
+    },
+    {
+      "id": "marshSand",
+      "pose": "feed",
+      "zoom": 1,
+      "count": 81149,
+      "margin": 47,
+      "bounds": [
+        54,
+        176,
+        710,
+        656
+      ],
+      "sha256": "3af56d6dbd103e4ba078b5c95c61ae7aa9996798ec3ca0dd5d6cad5508f3e68a"
+    },
+    {
+      "id": "marshSand",
+      "pose": "glide",
+      "zoom": 1,
+      "count": 75897,
+      "margin": 97,
+      "bounds": [
+        163,
+        209,
+        694,
+        604
+      ],
+      "sha256": "762ed4f9574e3312dacc7207e8bc732d42a9b81e17e4d9633fc05d2597737f89"
+    },
+    {
+      "id": "commonSand",
+      "pose": "rest",
+      "zoom": 1,
+      "count": 72900,
+      "margin": 55,
+      "bounds": [
+        58,
+        146,
+        736,
+        566
+      ],
+      "sha256": "38ff2423a6cdc6fe14a725dde42f2cb3d39e659c4b166ce4d21133bcf8371bfc"
+    },
+    {
+      "id": "commonSand",
+      "pose": "feed",
+      "zoom": 1,
+      "count": 77329,
+      "margin": 14,
+      "bounds": [
+        14,
+        219,
+        710,
+        565
+      ],
+      "sha256": "6c592ac08946c15041ae5c5276e117791ee0305c3d8f375277df1d6a2fbb6bb2"
+    },
+    {
+      "id": "commonSand",
+      "pose": "glide",
+      "zoom": 1,
+      "count": 79544,
+      "margin": 89,
+      "bounds": [
+        171,
+        214,
+        702,
+        612
+      ],
+      "sha256": "aeded9e559d1aae649a6a098773fbd2b108b10d124b68de7c95ee9b514f230a5"
+    },
+    {
+      "id": "harrier",
+      "pose": "rest",
+      "zoom": 1,
+      "count": 94001,
+      "margin": 57,
+      "bounds": [
+        58,
+        99,
+        734,
+        615
+      ],
+      "sha256": "f1f23f75d8afa94bbb23b503dfeda06156635f53fa490444e96ea6ccaa4c566e"
+    },
+    {
+      "id": "harrier",
+      "pose": "feed",
+      "zoom": 1,
+      "count": 78565,
+      "margin": 61,
+      "bounds": [
+        62,
+        271,
+        730,
+        579
+      ],
+      "sha256": "2ea343093191d49c321646f97a360ef7fba359a2df1add75c4fb955a0fcd9dc4"
+    },
+    {
+      "id": "harrier",
+      "pose": "glide",
+      "zoom": 1,
+      "count": 88605,
+      "margin": 78,
+      "bounds": [
+        78,
+        155,
+        663,
+        514
+      ],
+      "sha256": "99f8a5d9772c0b346414d2f4334b1ea67527ed6012a47d1e38a653c37a9c2c79"
+    },
+    {
+      "id": "waterhen",
+      "pose": "rest",
+      "zoom": 1,
+      "count": 117677,
+      "margin": 38,
+      "bounds": [
+        98,
+        49,
+        705,
+        665
+      ],
+      "sha256": "fb2766bfa78eac6ed8d3901ea01973ddf15c44c2e4ce3fc88606e5bf6b831d53"
+    },
+    {
+      "id": "waterhen",
+      "pose": "feed",
+      "zoom": 1,
+      "count": 119184,
+      "margin": 36,
+      "bounds": [
+        36,
+        126,
+        677,
+        665
+      ],
+      "sha256": "859d68f40da8dcd03c4ac1fa964d8ad5687664055b029546d3c62cb5c9290453"
+    },
+    {
+      "id": "waterhen",
+      "pose": "glide",
+      "zoom": 1,
+      "count": 82609,
+      "margin": 116,
+      "bounds": [
+        146,
+        198,
+        675,
+        587
+      ],
+      "sha256": "889f7f6c4f098ac1ce737df9531c9cc6470daf9bad2b5936d1532134fec8a85b"
+    },
+    {
+      "id": "swamphen",
+      "pose": "rest",
+      "zoom": 1,
+      "count": 122016,
+      "margin": 35,
+      "bounds": [
+        95,
+        49,
+        707,
+        668
+      ],
+      "sha256": "8093a1d86aba454e2b59d0c983411356cbc0f3b894ad8f65e1441a80271e912e"
+    },
+    {
+      "id": "swamphen",
+      "pose": "feed",
+      "zoom": 0.86,
+      "count": 90406,
+      "margin": 41,
+      "bounds": [
+        41,
+        193,
+        655,
+        623
+      ],
+      "sha256": "829fa692e9640ccb4e932e49b4b3f8817e6d6a4f7f9b84031d86b91caefbf7f1"
+    },
+    {
+      "id": "swamphen",
+      "pose": "glide",
+      "zoom": 1,
+      "count": 77752,
+      "margin": 113,
+      "bounds": [
+        146,
+        219,
+        675,
+        590
+      ],
+      "sha256": "73eb5ad73d6fa7b1883c29e8a6476c749cca31dbc99b10ecade8d73d40f0c632"
+    },
+    {
+      "id": "moorhen",
+      "pose": "rest",
+      "zoom": 1,
+      "count": 140731,
+      "margin": 36,
+      "bounds": [
+        69,
+        49,
+        742,
+        667
+      ],
+      "sha256": "61b3376329a246af05f87cb35f76ef0af8cf4d810cc31f7f02a96d396bfa330e"
+    },
+    {
+      "id": "moorhen",
+      "pose": "feed",
+      "zoom": 0.93,
+      "count": 116849,
+      "margin": 32,
+      "bounds": [
+        32,
+        108,
+        670,
+        635
+      ],
+      "sha256": "535fbbd6e86aaad34759bee9f46eb092540014eb3551cb28b97d4fe943f6e9e3"
+    },
+    {
+      "id": "moorhen",
+      "pose": "glide",
+      "zoom": 1,
+      "count": 85135,
+      "margin": 117,
+      "bounds": [
+        145,
+        200,
+        674,
+        584
+      ],
+      "sha256": "982af8540cb8b264ae596347fd2287c16e8ec39dc1d209608e0dbddf5c7f11d9"
+    },
+    {
+      "id": "coot",
+      "pose": "rest",
+      "zoom": 1,
+      "count": 159169,
+      "margin": 53,
+      "bounds": [
+        58,
+        70,
+        738,
+        647
+      ],
+      "sha256": "6358988b5c37d5675ec0a6a85358f545c45c4eecf567a7fae2a615d33985ddd8"
+    },
+    {
+      "id": "coot",
+      "pose": "feed",
+      "zoom": 0.93,
+      "count": 117181,
+      "margin": 30,
+      "bounds": [
+        30,
+        222,
+        693,
+        600
+      ],
+      "sha256": "5ab64f3be696ed679e1e0ef65d0c9a012d1ca0530e69c5d6edeffef1d5e8e81d"
+    },
+    {
+      "id": "coot",
+      "pose": "glide",
+      "zoom": 1,
+      "count": 80893,
+      "margin": 111,
+      "bounds": [
+        152,
+        220,
+        680,
+        592
+      ],
+      "sha256": "fe9721e9aa3fa7336c04e2895d92fb42c1f5302a16a54be9703173b8e27178d7"
+    },
+    {
+      "id": "bronzeWing",
+      "pose": "rest",
+      "zoom": 1,
+      "count": 90432,
+      "margin": 29,
+      "bounds": [
+        102,
+        49,
+        682,
+        674
+      ],
+      "sha256": "2dbd7512a07059d9e14f4857f57ca31d1f71e5b8766766d3e046ba98591f320a"
+    },
+    {
+      "id": "bronzeWing",
+      "pose": "feed",
+      "zoom": 1,
+      "count": 88637,
+      "margin": 29,
+      "bounds": [
+        67,
+        192,
+        671,
+        674
+      ],
+      "sha256": "2150d43df6d9c573597828d90bad2e092d87ca1f2f6b6bb03436c359ebf02f20"
+    },
+    {
+      "id": "bronzeWing",
+      "pose": "glide",
+      "zoom": 1,
+      "count": 77647,
+      "margin": 117,
+      "bounds": [
+        117,
+        189,
+        645,
+        561
+      ],
+      "sha256": "2d51e135ec61d4ce7a31bf2f0c0eff3e792e8dafe9b4634320b735ee3e0d9aa3"
+    },
+    {
+      "id": "pheasant",
+      "pose": "rest",
+      "zoom": 1,
+      "count": 99318,
+      "margin": 30,
+      "bounds": [
+        67,
+        50,
+        725,
+        673
+      ],
+      "sha256": "b052607b0c6ab63e67820606098ff096272923508521bd458984e8d3446eb7e4"
+    },
+    {
+      "id": "pheasant",
+      "pose": "feed",
+      "zoom": 1,
+      "count": 94731,
+      "margin": 23,
+      "bounds": [
+        23,
+        175,
+        689,
+        668
+      ],
+      "sha256": "31dc00d1bc20b11e2bc75581053765070a76eb361b087c42b363be41ffb400fa"
+    },
+    {
+      "id": "pheasant",
+      "pose": "glide",
+      "zoom": 1,
+      "count": 74915,
+      "margin": 128,
+      "bounds": [
+        128,
+        208,
+        656,
+        572
+      ],
+      "sha256": "fb2ce4375d9cac9261955131f78500caf3a6d4efa42295f6b353aaccad75f2cb"
+    },
+    {
+      "id": "greyHeron",
+      "pose": "rest",
+      "zoom": 1,
+      "count": 69306,
+      "margin": 41,
+      "bounds": [
+        141,
+        48,
+        653,
+        662
+      ],
+      "sha256": "e47f811ce8a5f387a80c7ac2927f652f523bd8357a382508d824e79011ba1cd6"
+    },
+    {
+      "id": "greyHeron",
+      "pose": "feed",
+      "zoom": 1,
+      "count": 66507,
+      "margin": 33,
+      "bounds": [
+        33,
+        263,
+        691,
+        670
+      ],
+      "sha256": "70ada6b6bc227dd36c15b01c73a22310bcf9727fcf09075d8b21f5e8d03d5f1b"
+    },
+    {
+      "id": "greyHeron",
+      "pose": "glide",
+      "zoom": 1,
+      "count": 78353,
+      "margin": 118,
+      "bounds": [
+        118,
+        198,
+        660,
+        584
+      ],
+      "sha256": "718c0c9c3820eda75ffe22305e3f739c170f8e377bacec12b1dc1959c84bd06f"
+    },
+    {
+      "id": "purpleHeron",
+      "pose": "rest",
+      "zoom": 1,
+      "count": 59104,
+      "margin": 41,
+      "bounds": [
+        169,
+        48,
+        625,
+        662
+      ],
+      "sha256": "e02fa4707f9fc202f29a3135e9dd75feb0f0ccdde76f2fdfed5c3ba8113f723d"
+    },
+    {
+      "id": "purpleHeron",
+      "pose": "feed",
+      "zoom": 1,
+      "count": 55290,
+      "margin": 33,
+      "bounds": [
+        64,
+        294,
+        666,
+        670
+      ],
+      "sha256": "8640d3a33d86a37a014add105d5c8754307a2efcd7db470a9564ba5a9bc45ff8"
+    },
+    {
+      "id": "purpleHeron",
+      "pose": "glide",
+      "zoom": 1,
+      "count": 79384,
+      "margin": 115,
+      "bounds": [
+        115,
+        194,
+        657,
+        581
+      ],
+      "sha256": "fdf1c852b46f5f935c92f0a8126819d4174c8294904f5f53ff3d26aba796c0c1"
+    },
+    {
+      "id": "pondHeron",
+      "pose": "rest",
+      "zoom": 1,
+      "count": 108808,
+      "margin": 39,
+      "bounds": [
+        90,
+        48,
+        707,
+        664
+      ],
+      "sha256": "ed37839f4cc2eb87dfdca9a0d1c4ea6c966c3eb9d48c41d9cc4d7c247b907e8f"
+    },
+    {
+      "id": "pondHeron",
+      "pose": "feed",
+      "zoom": 0.93,
+      "count": 90197,
+      "margin": 31,
+      "bounds": [
+        31,
+        240,
+        696,
+        648
+      ],
+      "sha256": "b9bdbeb1a160eec10ee142fe0b813f4c0e06d1cea5e08d9d6a01deebcd7e2cb9"
+    },
+    {
+      "id": "pondHeron",
+      "pose": "glide",
+      "zoom": 1,
+      "count": 79041,
+      "margin": 110,
+      "bounds": [
+        127,
+        206,
+        669,
+        593
+      ],
+      "sha256": "81256b9ffd851bbca4fc672364981a4a54475740d55f05dc7097b05438cfc243"
+    },
+    {
+      "id": "littleHeron",
+      "pose": "rest",
+      "zoom": 1,
+      "count": 94231,
+      "margin": 52,
+      "bounds": [
+        58,
+        122,
+        739,
+        589
+      ],
+      "sha256": "5ef92fb297727b057f1b033755e36a37dc53195abb210d78943406208f4583cf"
+    },
+    {
+      "id": "littleHeron",
+      "pose": "feed",
+      "zoom": 1,
+      "count": 94649,
+      "margin": 31,
+      "bounds": [
+        31,
+        209,
+        728,
+        595
+      ],
+      "sha256": "121939ae13ae9718c0710c449fdd1783e1ad5980d74b735512fe21049c457648"
+    },
+    {
+      "id": "littleHeron",
+      "pose": "glide",
+      "zoom": 1,
+      "count": 83723,
+      "margin": 100,
+      "bounds": [
+        136,
+        207,
+        678,
+        603
+      ],
+      "sha256": "42c7227ab1462e94f6664293862e753c835d28e53c6aeb6f587b73f1f9b8dae7"
+    },
+    {
+      "id": "nightHeron",
+      "pose": "rest",
+      "zoom": 1,
+      "count": 130391,
+      "margin": 39,
+      "bounds": [
+        71,
+        49,
+        727,
+        664
+      ],
+      "sha256": "e79c63589d624d768020a834505eacb678bb07abc518cd5fec1c06ddaf50616c"
+    },
+    {
+      "id": "nightHeron",
+      "pose": "feed",
+      "zoom": 0.93,
+      "count": 99537,
+      "margin": 29,
+      "bounds": [
+        29,
+        229,
+        706,
+        631
+      ],
+      "sha256": "c9a3cd15bd03938211cb32da049d4446d1059ee3b7d9552c85aa2e6bbb93318b"
+    },
+    {
+      "id": "nightHeron",
+      "pose": "glide",
+      "zoom": 1,
+      "count": 82435,
+      "margin": 105,
+      "bounds": [
+        131,
+        210,
+        673,
+        598
+      ],
+      "sha256": "3855400d646492dd388f94d4962763b511673cc7f849fb241292c6625efc8935"
+    },
+    {
+      "id": "reef",
+      "pose": "rest",
+      "zoom": 1,
+      "count": 74842,
+      "margin": 41,
+      "bounds": [
+        108,
+        49,
+        685,
+        662
+      ],
+      "sha256": "b5173ce5dc9922ff4c93845fb3c230152bdda7f4ce12b9a32cb60de599b07b76"
+    },
+    {
+      "id": "reef",
+      "pose": "feed",
+      "zoom": 1,
+      "count": 72588,
+      "margin": 35,
+      "bounds": [
+        39,
+        238,
+        689,
+        668
+      ],
+      "sha256": "b30be1f826706c76afec88fa1b1908e46a55c12949687bf000a3b36014536306"
+    },
+    {
+      "id": "reef",
+      "pose": "glide",
+      "zoom": 1,
+      "count": 79961,
+      "margin": 114,
+      "bounds": [
+        114,
+        192,
+        656,
+        579
+      ],
+      "sha256": "df507449630314373ad72f6a29fcbf85183195b77ae07aede669df05a549e3c1"
+    },
+    {
+      "id": "greatEgret",
+      "pose": "rest",
+      "zoom": 1,
+      "count": 46468,
+      "margin": 42,
+      "bounds": [
+        181,
+        48,
+        613,
+        661
+      ],
+      "sha256": "0bed5f0760e8a58ea78f486c2975fdaea1eb7262b1474f9d8fc4d1072b5ca2c1"
+    },
+    {
+      "id": "greatEgret",
+      "pose": "feed",
+      "zoom": 1,
+      "count": 45043,
+      "margin": 35,
+      "bounds": [
+        89,
+        287,
+        644,
+        668
+      ],
+      "sha256": "e77a4847f71bc76a563c3d7220b283b16c5c3047ea457a7eb2e805596e2e3286"
+    },
+    {
+      "id": "greatEgret",
+      "pose": "glide",
+      "zoom": 1,
+      "count": 78920,
+      "margin": 109,
+      "bounds": [
+        109,
+        187,
+        651,
+        574
+      ],
+      "sha256": "4ecf2a3940fa71b6f4e2510ab7333b114f5af692dea0458c1b69137d828da954"
+    },
+    {
+      "id": "intermediate",
+      "pose": "rest",
+      "zoom": 1,
+      "count": 59024,
+      "margin": 41,
+      "bounds": [
+        153,
+        48,
+        641,
+        662
+      ],
+      "sha256": "6a616591c694a5c3316c244762414c9362691646624d4118cf19bfdea4184508"
+    },
+    {
+      "id": "intermediate",
+      "pose": "feed",
+      "zoom": 1,
+      "count": 58682,
+      "margin": 35,
+      "bounds": [
+        58,
+        261,
+        677,
+        668
+      ],
+      "sha256": "8eef35a0e740f52a84cfe5a9ec4205ab96b96ca340ee819570fa6330d97c7b50"
+    },
+    {
+      "id": "intermediate",
+      "pose": "glide",
+      "zoom": 1,
+      "count": 79768,
+      "margin": 111,
+      "bounds": [
+        111,
+        190,
+        653,
+        577
+      ],
+      "sha256": "0c295d50567725a25f0cabc3b12f65af51d620d91e97284924143d478dc2e75f"
+    },
+    {
+      "id": "cattle",
+      "pose": "rest",
+      "zoom": 1,
+      "count": 80764,
+      "margin": 41,
+      "bounds": [
+        114,
+        49,
+        678,
+        662
+      ],
+      "sha256": "87d541d6ec415ce46c0155bcc750e96c7308c32fceebbbda283340f0f813e141"
+    },
+    {
+      "id": "cattle",
+      "pose": "feed",
+      "zoom": 1,
+      "count": 78200,
+      "margin": 38,
+      "bounds": [
+        89,
+        238,
+        678,
+        665
+      ],
+      "sha256": "608feb6957fdc246afe71c581c09d7f7f7e7e2e0c0f3ab5996ebd6cd7fe26df8"
+    },
+    {
+      "id": "cattle",
+      "pose": "glide",
+      "zoom": 1,
+      "count": 80001,
+      "margin": 116,
+      "bounds": [
+        121,
+        200,
+        663,
+        587
+      ],
+      "sha256": "2492969db6698fa5911b98a2496e0debbf8e3f87f9a5a6aa39cafad37f7eaa3f"
+    },
+    {
+      "id": "watercock",
+      "pose": "rest",
+      "zoom": 1,
+      "count": 100872,
+      "margin": 37,
+      "bounds": [
+        121,
+        49,
+        676,
+        666
+      ],
+      "sha256": "dd80826f1bde7ad7e791cce221fc68a9d732372e02a68b56a7a90780d359d746"
+    },
+    {
+      "id": "watercock",
+      "pose": "feed",
+      "zoom": 1,
+      "count": 98061,
+      "margin": 37,
+      "bounds": [
+        54,
+        193,
+        664,
+        666
+      ],
+      "sha256": "72e8fc8867b715ff2523b594bc02b3ea818f76c2fe3fc1077732b93946610e0f"
+    },
+    {
+      "id": "watercock",
+      "pose": "glide",
+      "zoom": 1,
+      "count": 80762,
+      "margin": 124,
+      "bounds": [
+        138,
+        205,
+        666,
+        579
+      ],
+      "sha256": "25b7a016721eb34fa5c1826edba677d3b707ea3e2cfbe2218e4f8cd9ed577f07"
+    },
+    {
+      "id": "yellowBittern",
+      "pose": "rest",
+      "zoom": 1,
+      "count": 71204,
+      "margin": 40,
+      "bounds": [
+        145,
+        48,
+        650,
+        663
+      ],
+      "sha256": "58a3bce1b1fe64756b7dbe8ab35d322ab5429462e8a9eb2095af71035d9ea404"
+    },
+    {
+      "id": "yellowBittern",
+      "pose": "feed",
+      "zoom": 1,
+      "count": 66471,
+      "margin": 33,
+      "bounds": [
+        39,
+        294,
+        676,
+        670
+      ],
+      "sha256": "0442bdb682d3d54b5e4a2ed0df5f484e4007c535ef33b19797f027a95afb1a32"
+    },
+    {
+      "id": "yellowBittern",
+      "pose": "glide",
+      "zoom": 1,
+      "count": 77801,
+      "margin": 115,
+      "bounds": [
+        134,
+        194,
+        662,
+        588
+      ],
+      "sha256": "6b5bd6a55195e7fc2f449f2c8facd151e7a1ed24d717cb61b082365bdff829cf"
+    },
+    {
+      "id": "blackBittern",
+      "pose": "rest",
+      "zoom": 1,
+      "count": 68890,
+      "margin": 40,
+      "bounds": [
+        156,
+        48,
+        639,
+        663
+      ],
+      "sha256": "af6702a65de93ed57fd13cf6426f874df5db6cd369b4c051c7b60699861d3d19"
+    },
+    {
+      "id": "blackBittern",
+      "pose": "feed",
+      "zoom": 1,
+      "count": 62667,
+      "margin": 34,
+      "bounds": [
+        52,
+        297,
+        665,
+        669
+      ],
+      "sha256": "1b678f6015b0e3d945ef6146ff3dad608cb2eaa436094fa1c98228a0b1a92d8b"
+    },
+    {
+      "id": "blackBittern",
+      "pose": "glide",
+      "zoom": 1,
+      "count": 77029,
+      "margin": 120,
+      "bounds": [
+        131,
+        195,
+        659,
+        583
+      ],
+      "sha256": "3c3c49f72d11edf3a5da1afd7c32d76f1d4402b4e2433a02847099a22bbab182"
+    },
+    {
+      "id": "cinnamon",
+      "pose": "rest",
+      "zoom": 1,
+      "count": 77774,
+      "margin": 40,
+      "bounds": [
+        148,
+        48,
+        648,
+        663
+      ],
+      "sha256": "97e38875d017d70ba5f205070e947e3885846231c97a0d9a22a6db056280bf6e"
+    },
+    {
+      "id": "cinnamon",
+      "pose": "feed",
+      "zoom": 1,
+      "count": 72746,
+      "margin": 31,
+      "bounds": [
+        35,
+        286,
+        678,
+        672
+      ],
+      "sha256": "0ade19d2674fdb0059c910da8e89f73f06ff6e9b862bcfcc5a576e15c88a14e9"
+    },
+    {
+      "id": "cinnamon",
+      "pose": "glide",
+      "zoom": 1,
+      "count": 79057,
+      "margin": 119,
+      "bounds": [
+        132,
+        187,
+        660,
+        584
+      ],
+      "sha256": "e6e50e144c850ef0454973197ced829a850f638bfa71040b9d3e4fd9503d540a"
+    },
+    {
+      "id": "stork",
+      "pose": "rest",
+      "zoom": 1,
+      "count": 70589,
+      "margin": 42,
+      "bounds": [
+        99,
+        48,
+        696,
+        661
+      ],
+      "sha256": "9fc284cbed1b939f66c7e30a839733853c5977f5fa0ef23437479a9f4adb5ede"
+    },
+    {
+      "id": "stork",
+      "pose": "feed",
+      "zoom": 1,
+      "count": 75520,
+      "margin": 34,
+      "bounds": [
+        38,
+        186,
+        688,
+        669
+      ],
+      "sha256": "22abb004956b365cdc44d3249f651faac75fd1bae1b7a296d4e56610960dad01"
+    },
+    {
+      "id": "stork",
+      "pose": "glide",
+      "zoom": 1,
+      "count": 88079,
+      "margin": 107,
+      "bounds": [
+        138,
+        166,
+        680,
+        596
+      ],
+      "sha256": "c15a9c269176d0a93c80aaf20bb6df484ed37bc79f136afb2951424b542fcdd7"
+    },
+    {
+      "id": "ibis",
+      "pose": "rest",
+      "zoom": 1,
+      "count": 83907,
+      "margin": 47,
+      "bounds": [
+        58,
+        55,
+        737,
+        656
+      ],
+      "sha256": "9e239f6476af9ec0163886deefce8a50cbb49ef2c489cfe8c4a085eb8252e130"
+    },
+    {
+      "id": "ibis",
+      "pose": "feed",
+      "zoom": 1,
+      "count": 68155,
+      "margin": 20,
+      "bounds": [
+        20,
+        247,
+        723,
+        628
+      ],
+      "sha256": "8cc6e00e55f1743651d2370b00052c173b2b102809f9a9c19346cb569924017b"
+    },
+    {
+      "id": "ibis",
+      "pose": "glide",
+      "zoom": 1,
+      "count": 82839,
+      "margin": 91,
+      "bounds": [
+        149,
+        221,
+        691,
+        612
+      ],
+      "sha256": "10eb216cefc4bee36dd47d842fd2011c709ef5747645a25d29e16d110ecd2e51"
+    },
+    {
+      "id": "glossy",
+      "pose": "rest",
+      "zoom": 1,
+      "count": 83930,
+      "margin": 41,
+      "bounds": [
+        75,
+        49,
+        720,
+        662
+      ],
+      "sha256": "59dc1706ba97749e931d86f540e3eb540aeb590445fcb10c3a06fc6c3b87a237"
+    },
+    {
+      "id": "glossy",
+      "pose": "feed",
+      "zoom": 1,
+      "count": 74743,
+      "margin": 15,
+      "bounds": [
+        15,
+        252,
+        725,
+        649
+      ],
+      "sha256": "4bc084f6c3e4d785c50d27c50a3713d892b037cfc60941ff985884da8a8d492a"
+    },
+    {
+      "id": "glossy",
+      "pose": "glide",
+      "zoom": 1,
+      "count": 84398,
+      "margin": 95,
+      "bounds": [
+        147,
+        210,
+        689,
+        608
+      ],
+      "sha256": "9e681341cfcaeea9aef1adf8abbc55a96be4a1d380fcb05b5f77ca0c2b0e8dd0"
+    },
+    {
+      "id": "pelican",
+      "pose": "rest",
+      "zoom": 1,
+      "count": 123135,
+      "margin": 49,
+      "bounds": [
+        57,
+        109,
+        742,
+        601
+      ],
+      "sha256": "daad281a44b7e0d88c17ac20fef0e3337318bb78836d1412abf6c8ba6ca497bc"
+    },
+    {
+      "id": "pelican",
+      "pose": "feed",
+      "zoom": 1,
+      "count": 105487,
+      "margin": 16,
+      "bounds": [
+        16,
+        170,
+        736,
+        576
+      ],
+      "sha256": "d85396856ade9a608724e00a7ac23afc921fcf985b43742500c1cc1c74bba8ff"
+    },
+    {
+      "id": "pelican",
+      "pose": "glide",
+      "zoom": 1,
+      "count": 80696,
+      "margin": 95,
+      "bounds": [
+        141,
+        220,
+        683,
+        608
+      ],
+      "sha256": "8b034d760a90b62cbe4c63e102d18728335e6187d073818a228474900c1cde6a"
+    },
+    {
+      "id": "pintail",
+      "pose": "rest",
+      "zoom": 1,
+      "count": 73184,
+      "margin": 57,
+      "bounds": [
+        57,
+        144,
+        734,
+        569
+      ],
+      "sha256": "9d298c57fd0cd70952881d14c519983bd8f74ffceabfc1cc99b6f3f3db4364a7"
+    },
+    {
+      "id": "pintail",
+      "pose": "feed",
+      "zoom": 1,
+      "count": 64894,
+      "margin": 38,
+      "bounds": [
+        38,
+        228,
+        690,
+        552
+      ],
+      "sha256": "d311102b983c027caa31541da1a8894b7eed1636b305383a1a1a0d7527f72860"
+    },
+    {
+      "id": "pintail",
+      "pose": "glide",
+      "zoom": 1,
+      "count": 82772,
+      "margin": 106,
+      "bounds": [
+        154,
+        193,
+        685,
+        591
+      ],
+      "sha256": "f833aabc501493a409ddb9e52ef558c14a5692d1e834a3a86bcda03c792092c6"
+    },
+    {
+      "id": "pintail-female",
+      "pose": "rest",
+      "zoom": 1,
+      "count": 110233,
+      "margin": 56,
+      "bounds": [
+        57,
+        98,
+        735,
+        616
+      ],
+      "sha256": "a8caaa1bf955fd4a9442e096900991458a59abf16e4fdcb09a9deed4549cfe17"
+    },
+    {
+      "id": "pintail-female",
+      "pose": "feed",
+      "zoom": 1,
+      "count": 91975,
+      "margin": 31,
+      "bounds": [
+        31,
+        248,
+        695,
+        590
+      ],
+      "sha256": "d92bd4878f887bf710fc3bd0ca9c204ad31ddb60c6d33e2394543ea060402aff"
+    },
+    {
+      "id": "pintail-female",
+      "pose": "glide",
+      "zoom": 1,
+      "count": 81525,
+      "margin": 90,
+      "bounds": [
+        170,
+        215,
+        701,
+        607
+      ],
+      "sha256": "0438bd3b505d08ec619b7cb2cf6e608ac4e54b13aaef3733dcceb3ed4114ff7b"
+    },
+    {
+      "id": "shoveler",
+      "pose": "rest",
+      "zoom": 1,
+      "count": 111033,
+      "margin": 49,
+      "bounds": [
+        57,
+        124,
+        742,
+        588
+      ],
+      "sha256": "534231042962ae1214a5811a9a14087b78909f28cc47f5d6053af2ec1e920465"
+    },
+    {
+      "id": "shoveler",
+      "pose": "feed",
+      "zoom": 1,
+      "count": 108469,
+      "margin": 58,
+      "bounds": [
+        58,
+        210,
+        717,
+        572
+      ],
+      "sha256": "199d03d9e1ac3bdeb9ad7d630734c4b39ef7292e35a393c31878ba26ebc5f1e5"
+    },
+    {
+      "id": "shoveler",
+      "pose": "glide",
+      "zoom": 1,
+      "count": 82526,
+      "margin": 79,
+      "bounds": [
+        181,
+        210,
+        712,
+        617
+      ],
+      "sha256": "31ba52957097ab1e45b2ac2375a3ea852a31c6277467bfcc214cdbda05a5a2a1"
+    },
+    {
+      "id": "shoveler-female",
+      "pose": "rest",
+      "zoom": 1,
+      "count": 113839,
+      "margin": 49,
+      "bounds": [
+        57,
+        119,
+        742,
+        593
+      ],
+      "sha256": "2227ace490bff9ee60f4ebe59cf4500fc34de30e3fc0ef10d4d85c3eaf7f92ac"
+    },
+    {
+      "id": "shoveler-female",
+      "pose": "feed",
+      "zoom": 1,
+      "count": 112236,
+      "margin": 58,
+      "bounds": [
+        58,
+        200,
+        718,
+        579
+      ],
+      "sha256": "b3bdd8464fd69c44c2891a2b8ec45a569dd1071b364d7dc995215917956aca80"
+    },
+    {
+      "id": "shoveler-female",
+      "pose": "glide",
+      "zoom": 1,
+      "count": 81765,
+      "margin": 82,
+      "bounds": [
+        179,
+        209,
+        709,
+        614
+      ],
+      "sha256": "06f1a0d556dec807539c37a1da5e2276f3843ce506ce73a4539724f93d3a2923"
+    },
+    {
+      "id": "garganey",
+      "pose": "rest",
+      "zoom": 1,
+      "count": 129268,
+      "margin": 48,
+      "bounds": [
+        57,
+        106,
+        743,
+        608
+      ],
+      "sha256": "24b816c57e6eaefd788fd5acf7484e70cbbcaf1af94de759bad0e09dfeb43add"
+    },
+    {
+      "id": "garganey",
+      "pose": "feed",
+      "zoom": 1,
+      "count": 110755,
+      "margin": 46,
+      "bounds": [
+        46,
+        237,
+        717,
+        579
+      ],
+      "sha256": "16b1e694011e1dc5588e5806e8da9ef1d17818c57f24e64fa28c9d62e6006b4b"
+    },
+    {
+      "id": "garganey",
+      "pose": "glide",
+      "zoom": 1,
+      "count": 82137,
+      "margin": 84,
+      "bounds": [
+        176,
+        213,
+        707,
+        611
+      ],
+      "sha256": "79fad302475ad1dc55aa00ece91b79b9234ad1c5222a57b0802ec66f20b2edee"
+    },
+    {
+      "id": "garganey-female",
+      "pose": "rest",
+      "zoom": 1,
+      "count": 119076,
+      "margin": 50,
+      "bounds": [
+        57,
+        108,
+        741,
+        606
+      ],
+      "sha256": "1f1b13ec99891cb324a22db7a3cf48368b127ecd6e052d9701e0d34120a37d0e"
+    },
+    {
+      "id": "garganey-female",
+      "pose": "feed",
+      "zoom": 1,
+      "count": 105276,
+      "margin": 45,
+      "bounds": [
+        45,
+        231,
+        714,
+        581
+      ],
+      "sha256": "309fd5dd80ceca0b9de0bfe3867648c66d85b8521ae4f2f5ff97606f703ed486"
+    },
+    {
+      "id": "garganey-female",
+      "pose": "glide",
+      "zoom": 1,
+      "count": 81146,
+      "margin": 87,
+      "bounds": [
+        173,
+        218,
+        704,
+        611
+      ],
+      "sha256": "023f6a9c0914d1b76cbdf303da3f04b834461c359c40adf496274aa8e259af41"
+    },
+    {
+      "id": "spotDuck",
+      "pose": "rest",
+      "zoom": 1,
+      "count": 120823,
+      "margin": 50,
+      "bounds": [
+        57,
+        109,
+        741,
+        604
+      ],
+      "sha256": "ea7ec033add570f9d98b3cf3c9029f964b11f075bf27195d66aa62cd63d23f99"
+    },
+    {
+      "id": "spotDuck",
+      "pose": "feed",
+      "zoom": 1,
+      "count": 103855,
+      "margin": 35,
+      "bounds": [
+        35,
+        236,
+        714,
+        578
+      ],
+      "sha256": "e9e59f65baf4ee90333cb2c95c598eabef421b0fe0a591df368c7b9049199785"
+    },
+    {
+      "id": "spotDuck",
+      "pose": "glide",
+      "zoom": 1,
+      "count": 82059,
+      "margin": 84,
+      "bounds": [
+        176,
+        210,
+        707,
+        612
+      ],
+      "sha256": "d9ee91bb23a53782c04036f193c368346baf42030d0a723fb4c786665b75065a"
+    },
+    {
+      "id": "whistling",
+      "pose": "rest",
+      "zoom": 1,
+      "count": 135956,
+      "margin": 39,
+      "bounds": [
+        64,
+        50,
+        726,
+        664
+      ],
+      "sha256": "985b52935c72861184038081301551e3d58a3ebbd4656707d6a4f48ef0b24ef3"
+    },
+    {
+      "id": "whistling",
+      "pose": "feed",
+      "zoom": 1,
+      "count": 117683,
+      "margin": 29,
+      "bounds": [
+        29,
+        263,
+        708,
+        643
+      ],
+      "sha256": "e6f2d663cf8d8f8af9515641aac893326d342e00a4426b8a79a9edc236459a34"
+    },
+    {
+      "id": "whistling",
+      "pose": "glide",
+      "zoom": 1,
+      "count": 81263,
+      "margin": 89,
+      "bounds": [
+        171,
+        207,
+        702,
+        604
+      ],
+      "sha256": "be73a79c2fbd69a7fb954829a434cc79cc10df7a8f0220745c1ede9ba97af069"
+    },
+    {
+      "id": "roller",
+      "pose": "rest",
+      "zoom": 1,
+      "count": 101634,
+      "margin": 56,
+      "bounds": [
+        58,
+        56,
+        734,
+        644
+      ],
+      "sha256": "d9227c04f95f8e368a4cc52872cd343da2e66cc7bbcb189f36b81cb4689fe848"
+    },
+    {
+      "id": "roller",
+      "pose": "feed",
+      "zoom": 1,
+      "count": 62245,
+      "margin": 37,
+      "bounds": [
+        37,
+        252,
+        729,
+        496
+      ],
+      "sha256": "f5008ebddf2c7c1b18821929497355295fc8f433e541a1ed2f60464f5ce57318"
+    },
+    {
+      "id": "roller",
+      "pose": "glide",
+      "zoom": 1,
+      "count": 78997,
+      "margin": 123,
+      "bounds": [
+        123,
+        197,
+        652,
+        569
+      ],
+      "sha256": "b1368fdf0aa67d188ea0e9e9744e9c36471f6be5b90b36d7866ae3765a512e91"
+    },
+    {
+      "id": "myna",
+      "pose": "rest",
+      "zoom": 1,
+      "count": 81838,
+      "margin": 57,
+      "bounds": [
+        58,
+        142,
+        734,
+        569
+      ],
+      "sha256": "b2d99518211c12bbb85d9de37b688cf40c574c3b5b51b8aa469d672effb6163a"
+    },
+    {
+      "id": "myna",
+      "pose": "feed",
+      "zoom": 1,
+      "count": 85023,
+      "margin": 65,
+      "bounds": [
+        65,
+        204,
+        724,
+        567
+      ],
+      "sha256": "e90ff1506645a1e3ee01c2e789165b32579b454b4f77568dcfc2874ba68dabf3"
+    },
+    {
+      "id": "myna",
+      "pose": "glide",
+      "zoom": 1,
+      "count": 81309,
+      "margin": 124,
+      "bounds": [
+        134,
+        207,
+        663,
+        579
+      ],
+      "sha256": "76a1ae9c18cb69c04ca4e1cbe40994d2992422f344517719221707e446e1c561"
+    },
+    {
+      "id": "kingfisher",
+      "pose": "rest",
+      "zoom": 1,
+      "count": 109751,
+      "margin": 56,
+      "bounds": [
+        58,
+        65,
+        735,
+        634
+      ],
+      "sha256": "38874965e9cc3af89ea18c2276e9c23ac822789e88285b8928f66c079220eade"
+    },
+    {
+      "id": "kingfisher",
+      "pose": "feed",
+      "zoom": 0.86,
+      "count": 53580,
+      "margin": 41,
+      "bounds": [
+        41,
+        277,
+        682,
+        498
+      ],
+      "sha256": "2a143371f1d7722e35f3ea8358b26a317619f1d6f68e609bbde1f874855baf98"
+    },
+    {
+      "id": "kingfisher",
+      "pose": "glide",
+      "zoom": 1,
+      "count": 81778,
+      "margin": 105,
+      "bounds": [
+        156,
+        203,
+        686,
+        591
+      ],
+      "sha256": "c56c968c86f2e6a65a4850b6cae6807411c2415ad2b2c9710349f4b5fd2d8e54"
+    },
+    {
+      "id": "beeEater",
+      "pose": "rest",
+      "zoom": 1,
+      "count": 54352,
+      "margin": 58,
+      "bounds": [
+        58,
+        85,
+        733,
+        615
+      ],
+      "sha256": "304138ce9bf52feeeb71c30e91ccc62d59e78368deb6b3f50f06b9d54aa35c20"
+    },
+    {
+      "id": "beeEater",
+      "pose": "feed",
+      "zoom": 1,
+      "count": 35883,
+      "margin": 48,
+      "bounds": [
+        48,
+        238,
+        728,
+        415
+      ],
+      "sha256": "11cd5e7be1d08f0c2d1018dfeb9e043ddf6b61856dcc97839adf7cd8ed997355"
+    },
+    {
+      "id": "beeEater",
+      "pose": "glide",
+      "zoom": 1,
+      "count": 78587,
+      "margin": 106,
+      "bounds": [
+        106,
+        154,
+        637,
+        541
+      ],
+      "sha256": "e57935fde477127f9d86196e18db97575d26d124ce6b02f72e32cf3c7515c8e1"
+    }
+  ]
+}

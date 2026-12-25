@@ -1,0 +1,86 @@
+import {readFile} from 'node:fs/promises'
+import {test,expect,action,sheet,openMarsh,step,identify} from './field'
+
+test('unidentified evidence and the original downloaded JPEG survive reload and confirmation',async({page})=>{
+  await openMarsh(page)
+  await page.keyboard.press('b')
+  await step(page,35)
+  await page.keyboard.press('Space')
+  await sheet(page,'review')
+  const original=await page.locator('.print-scene img').getAttribute('src')
+  expect(original).toMatch(/^data:image\/jpeg;base64,/)
+  await action(page,'later').click()
+  await expect(page.locator('#toast')).toContainText('Saved for later')
+  await page.reload()
+  await expect(page.locator('#app')).toHaveAttribute('data-ready','true')
+  await page.keyboard.press('j')
+  await sheet(page,'journal')
+  await expect(page.locator('.print-title')).toHaveText('Unidentified bird')
+  await expect(page.locator('.print img')).toHaveAttribute('alt','Unidentified bird at The shallows')
+  await expect(action(page,'guide')).toContainText('0 / 3')
+  await action(page,'photo-0').click()
+  await sheet(page,'review')
+  expect(await page.locator('.print-scene img').getAttribute('src')).toBe(original)
+  await action(page,'cormorant').click()
+  await action(page,'save').click()
+  await expect(page.locator('.notice')).toContainText('Take another look')
+  await identify(page,'egret')
+  await action(page,'journal').click()
+  await expect(page.locator('.print-title')).toHaveText(['Little Egret'])
+  await expect(action(page,'guide')).toContainText('1 / 3')
+  await action(page,'photo-0').click()
+  await sheet(page,'record')
+  const saved=page.waitForEvent('download')
+  await page.getByRole('link',{name:'Download photograph'}).click()
+  const file=await saved
+  expect(file.suggestedFilename()).toMatch(/^Pallikaranai-\d+\.jpg$/)
+  const bytes=await readFile(await file.path())
+  expect('data:image/jpeg;base64,'+bytes.toString('base64')).toBe(original)
+})
+
+test('denying IndexedDB leaves photography available and shows an honest storage error',async({page})=>{
+  await page.addInitScript(()=>{
+    Object.defineProperty(window,'indexedDB',{get(){throw new DOMException('Storage denied','SecurityError')}})
+  })
+  await openMarsh(page)
+  await page.keyboard.press('j')
+  await expect(page.locator('#toast')).toContainText('journal is unavailable')
+  await page.keyboard.press('b')
+  await step(page,32)
+  await page.keyboard.press('Space')
+  await sheet(page,'review')
+  await action(page,'egret').click()
+  await action(page,'save').click()
+  await expect(page.locator('.notice')).toContainText('couldn’t save')
+  await expect(page.locator('.print-scene img')).toBeVisible()
+  await expect(page.getByRole('link',{name:'Download photograph'})).toBeVisible()
+  await sheet(page,'review')
+  await page.keyboard.press('Escape')
+  await expect(page.locator('#paper')).not.toBeVisible()
+})
+
+test('an interrupted write can be retried without losing the photograph or doubling the record',async({page})=>{
+  await page.addInitScript(()=>{
+    const put=IDBObjectStore.prototype.put
+    IDBObjectStore.prototype.put=function(value:unknown,key?:IDBValidKey){
+      const request=key===undefined?put.call(this,value):put.call(this,value,key)
+      IDBObjectStore.prototype.put=put
+      this.transaction.abort()
+      return request
+    }
+  })
+  await openMarsh(page)
+  await page.keyboard.press('Space')
+  await sheet(page,'review')
+  const original=await page.locator('.print-scene img').getAttribute('src')
+  await action(page,'egret').click()
+  await action(page,'save').click()
+  await expect(page.locator('.notice')).toContainText('couldn’t save')
+  await sheet(page,'review')
+  await expect(action(page,'save')).toBeEnabled()
+  await action(page,'save').click()
+  await sheet(page,'entry')
+  await action(page,'journal').click()
+  await expect(page.locator('.print-title')).toHaveText(['Little Egret'])
+  expect(await page.locator('.print img').getAttribute('src')).toBe(original)
+})

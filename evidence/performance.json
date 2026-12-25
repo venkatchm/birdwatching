@@ -1,0 +1,233 @@
+{
+  "date": "2026-12-25T04:23:32.644Z",
+  "url": "http://127.0.0.1:4173/",
+  "description": "Visible headless Chrome. No CPU throttling. Each sample follows a warmup. Mobile profiles change viewport, DPR and touch capability only. All run on the host GPU.",
+  "hardware": "Apple M5 Pro",
+  "logicalCpus": 18,
+  "platform": "darwin 25.6.0 arm64",
+  "chrome": "159.0.8154.113",
+  "profiles": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900,
+      "deviceScaleFactor": 1,
+      "webGL": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Pro, Unspecified Version)",
+      "canvas": [
+        1440,
+        900
+      ],
+      "preset": "high",
+      "readyMs": 611,
+      "encodedBodyBytes": 8846833,
+      "samples": [
+        {
+          "action": "open water",
+          "ms": 6000,
+          "frames": 360,
+          "fps": 60,
+          "medianMs": 16.7,
+          "p95Ms": 17.6,
+          "p99Ms": 18.4,
+          "over40Ms": 0,
+          "elapsedSimulationTicks": 180,
+          "finalPower": 1,
+          "finalZ": -48,
+          "finalYaw": 1.6231562
+        },
+        {
+          "action": "binoculars",
+          "ms": 6017,
+          "frames": 361,
+          "fps": 60,
+          "medianMs": 16.7,
+          "p95Ms": 17.4,
+          "p99Ms": 17.8,
+          "over40Ms": 0,
+          "elapsedSimulationTicks": 181,
+          "finalPower": 6,
+          "finalZ": -48,
+          "finalYaw": 1.58578519
+        },
+        {
+          "action": "walking north",
+          "ms": 6016,
+          "frames": 361,
+          "fps": 60,
+          "medianMs": 16.7,
+          "p95Ms": 17.6,
+          "p99Ms": 18.1,
+          "over40Ms": 0,
+          "elapsedSimulationTicks": 181,
+          "finalPower": 1,
+          "finalZ": -37.44579161,
+          "finalYaw": 0.75018982
+        },
+        {
+          "action": "western trees",
+          "ms": 6016,
+          "frames": 361,
+          "fps": 60,
+          "medianMs": 16.7,
+          "p95Ms": 17.4,
+          "p99Ms": 17.8,
+          "over40Ms": 0,
+          "elapsedSimulationTicks": 180,
+          "finalPower": 1,
+          "finalZ": -37.44579161,
+          "finalYaw": -1.40903418
+        }
+      ],
+      "errors": []
+    },
+    {
+      "name": "portrait emulation",
+      "width": 390,
+      "height": 844,
+      "deviceScaleFactor": 3,
+      "webGL": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Pro, Unspecified Version)",
+      "canvas": [
+        390,
+        844
+      ],
+      "preset": "light",
+      "readyMs": 615,
+      "encodedBodyBytes": 8846833,
+      "samples": [
+        {
+          "action": "open water",
+          "ms": 6016,
+          "frames": 361,
+          "fps": 60,
+          "medianMs": 16.7,
+          "p95Ms": 17.5,
+          "p99Ms": 18,
+          "over40Ms": 0,
+          "elapsedSimulationTicks": 180,
+          "finalPower": 1,
+          "finalZ": -48,
+          "finalYaw": 1.75580123
+        },
+        {
+          "action": "binoculars",
+          "ms": 6015,
+          "frames": 361,
+          "fps": 60,
+          "medianMs": 16.7,
+          "p95Ms": 17.3,
+          "p99Ms": 17.6,
+          "over40Ms": 0,
+          "elapsedSimulationTicks": 180,
+          "finalPower": 6,
+          "finalZ": -48,
+          "finalYaw": 1.58581274
+        },
+        {
+          "action": "walking north",
+          "ms": 6017,
+          "frames": 361,
+          "fps": 60,
+          "medianMs": 16.7,
+          "p95Ms": 17.4,
+          "p99Ms": 17.6,
+          "over40Ms": 0,
+          "elapsedSimulationTicks": 180,
+          "finalPower": 1,
+          "finalZ": -37.44579161,
+          "finalYaw": 0.75018982
+        },
+        {
+          "action": "western trees",
+          "ms": 6000,
+          "frames": 360,
+          "fps": 60,
+          "medianMs": 16.7,
+          "p95Ms": 17.2,
+          "p99Ms": 17.5,
+          "over40Ms": 0,
+          "elapsedSimulationTicks": 180,
+          "finalPower": 1,
+          "finalZ": -37.44579161,
+          "finalYaw": -1.40739418
+        }
+      ],
+      "errors": []
+    },
+    {
+      "name": "landscape emulation",
+      "width": 844,
+      "height": 390,
+      "deviceScaleFactor": 3,
+      "webGL": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Pro, Unspecified Version)",
+      "canvas": [
+        844,
+        390
+      ],
+      "preset": "light",
+      "readyMs": 593,
+      "encodedBodyBytes": 8846833,
+      "samples": [
+        {
+          "action": "open water",
+          "ms": 6016,
+          "frames": 361,
+          "fps": 60,
+          "medianMs": 16.7,
+          "p95Ms": 17.6,
+          "p99Ms": 17.8,
+          "over40Ms": 0,
+          "elapsedSimulationTicks": 180,
+          "finalPower": 1,
+          "finalZ": -48,
+          "finalYaw": 1.6231562
+        },
+        {
+          "action": "binoculars",
+          "ms": 6016,
+          "frames": 361,
+          "fps": 60,
+          "medianMs": 16.7,
+          "p95Ms": 17.5,
+          "p99Ms": 17.8,
+          "over40Ms": 0,
+          "elapsedSimulationTicks": 180,
+          "finalPower": 6,
+          "finalZ": -48,
+          "finalYaw": 1.58578519
+        },
+        {
+          "action": "walking north",
+          "ms": 6000,
+          "frames": 360,
+          "fps": 60,
+          "medianMs": 16.7,
+          "p95Ms": 17.5,
+          "p99Ms": 17.7,
+          "over40Ms": 0,
+          "elapsedSimulationTicks": 180,
+          "finalPower": 1,
+          "finalZ": -37.44579161,
+          "finalYaw": 0.75018982
+        },
+        {
+          "action": "western trees",
+          "ms": 6000,
+          "frames": 360,
+          "fps": 60,
+          "medianMs": 16.6,
+          "p95Ms": 17.4,
+          "p99Ms": 17.7,
+          "over40Ms": 0,
+          "elapsedSimulationTicks": 180,
+          "finalPower": 1,
+          "finalZ": -37.44579161,
+          "finalYaw": -1.40919818
+        }
+      ],
+      "errors": []
+    }
+  ]
+}
