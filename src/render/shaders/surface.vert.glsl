@@ -59,6 +59,10 @@ void main(){
   #ifdef SKY
     p+=eye;
   #endif
+  #ifdef CABLES
+    vec3 across=cross(n,eye-p);
+    p+=across*(st.x/max(.0001,length(across)));
+  #endif
   clip=viewProjection*vec4(p,1.);
   #ifdef SHADOW_PASS
     vec3 source=normalize(vec3(sun.x,.292,sun.z));

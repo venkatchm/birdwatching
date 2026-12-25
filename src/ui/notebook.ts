@@ -3,7 +3,8 @@ import { clockText } from '../fieldGuide'
 import { viewName } from '../sim/route'
 import { trailNotes } from './route'
 import { type Marsh } from '../sim/marsh'
-import { type Quality, type World } from '../render/world'
+import type { World } from '../render/world'
+import type { Quality } from '../render/resolution'
 import { preference } from '../store'
 import { type Paper, el, close } from './paper'
 import { icon } from './icons'
@@ -28,9 +29,12 @@ export function settings(paper:Paper,world:World,sound:Ambience,quality:Quality,
       <h2 id="dialog-title" tabindex="-1">Settings & controls</h2>
       <div class="quality"><strong>Rendering quality</strong>
         <select aria-label="Rendering quality" id="quality">
+          ${world.phone?`<option value="auto" ${quality==='auto'?'selected':''}>Automatic</option>`:''}
           ${(['light','balanced','high'] as const).map(q=>`<option value="${q}" ${quality===q?'selected':''}>${q==='light'?'Light':q==='balanced'?'Balanced':'High'}</option>`).join('')}
         </select>
       </div>
+      ${world.phone?`<p class="fine"><strong id="last-frame">Last view · ${world.resolution.join(' × ')}${world.recentFPS?' · '+world.recentFPS.toFixed(1)+' fps':''}</strong><br>
+        Automatic adjusts detail as you play. Choose High for fine detail or Light to save power.</p>`:''}
       <div class="quality ambience">
         <label for="volume">Marsh sounds</label>
         ${sound.unavailable?'<small>Unavailable on this device</small>':`<input id="volume" type="range" min="0" max="100" value="${Math.round(sound.volume*100)}">

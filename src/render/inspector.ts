@@ -13,6 +13,7 @@ import { study } from '../sim/plumage'
 import { clamp } from '../sim/math'
 import {studyFood} from '../sim/feeding'
 import {Catches} from './catches'
+import {retinaPhone} from './resolution'
 
 // The field of the turntable covers the actual footprint of each pose.
 // Heights and widths are in metres. Feet are projected into the same space
@@ -85,7 +86,8 @@ export class Inspector {
   }
   private resize(){
     if(!this.canvas.clientWidth)return
-    this.engine.setHardwareScalingLevel(1/Math.min(2,window.devicePixelRatio))
+    const maxScale=retinaPhone()?Math.min(3,Math.sqrt(900000/Math.max(1,this.canvas.clientWidth*this.canvas.clientHeight))):2
+    this.engine.setHardwareScalingLevel(1/Math.min(maxScale,window.devicePixelRatio))
     this.engine.resize()
     this.changed=true
   }

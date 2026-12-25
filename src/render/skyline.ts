@@ -103,6 +103,19 @@ function coconut(rand:R,far=false){
   return {stem,crown}
 }
 
+// On a single-sample phone screen, cables thinner than a pixel turn into
+// dashes. Use the same centre lines and radii, with room on either side
+// for the fragment shader to integrate the visible width of each strand.
+class CableBatch extends Batch {
+  override tube(points:Vec[],radii:number[],col:Vec){
+    points.forEach((point,i)=>{
+      const along=unit(minus(points[Math.min(i+1,points.length-1)],points[Math.max(i-1,0)]))
+      const j=this.vert(point,along,col,-.65,radii[i])
+      this.vert(point,along,col,.65,radii[i])
+      if(i)this.bridge(j-2,j)
+    })
+  }
+}
 function tower(b:Batch,x:number,z:number,h:number) {
   const point=(t:number,sx:number,sz:number):Vec=>[x+sx*(2.36-t*1.96),t*h,z+sz*(2.36-t*1.96)]
   for(const i of [-1,1])for(const j of [-1,1]){
@@ -159,7 +172,7 @@ function city(p:Palette,rand:R){
       }
     }
   }
-  const lines=new Batch()
+  const lines:Batch=p.cables?new CableBatch():new Batch()
   for(let i=0;i<5;i++){
     const x=153-i*78,z=91+i*16
     tower(lines,x,z,26)
@@ -170,7 +183,7 @@ function city(p:Palette,rand:R){
     }
   }
   b.mesh(p.scene,'Perungudi skyline',p.city)
-  lines.mesh(p.scene,'Transmission lines',p.plain)
+  lines.mesh(p.scene,'Transmission lines',p.cables??p.plain)
 }
 function treeLine(p:Palette,rand:R){
   const trees=new Batch(),trunks=new Batch()

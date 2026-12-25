@@ -1,5 +1,6 @@
 import type { Scene } from '@babylonjs/core/scene'
 import { ShaderMaterial } from '@babylonjs/core/Materials/shaderMaterial'
+import { Constants } from '@babylonjs/core/Engines/constants'
 import { Texture } from '@babylonjs/core/Materials/Textures/texture'
 import type { BaseTexture } from '@babylonjs/core/Materials/Textures/baseTexture'
 import type { Shadows } from './shadows'
@@ -10,6 +11,7 @@ import landSource from './shaders/terrain.glsl?raw'
 import waterSource from './shaders/water.glsl?raw'
 import skySource from './shaders/sky.glsl?raw'
 import objects from './shaders/object.glsl?raw'
+import cables from './shaders/cables.glsl?raw'
 
 export class Palette {
   private readonly shaders:ShaderMaterial[]=[]
@@ -19,6 +21,7 @@ export class Palette {
   readonly water:ShaderMaterial
   readonly green:ShaderMaterial
   readonly city:ShaderMaterial
+  readonly cables?:ShaderMaterial
   readonly wood:ShaderMaterial
   readonly plain:ShaderMaterial
   readonly wire:ShaderMaterial
@@ -27,12 +30,12 @@ export class Palette {
   readonly leaf:ShaderMaterial
   readonly sprite:ShaderMaterial
   readonly sprig:ShaderMaterial
-  constructor(readonly scene:Scene,mirror:BaseTexture,private shadows:Shadows,wakes:BaseTexture){
+  constructor(readonly scene:Scene,mirror:BaseTexture,private shadows:Shadows,wakes:BaseTexture,phone:boolean){
     const surface=(name:string,source:string,maps:Record<string,BaseTexture>={})=>{
       const m=new ShaderMaterial(name,scene,{vertexSource,fragmentSource:common+'\n'+source},{
         attributes:['position','normal','color','uv'],
         uniforms:['world','viewProjection','time','pass','sun','shadowOrigin','eye','mist','power','focus','ring0','ring1','ring2','ring3','foot0','foot1','foot2'],
-        defines:[name],samplers:[...Object.keys(maps),'shadowMap'],useClipPlane:false
+        defines:[name],samplers:[...Object.keys(maps),'shadowMap'],useClipPlane:false,needAlphaBlending:name==='CABLES'
       })
       for(const [k,t] of Object.entries(maps))m.setTexture(k,t)
       m.setTexture('shadowMap',shadows.depth)
@@ -45,6 +48,10 @@ export class Palette {
     this.water=surface('POOL',waterSource,{wakes,mirrorMap:mirror,ripple:this.map('ripple')})
     this.wood=surface('WOOD',objects,{bark:this.map('bark'),timber:this.map('timber')})
     this.city=surface('CITY',objects)
+    if(phone){
+      this.cables=surface('CABLES',cables)
+      this.cables.alphaMode=Constants.ALPHA_MULTIPLY
+    }
     this.green=surface('FOLIAGE',objects)
     this.leaf=surface('LEAF',objects)
     this.plain=surface('STONE',objects)

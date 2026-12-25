@@ -46,7 +46,11 @@ Open [the preview](http://127.0.0.1:4173/). For live editing run `npm start` and
 
 On macOS with Python 3, double-click [Play First Light.command](Play%20First%20Light.command) in Finder after the first build. It starts or reuses the preview. If Terminal says to keep its window open, leave it running while you play. Press Control+C there to stop the server.
 
-To test on a phone, open the public Pages link in Safari or Chrome. For a local ZIP export, run `node scripts/qa.mjs package` after building on macOS and follow [START-HERE](docs/START-HERE.txt).
+To try the local build on an iPhone, connect it and the Mac to the same trusted Wi-Fi. After building, double-click [Preview on iPhone.command](Preview%20on%20iPhone.command) in Finder and scan the QR code. The shortcut serves only the built game on the local network and starts at Flooded grove. Press Control+C in Terminal to stop it. Each preview uses a temporary address with its own browser journal. Download any photographs you want to keep.
+
+In iPhone Safari, open the gear after a few seconds of play. **Last view** shows the rendered scene size and recent frame rate. **Automatic** adapts to the phone. Choose **High** for fine detail, **Balanced** for a middle setting or **Light** to save power. A previous manual setting is remembered. See the [iPhone checks](docs/SAFARI.md) for the tested display sizes and limitations.
+
+For the released game, open the public Pages link in Safari or Chrome. For a local ZIP export, run `node scripts/qa.mjs package` after building on macOS and follow [START-HERE](docs/START-HERE.txt).
 
 ## First morning
 

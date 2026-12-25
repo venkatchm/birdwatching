@@ -5,7 +5,8 @@ import { Ambience } from './ambience'
 import { Marsh } from './sim/marsh'
 import { RAD } from './sim/math'
 import { LocalJournal, preference } from './store'
-import { World, type Quality } from './render/world'
+import { World } from './render/world'
+import { initialQuality,retinaPhone } from './render/resolution'
 import { Controls } from './ui/controls'
 import { shell } from './ui/shell'
 import { el, Paper } from './ui/paper'
@@ -21,8 +22,9 @@ const sim=new Marsh(seed)
 const stride=preference('stride')
 sim.act({type:'stride',enabled:stride===null ? !matchMedia('(prefers-reduced-motion: reduce)').matches : stride==='on'})
 const sound=new Ambience(sim)
-const stored=preference('quality')
-let quality:Quality=stored==='high'||stored==='light'||stored==='balanced'?stored:matchMedia('(pointer:coarse)').matches?'light':'high'
+const coarse=matchMedia('(pointer:coarse)').matches
+const phone=retinaPhone(coarse)
+let quality=initialQuality(preference('quality'),coarse,phone)
 let world:World
 let controls:Controls
 let capture=false,ready=false,frozen=false,carry=0,was=0,feedback=0
@@ -162,10 +164,12 @@ function events(){
 
 function render(){
   const now=performance.now()
-  const dt=Math.min(.12,Math.max(0,now-was)/1000)
+  const elapsed=Math.max(0,now-was)/1000
+  const dt=Math.min(.12,elapsed)
   was=now
   if(busy()||document.hidden)return
   if(!frozen){
+    if(phone)world.sampleFrame(elapsed)
     controls.poll(dt)
     carry+=dt*30
     const ticks=Math.floor(carry)
@@ -201,7 +205,7 @@ function render(){
   world.draw(frozen?1:carry)
 }
 async function start(){
-  world=new World(canvas,sim,quality)
+  world=new World(canvas,sim,quality,phone)
   if(world.aspect<.75)sim.act({type:'arrive',aspect:world.aspect})
   visit(sim,params.get('walk'),world.aspect)
   await world.ready()

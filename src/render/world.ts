@@ -34,13 +34,7 @@ import { skyline } from './skyline'
 import { wetlands } from './vegetation'
 import { terrain } from './terrain'
 import lensSource from './shaders/lens.glsl?raw'
-
-export type Quality='high'|'balanced'|'light'
-const settings={
-  high:{scale:1.5,pixels:2800000,mirror:.64,samples:4},
-  balanced:{scale:1.25,pixels:1550000,mirror:.48,samples:2},
-  light:{scale:1,pixels:760000,mirror:.32,samples:1}
-}
+import { PhoneResolution,fieldSettings,type Quality } from './resolution'
 
 export class World {
   readonly engine:Engine
@@ -65,12 +59,13 @@ export class World {
   private screen?:Mesh
   private support?:Mesh
   private current?:Marsh['birds']
-  private quality:Quality
+  private phoneResolution?:PhoneResolution
+  // Keep the light geometry, shadow and cache budgets in automatic mode.
+  private get quality(){return this.mode==='auto'?'light':this.mode}
   private shadows:Shadows
   private plants:ReturnType<typeof wetlands>
-  constructor(readonly canvas:HTMLCanvasElement,readonly sim:Marsh,quality:Quality){
+  constructor(readonly canvas:HTMLCanvasElement,readonly sim:Marsh,private mode:Quality,readonly phone:boolean){
     this.motion=new Motion(sim)
-    this.quality=quality
     const e=this.engine=new Engine(canvas,false,{alpha:false,antialias:false,stencil:false,powerPreference:'high-performance'})
     if(e.webGLVersion<2)throw Error('WebGL 2 is required')
     const scene=this.scene=new Scene(e)
@@ -87,7 +82,7 @@ export class World {
     this.shadows=new Shadows(scene)
     scene.customRenderTargets.push(this.mirror)
     this.wakes=new Wakes(scene)
-    this.palette=new Palette(scene,this.mirror,this.shadows,this.wakes.texture)
+    this.palette=new Palette(scene,this.mirror,this.shadows,this.wakes.texture,phone)
     this.wet.forEach((v,i)=>this.palette.water.setVector4('ring'+i,v))
     this.foot.forEach((v,i)=>this.palette.earth.setVector4('foot'+i,v))
     this.pool=terrain(this.palette)
@@ -137,17 +132,24 @@ export class World {
   }
   get aspect(){return this.engine.getRenderWidth(true)/this.engine.getRenderHeight(true)}
   get resolution(){return [this.engine.getRenderWidth(true),this.engine.getRenderHeight(true)]}
-  resize(quality=this.quality){
+  get recentFPS(){return this.phoneResolution?.fps}
+  sampleFrame(dt:number){
+    if(this.phoneResolution?.sample(dt))this.resize()
+  }
+  resize(mode=this.mode){
     const {canvas}=this
-    this.quality=quality
-    const s=settings[quality]
+    if(this.phone&&(!this.phoneResolution||mode!==this.mode)){
+      this.phoneResolution=new PhoneResolution(devicePixelRatio,mode==='auto')
+    }
+    this.mode=mode
+    const s=fieldSettings(mode,this.phone,this.phoneResolution?.scale??1)
     const density=Math.min(devicePixelRatio,s.scale,Math.sqrt(s.pixels/Math.max(1,canvas.clientWidth*canvas.clientHeight)))
     this.engine.setHardwareScalingLevel(1/density)
     this.engine.resize(true)
     const [w,h]=this.resolution
     this.mirror.resize({width:Math.round(w*s.mirror),height:Math.round(h*s.mirror)})
     this.lens.samples=s.samples
-    this.shadows.quality(quality)
+    this.shadows.quality(this.quality)
   }
   private light(pass:number){
     const m=this.sim
@@ -258,7 +260,7 @@ export class World {
     this.draw()
     const buffer=document.createElement('canvas')
     const [w,h]=this.resolution
-    const scale=Math.min(1,1450/Math.max(w,h))
+    const scale=Math.min(1,(this.phone?2160:1450)/Math.max(w,h))
     buffer.width=Math.round(w*scale);buffer.height=Math.round(h*scale)
     buffer.getContext('2d')!.drawImage(this.canvas,0,0,buffer.width,buffer.height)
     const {counts,heads,tokens}=await this.mask()
