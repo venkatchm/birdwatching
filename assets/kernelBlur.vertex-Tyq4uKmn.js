@@ -1,4 +1,4 @@
-import{y as e}from"./index-BxJDa5j-.js";import"./kernelBlurVaryingDeclaration-3fdzMKNh.js";const r="kernelBlurVertex",s="vertexOutputs.sampleCoord{X}=vertexOutputs.sampleCenter+uniforms.delta*KERNEL_OFFSET{X};";e.IncludesShadersStoreWGSL[r]||(e.IncludesShadersStoreWGSL[r]=s);const t="kernelBlurVertexShader",n=`attribute position: vec2f;uniform delta: vec2f;varying sampleCenter: vec2f;
+import{y as e}from"./index-D1uFKtIY.js";import"./kernelBlurVaryingDeclaration-CokscO5S.js";const r="kernelBlurVertex",s="vertexOutputs.sampleCoord{X}=vertexOutputs.sampleCenter+uniforms.delta*KERNEL_OFFSET{X};";e.IncludesShadersStoreWGSL[r]||(e.IncludesShadersStoreWGSL[r]=s);const t="kernelBlurVertexShader",n=`attribute position: vec2f;uniform delta: vec2f;varying sampleCenter: vec2f;
 #include<kernelBlurVaryingDeclaration>[0..varyingCount]
 #define CUSTOM_VERTEX_DEFINITIONS
 @vertex

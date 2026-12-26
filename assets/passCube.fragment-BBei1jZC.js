@@ -1,4 +1,4 @@
-import{y as r}from"./index-BxJDa5j-.js";const e="passCubePixelShader",t=`varying vec2 vUV;uniform samplerCube textureSampler;
+import{y as r}from"./index-D1uFKtIY.js";const e="passCubePixelShader",t=`varying vec2 vUV;uniform samplerCube textureSampler;
 #define CUSTOM_FRAGMENT_DEFINITIONS
 void main(void) 
 {vec2 uv=vUV*2.0-1.0;
