@@ -1,0 +1,185 @@
+{
+  "water": {
+    "title": "Singanallur Lake",
+    "input": "lake.mp3",
+    "date": "2018-01-29",
+    "author": "Bheemasena",
+    "where": "Singanallur Lake, Coimbatore, Tamil Nadu",
+    "media": "https://cdn.freesound.org/previews/427/427366_8614988-hq.mp3",
+    "page": "https://freesound.org/people/Bheemasena/sounds/427366/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "windows": [
+      [
+        2.35,
+        8.1
+      ],
+      [
+        22,
+        31.23
+      ],
+      [
+        68.3,
+        77.9
+      ],
+      [
+        100.68,
+        108.85
+      ]
+    ],
+    "highpass": 178,
+    "join": 0.87,
+    "sha256": "1fe829d1e4a89ba51ecd254381ee4226a02cadc5cf5ec95bb5f2cd0749825159",
+    "gainDB": 4,
+    "outputHash": "0ed2ecb13c6d094cf58729649e3912f5df9db98ee4a33dfab907e2c9197e1c25"
+  },
+  "grove": {
+    "title": "Woodland birds",
+    "input": "foliage.ogg",
+    "date": "2019-10-14",
+    "author": "Shyamal",
+    "where": "Thiruvannamalai, Tamil Nadu",
+    "media": "https://upload.wikimedia.org/wikipedia/commons/8/87/20191014_102654_phylloscopus_thiru.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:20191014_102654_phylloscopus_thiru.ogg",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "windows": [
+      [
+        0.1,
+        12.72
+      ],
+      [
+        13.07,
+        30.35
+      ]
+    ],
+    "highpass": 370,
+    "join": 1.16,
+    "sha256": "474f8e7f7b186edecc3e6079d73970f3646bee975896370070c15758579e6884",
+    "gainDB": 16,
+    "outputHash": "3c8bda294aff320bbb1ea7e25794cc54fb7c40462a65ba48f8235747b3651fe3"
+  },
+  "stilt": {
+    "title": "Black-winged Stilt",
+    "input": "1771698.wav",
+    "date": "2026-01-31",
+    "author": "Kalvin Chan",
+    "where": "Sheung Shui, Hong Kong",
+    "media": "https://static.inaturalist.org/sounds/1771698.wav?1771471639",
+    "page": "https://www.inaturalist.org/observations/339248491",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "windows": [
+      [
+        0.1,
+        2.69
+      ]
+    ],
+    "highpass": 1750,
+    "lowpass": 9250,
+    "join": 0,
+    "sha256": "5bdea22da154717319f565a33fe721f34e63a3cd1e4ecbba65124039bd595542",
+    "taxon": "Himantopus himantopus",
+    "soundID": 1771698,
+    "matchingIDs": 2,
+    "gainDB": 8.5,
+    "outputHash": "87be5c9c72cf403622bd9b8b8fa62a38e830aeb412cb6e44ace3620f94633335"
+  },
+  "waterhen": {
+    "title": "White-breasted Waterhen",
+    "input": "383180.mp3",
+    "date": "2022-04-02",
+    "author": "Ajit Ampalakkad",
+    "where": "Bengaluru, Karnataka",
+    "media": "https://static.inaturalist.org/sounds/383180.mp3?1648869272",
+    "page": "https://www.inaturalist.org/observations/110147867",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "windows": [
+      [
+        33.64,
+        43.37
+      ]
+    ],
+    "highpass": 355,
+    "lowpass": 8150,
+    "join": 0,
+    "sha256": "7b18f315f68eeffce6eb02be43f1573330d64b83298def670f026a1ee277a474",
+    "taxon": "Amaurornis phoenicurus",
+    "soundID": 383180,
+    "matchingIDs": 2,
+    "gainDB": 22.3,
+    "outputHash": "d1b07d5835fbece7853aa40d7d6c5764259a50d0164c356bf91233da0625a06b"
+  },
+  "commonSand": {
+    "title": "Common Sandpiper",
+    "input": "1674522.wav",
+    "date": "2025-10-20",
+    "author": "Kalvin Chan",
+    "where": "Hong Kong",
+    "media": "https://static.inaturalist.org/sounds/1674522.wav?1761126127",
+    "page": "https://www.inaturalist.org/observations/322379857",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "windows": [
+      [
+        0.81,
+        3.38
+      ]
+    ],
+    "highpass": 1920,
+    "lowpass": 7900,
+    "join": 0,
+    "sha256": "835e379587d61bc1c0fff028f2c60ead53ec7f02fdbb6669e76d2bb6a08d8496",
+    "taxon": "Actitis hypoleucos",
+    "soundID": 1674522,
+    "matchingIDs": 2,
+    "gainDB": 16.4,
+    "outputHash": "0771511c9403b4896cf0136d7923f0aa81d6d6205e198cc696d382ba57841f43"
+  },
+  "nightHeron": {
+    "title": "Black-crowned Night Heron",
+    "input": "269475.mp3",
+    "date": "2021-06-30",
+    "author": "Patrascu Lucian-Marius",
+    "where": "Suraia, Romania",
+    "media": "https://static.inaturalist.org/sounds/269475.mp3?1625583612",
+    "page": "https://www.inaturalist.org/observations/85917008",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "windows": [
+      [
+        4.18,
+        10.1
+      ]
+    ],
+    "highpass": 330,
+    "lowpass": 2400,
+    "join": 0,
+    "sha256": "21a1044eaca710707d1d471b383beca13a234e4954e18aaa946a51f62faef81f",
+    "taxon": "Nycticorax nycticorax",
+    "soundID": 269475,
+    "matchingIDs": 3,
+    "gainDB": 44.7,
+    "outputHash": "eaedbad407bdeeb4eeff664ffb2763f3b03e5b708ea4a4bbfc57525737f8fa13"
+  },
+  "whistling": {
+    "title": "Lesser Whistling Duck",
+    "input": "1027752.mp3",
+    "date": "2024-05-09",
+    "author": "Adithyan A Saj",
+    "where": "Vakathanam, Kerala",
+    "media": "https://static.inaturalist.org/sounds/1027752.mp3?1715269118",
+    "page": "https://www.inaturalist.org/observations/214602906",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "windows": [
+      [
+        4.98,
+        5.91
+      ]
+    ],
+    "highpass": 1300,
+    "lowpass": 9600,
+    "join": 0,
+    "sha256": "06c137926f912a0075a5d60d6eb8019ca49112bb0781f2550b08036d572fe70f",
+    "taxon": "Dendrocygna javanica",
+    "soundID": 1027752,
+    "matchingIDs": 2,
+    "gainDB": 34.7,
+    "outputHash": "14cdf740db98df568b5c9730a37f6135bc9144966be75726227c8641eaf44597"
+  }
+}
